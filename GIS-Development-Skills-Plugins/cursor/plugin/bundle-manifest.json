@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "540e577df77758017de208bf180557c501a9d928e81bfedfd6348ae7b51bc55e",
+  "content_sha256": "738ffee869dcb93f8ab79b891263418400c08c4da5106cda5d6f82630ae46a5c",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,17 +16,17 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 6443829,
+  "expanded_bytes": 6401441,
   "file_count": 826,
   "files": [
     {
       "path": ".cursor-plugin/plugin.json",
-      "sha256": "4cbf12d91bc48dd8135e45cbf676573b9f6c14aac19d4803b38ddada4d678211",
-      "size": 1047
+      "sha256": "bd8acdf235e6899de96d34e8c78d16134156a2bd857720caa00640f0f171c18d",
+      "size": 1014
     },
     {
       "path": ".cursor/rules/gis-development-skills.mdc",
-      "sha256": "59b16d0e89bd859495d31528d985f763fe739f09ce9165f932a5f111b2106847",
+      "sha256": "626ce7a2f89bf11ebc73a1b0d2124a0ef6d8027a16cd61c67aeab4a127c76abb",
       "size": 957
     },
     {
@@ -116,13 +116,13 @@
     },
     {
       "path": "README.ar.md",
-      "sha256": "4ef582ef9251fc2926120b9b7b4102f07f4519582b49302f546736fd9cdc62d3",
-      "size": 74455
+      "sha256": "8726af5b946a1f09dbba5aa41be6668d66bd6347902d13e8cb42afca83f11d7f",
+      "size": 73980
     },
     {
       "path": "README.md",
-      "sha256": "4ae9fad3d4bf7fe6840cf21f86875c9f7ab76332c50a3953c678395c3d182dc9",
-      "size": 67780
+      "sha256": "d569cac27e9daf5b84e4e4e6a103d6bf33e7b62c8f810ab3a636d77533d2efb9",
+      "size": 67178
     },
     {
       "path": "SECURITY.md",
@@ -2151,8 +2151,8 @@
     },
     {
       "path": "explorer.html",
-      "sha256": "348cfcd31077890bb8adbc1be717e698ea6b5ff02b7a7deacfb4e098dc826386",
-      "size": 117046
+      "sha256": "1592d337dd1bfe268374314ec6c6cd9973650009af4a16540efcec78217c49aa",
+      "size": 116350
     },
     {
       "path": "fixtures/README.md",
@@ -2196,8 +2196,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "9c3661c74d40f7add2fe1822d1d3f3eb256cb91ba7507266729b114e452cbcb5",
-      "size": 176961
+      "sha256": "7af472ab9d265c2b7866246f29386ea1ebc4f8e03786f58e7716b661f1abf816",
+      "size": 175516
     },
     {
       "path": "native_tests/README.md",
@@ -2426,8 +2426,8 @@
     },
     {
       "path": "references/engine-capability-profiles.json",
-      "sha256": "f40ed3a3e445361b9cf281d0a6eb19c78cb633ad705e4988d7b6b0488f66a527",
-      "size": 973789
+      "sha256": "6a685535b63571033b681aeb04b11d48d34bf5e56c684b56780e6b825424efd5",
+      "size": 947346
     },
     {
       "path": "references/engine-capability-taxonomy.json",
@@ -2481,8 +2481,8 @@
     },
     {
       "path": "references/external-agent-skills-registry.json",
-      "sha256": "c9ae0c9c47cb787986b792449b6211860bcfd912b7d8d4f9ba901759f958939c",
-      "size": 52456
+      "sha256": "679b69db7cc248baee5001879d47b3f4e1e5c3afbd64f6ec1bd09f3ac3cdc57f",
+      "size": 51088
     },
     {
       "path": "references/free-first-policy.md",
@@ -2736,8 +2736,8 @@
     },
     {
       "path": "references/project-catalog.json",
-      "sha256": "9fab464c6ab01086486d5b5597513c271d6815a075d3a1b3b1380a783c6bb994",
-      "size": 434637
+      "sha256": "03ab38e9d512e5eabcbf4d85a986d332e4ba945317386f69f0e28258ce585bf5",
+      "size": 423319
     },
     {
       "path": "references/project-governance-workflow.md",
@@ -2791,8 +2791,8 @@
     },
     {
       "path": "references/repository-manifest.json",
-      "sha256": "aadfef1e30b2feba276a5f960c4c01779a52d33fb21dd7d619533519a7236b7d",
-      "size": 1919
+      "sha256": "cf617f75a6c4bef31b75a3b17f0b6382f567cb19bd8a3fb7b05e1c14ec649061",
+      "size": 1861
     },
     {
       "path": "references/repository-orchestration-upstream-sources.md",
@@ -3091,8 +3091,8 @@
     },
     {
       "path": "scripts/build_manifest.py",
-      "sha256": "c1a6b7837de6bfb4d992c7a0b320e9ac914474b85ebc77ec969aff95d2bcd234",
-      "size": 4760
+      "sha256": "6a9dd97b31f8640a12d7507981e67f1b1576bce3e9d264458354a388600b844f",
+      "size": 4810
     },
     {
       "path": "scripts/build_skill_bundle.py",
@@ -4202,7 +4202,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+  "source_commit": "unknown",
   "source_roots": [
     ".github",
     "assets",

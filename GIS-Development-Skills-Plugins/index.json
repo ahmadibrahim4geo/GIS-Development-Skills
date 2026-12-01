@@ -2,79 +2,65 @@
   "schema_version": "1.0",
   "plugin_id": "ahmadibrahim4geo.gis-development-skills",
   "version": "0.4.0",
-  "source_commit": "ff570b724e353f78eb324d93c8454b06f4f49a21",
-  "source_digest": "58b968e2eaa98fb90ae1a5be00003ab55b23c4bc982ee4101ebd421caa63f12c",
-  "bundle_digest": "534371cedfa92520404e2d602dfe406a74402258e82e39f8a62393bca3bedbda",
+  "source_commit": "1594ff8dc79553264e92fdf15ad987fcd6967766",
+  "source_digest": "226611e2559bb8d2c121324ec9012475ad061a6dddc881c82d4915c5081a0643",
+  "bundle_digest": "e8421ef6dfcc24b70936411064d02ca100b3df50f477e6d35a5f1aec8d51e3de",
   "platforms": {
     "portable": {
       "platform": "portable",
-      "state": "BUILT",
+      "state": "UP_TO_DATE",
       "phase_status": "ACTIVE_P02",
-      "bundle_sha256": "c77dc906f00b31db15519d8bcb3f7145a79a9341c571985ae2192fb67342a5db",
-      "archive_sha256": "04b544e783101b18b1f418824da9651e20ef23ce45e42f0ebf4a6a03bb4cd1e4",
-      "archive_path": "GIS-Development-Skills-Plugins/portable-agent-plugin/artifacts/gis-development-suite.zip",
-      "file_count": 825,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "bundle_sha256": "112ac35c1e7d54b8d17401a3bef61e3a1fd3be6cb099a9c46e911676ea7ad166",
+      "archive_sha256": "c8f60c8dd8fdb4a541d87967077d25769428f4b0055afae19841d4d31092158a",
+      "notes": "Source digest and built manifest match; skipped rebuild."
     },
     "codex": {
       "platform": "codex",
-      "state": "BUILT",
+      "state": "UP_TO_DATE",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "9484a7fd77eda44888e5039f3c4bc705b67a47bc1b91a43070b058054014a280",
-      "archive_sha256": "68215d678a779737dd8497bb0997ec9adb63ac5f45341e6b660cbbbe98ddc22f",
-      "archive_path": "GIS-Development-Skills-Plugins/codex/artifacts/gis-development-skills-codex.zip",
-      "file_count": 825,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "bundle_sha256": "7fef89b65202dcbda94aec5539736bd0c09ac9f448b9dcf52a5391efec7ce466",
+      "archive_sha256": "ded7aeee06660cc2118a9c29b1995acdf63279abb0d953bfa1613fb6fd6313e3",
+      "notes": "Source digest and built manifest match; skipped rebuild."
     },
     "chatgpt": {
       "platform": "chatgpt",
-      "state": "BUILT",
+      "state": "UP_TO_DATE",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "84e1c75e86b369306bd107ff7e9b2a5673f80ef0d6c4f7c2dc8e6042f4eb39b7",
-      "archive_sha256": "37cc976a4bf08ab06624e2d8fd3e7b692865def6f58e6690daae5c5868eb2acf",
-      "archive_path": "GIS-Development-Skills-Plugins/chatgpt/artifacts/gis-development-skills-chatgpt.zip",
-      "file_count": 825,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "bundle_sha256": "ea3e9b0425ab574272eb1bbab7d9ab0e8051abeb660d4b1fcc85282fffec4557",
+      "archive_sha256": "20e804ec0b024736989bdaf52ad34f80ad96d1ecf4e59c2ea76658997ee060df",
+      "notes": "Source digest and built manifest match; skipped rebuild."
     },
     "claude-code": {
       "platform": "claude-code",
-      "state": "BUILT",
+      "state": "UP_TO_DATE",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "d8412bfffef070af0f55c8836614157bdd9b94e148203da2a341e0c445843da4",
-      "archive_sha256": "5f26a10c8334e6b0a0ca7e9777b398350aa2c52befeec14b577c4505462e4aa5",
-      "archive_path": "GIS-Development-Skills-Plugins/claude-code/artifacts/gis-development-skills-claude-code.zip",
-      "file_count": 827,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "bundle_sha256": "3fb724dfc39034c5b0459618d1a4105a881610fe8e06d585a0c8adc5a0ad7e6a",
+      "archive_sha256": "15214d29f2639928a2f36022ea3b01f8800c8369a8eef3c497c0592151f50e45",
+      "notes": "Source digest and built manifest match; skipped rebuild."
     },
     "claude-ai": {
       "platform": "claude-ai",
-      "state": "BUILT",
+      "state": "UP_TO_DATE",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "5f7356051978096f1466b8bfe7f84bc550751ca727b2d118a6bb2bc87cd775e0",
-      "archive_sha256": "ef3d6f8bc0101466122af34f979e76c8541a6032513639d62e5e8cf0ad620d8f",
-      "archive_path": "GIS-Development-Skills-Plugins/claude-ai/artifacts/gis-development-skills-claude-ai.zip",
-      "file_count": 826,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "bundle_sha256": "050d3674047a74a007785444ee8a1e7df8053713cbc5d701666a5637d9235533",
+      "archive_sha256": "8b92b8cabefb593770c75aaf37691ac914b174e827f4ac59b241f0e570ed390f",
+      "notes": "Source digest and built manifest match; skipped rebuild."
     },
     "antigravity": {
       "platform": "antigravity",
-      "state": "BUILT",
+      "state": "UP_TO_DATE",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "e68cd499a903b00aefbb8dcbe19f53285f4e9d371d61f49f60835fc0a54be001",
-      "archive_sha256": "1bdb4b70cc9fd49fd91042ea187bf3da5b0522d7d93d9e0f3c0982796c693290",
-      "archive_path": "GIS-Development-Skills-Plugins/antigravity/artifacts/gis-development-skills-antigravity.zip",
-      "file_count": 826,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "bundle_sha256": "45b38d510eb9e3d1e9d4bd80241103210a5ead1bbf056f4f4506b7f9567f3f45",
+      "archive_sha256": "d67804e4e242f2c197d44c60c27e7c6266d8796ce319a2070bbdb1cce147a688",
+      "notes": "Source digest and built manifest match; skipped rebuild."
     },
     "cursor": {
       "platform": "cursor",
-      "state": "BUILT",
+      "state": "UP_TO_DATE",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "540e577df77758017de208bf180557c501a9d928e81bfedfd6348ae7b51bc55e",
-      "archive_sha256": "03e24c6e503f86db586917276ea7320d6b2d6abf25463aed8469c83be5abaaa8",
-      "archive_path": "GIS-Development-Skills-Plugins/cursor/artifacts/gis-development-skills-cursor.zip",
-      "file_count": 826,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "bundle_sha256": "738ffee869dcb93f8ab79b891263418400c08c4da5106cda5d6f82630ae46a5c",
+      "archive_sha256": "279fac53a9fe4ce973a2dc17cf316984437a664cd6fa21ee48db0a0273e64535",
+      "notes": "Source digest and built manifest match; skipped rebuild."
     }
   }
 }

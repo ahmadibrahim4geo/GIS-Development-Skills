@@ -1,18 +1,18 @@
 # GIS Development Skills — Generated Plugin Packages / حزم الإضافات المولدة
 
-- **Version:** `0.4.0` (`ff570b724e353f78eb324d93c8454b06f4f49a21`)
+- **Version:** `0.4.0` (`1594ff8dc79553264e92fdf15ad987fcd6967766`)
 - **Canonical Source:** [Repository README](../README.md) · [AGENTS Policy](../AGENTS.md) · [Lifecycle Architecture](../plugin-system/README.md)
 - **Important Rule:** Do not edit files in this folder by hand. Regenerate from canonical sources via `Update-All-Plugins.ps1` (or `python -B plugin-system/core/pipeline.py`).
 
 | Platform | State | Phase Status | Notes |
 |---|---|---|---|
-| `portable` | `BUILT` | `ACTIVE_P02` | Cleanly staged, validated, packaged, and atomically updated. |
-| `codex` | `BUILT` | `ACTIVE_P09` | Cleanly staged, validated, packaged, and atomically updated. |
-| `chatgpt` | `BUILT` | `ACTIVE_P09` | Cleanly staged, validated, packaged, and atomically updated. |
-| `claude-code` | `BUILT` | `ACTIVE_P09` | Cleanly staged, validated, packaged, and atomically updated. |
-| `claude-ai` | `BUILT` | `ACTIVE_P09` | Cleanly staged, validated, packaged, and atomically updated. |
-| `antigravity` | `BUILT` | `ACTIVE_P09` | Cleanly staged, validated, packaged, and atomically updated. |
-| `cursor` | `BUILT` | `ACTIVE_P09` | Cleanly staged, validated, packaged, and atomically updated. |
+| `portable` | `UP_TO_DATE` | `ACTIVE_P02` | Source digest and built manifest match; skipped rebuild. |
+| `codex` | `UP_TO_DATE` | `ACTIVE_P09` | Source digest and built manifest match; skipped rebuild. |
+| `chatgpt` | `UP_TO_DATE` | `ACTIVE_P09` | Source digest and built manifest match; skipped rebuild. |
+| `claude-code` | `UP_TO_DATE` | `ACTIVE_P09` | Source digest and built manifest match; skipped rebuild. |
+| `claude-ai` | `UP_TO_DATE` | `ACTIVE_P09` | Source digest and built manifest match; skipped rebuild. |
+| `antigravity` | `UP_TO_DATE` | `ACTIVE_P09` | Source digest and built manifest match; skipped rebuild. |
+| `cursor` | `UP_TO_DATE` | `ACTIVE_P09` | Source digest and built manifest match; skipped rebuild. |
 
 ## العربية / Quick Arabic Guide
 

@@ -4,8 +4,8 @@
   "display_name": "OpenAI Codex (CLI / Desktop)",
   "phase_status": "ACTIVE_P09",
   "version": "0.4.0",
-  "source_commit": "ff570b724e353f78eb324d93c8454b06f4f49a21",
-  "source_digest": "58b968e2eaa98fb90ae1a5be00003ab55b23c4bc982ee4101ebd421caa63f12c",
+  "source_commit": "unknown",
+  "source_digest": "226611e2559bb8d2c121324ec9012475ad061a6dddc881c82d4915c5081a0643",
   "carried_components": [
     "skills (41)",
     "references",

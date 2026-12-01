@@ -65,7 +65,7 @@ def synchronize_text(root, data, write=False):
         changes[path] = revised
     if write:
         for path, value in changes.items():
-            path.write_text(value, encoding="utf-8")
+            path.write_text(value.replace("\r\n", "\n"), encoding="utf-8", newline="\n")
     return checks
 
 
@@ -83,7 +83,7 @@ def main(argv=None):
         if not target.exists() or target.read_text(encoding="utf-8") != expected:
             problems.append("Derived manifest is stale")
     else:
-        target.write_text(expected, encoding="utf-8")
+        target.write_text(expected, encoding="utf-8", newline="\n")
     for item in problems:
         print("ERROR:", item)
     if problems:
