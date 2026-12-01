@@ -6,6 +6,6 @@
   "icon": "../assets/icon.svg",
   "shared_payload_with": "claude-code",
   "version": "0.4.0",
-  "source_digest": "452c172e07b09cb6d2529ef3a29c5eeef1d3d1ce5944d5412fb638c14eb32679",
+  "source_digest": "f356c412548d1efb9453766fd5d037f52183959b0039c4eff4becdab920e62f7",
   "entrypoint": "SKILL.md"
 }

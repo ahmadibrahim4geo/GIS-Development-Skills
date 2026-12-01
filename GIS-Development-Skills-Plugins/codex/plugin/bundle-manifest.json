@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "85bfe2bd025a0e5e0c06370ee565335536311258cfd2a7271e8b261277430d44",
+  "content_sha256": "63b89739ab5755c7825a213c7b922d22ee51a48d1e3d42f2b8bd5ead19652bba",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,12 +16,12 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 6401776,
+  "expanded_bytes": 6419942,
   "file_count": 825,
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "c3d6ccf2a305952a45b5a772e35abb4793ac9e436403cfcb820d2829a832ab36",
+      "sha256": "d3d790d2a99ed8ca6b4b72f625e9f506a658d45ea3f69a850dea29e1add3e408",
       "size": 1065
     },
     {
@@ -221,8 +221,8 @@
     },
     {
       "path": "assets/home-redesign.css",
-      "sha256": "31adc35bfe480ac2df9cdcfa98978f7e7a0ab8c2edc0899774a47c3c6617604b",
-      "size": 15297
+      "sha256": "80a4ff7c2f9db3bd555824da5d9808bb99a402e3cf6d38b96a498284e0e93084",
+      "size": 22556
     },
     {
       "path": "assets/icon.svg",
@@ -2191,8 +2191,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "7af472ab9d265c2b7866246f29386ea1ebc4f8e03786f58e7716b661f1abf816",
-      "size": 175516
+      "sha256": "804b7715068c5fa548e4117edeafb24793f2f8ee0f779d08ef2746b26804af12",
+      "size": 186423
     },
     {
       "path": "native_tests/README.md",
@@ -4197,7 +4197,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da",
+  "source_commit": "4b2529157c438bd7e420ac6f2a3ca988a9f0ca2f",
   "source_roots": [
     ".github",
     "assets",

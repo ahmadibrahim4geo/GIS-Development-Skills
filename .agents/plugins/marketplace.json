@@ -5,9 +5,9 @@
   "name": "gis-development-skills",
   "display_name": "GIS Development Skills",
   "version": "0.4.0",
-  "source_commit": "fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da",
-  "source_digest": "452c172e07b09cb6d2529ef3a29c5eeef1d3d1ce5944d5412fb638c14eb32679",
-  "bundle_digest": "31e8d72459f39636207494f32583cc8f6c20170fe807e14e35b6210076e4ed53",
+  "source_commit": "4b2529157c438bd7e420ac6f2a3ca988a9f0ca2f",
+  "source_digest": "f356c412548d1efb9453766fd5d037f52183959b0039c4eff4becdab920e62f7",
+  "bundle_digest": "8ddb3e9fed1606b03c89c433473dbebc2a75f36538f2d2e86b551477b3e69d13",
   "plugins": [
     {
       "id": "ahmadibrahim4geo.gis-development-skills",
@@ -16,8 +16,8 @@
       "description": "The Heart of Geospatial Innovation — By Ahmed Ibrahim",
       "icon": "assets/icon.svg",
       "version": "0.4.0",
-      "source_commit": "fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da",
-      "source_digest": "452c172e07b09cb6d2529ef3a29c5eeef1d3d1ce5944d5412fb638c14eb32679",
+      "source_commit": "4b2529157c438bd7e420ac6f2a3ca988a9f0ca2f",
+      "source_digest": "f356c412548d1efb9453766fd5d037f52183959b0039c4eff4becdab920e62f7",
       "plugin_path": "GIS-Development-Skills-Plugins/codex/plugin",
       "manifest_path": "GIS-Development-Skills-Plugins/codex/plugin/.codex-plugin/plugin.json",
       "shared_listing_group": "openai-directory",

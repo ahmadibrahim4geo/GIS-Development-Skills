@@ -4,8 +4,8 @@
   "display_name": "Portable Agent Plugin",
   "phase_status": "ACTIVE_P02",
   "version": "0.4.0",
-  "source_commit": "fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da",
-  "source_digest": "452c172e07b09cb6d2529ef3a29c5eeef1d3d1ce5944d5412fb638c14eb32679",
+  "source_commit": "4b2529157c438bd7e420ac6f2a3ca988a9f0ca2f",
+  "source_digest": "f356c412548d1efb9453766fd5d037f52183959b0039c4eff4becdab920e62f7",
   "carried_components": [
     "skills (41)",
     "references",

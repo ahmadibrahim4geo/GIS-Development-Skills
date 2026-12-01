@@ -1,11 +1,10 @@
 # Project development state — agent handoff
 
 Read with INDEX.md and the linked reports. Independently inspect code and tests.
-Recorded steps: 146
+Recorded steps: 147
 
 ## Latest records
 
-- #0137 [completed] Implemented Git/GitHub engineering (#40), AreaGIS scientific research (#41), and synchronized 34 AAREF rules (related: #0136)
 - #0138 [completed] Sync bilingual docs, site pages, project-wizard, sitemap, and repository-manifest
 - #0139 [completed] Rebuild and verify all 7 plugin packages
 - #0140 [completed] Complete Independent Review (INDEPENDENT_AGENT), DoneProof verification, and 0009 closure
@@ -15,6 +14,7 @@ Recorded steps: 146
 - #0144 [completed] Merge to main (763fb74), pass all 5 GitHub Actions workflows, and verify live GitHub Pages (related: #0143)
 - #0145 [completed] Resolve Plan 0010 independent review notes, finalize DoneProof, and close journal (related: #0144)
 - #0146 [completed] Update INDEX/STATE, close superseded plan 0001, and sync plugin index.json with v0.4.0 commit fa15f97 (related: #0145)
+- #0147 [completed] Polish index.html and assets/home-redesign.css UI/UX with Brand Kit 3.1, Impeccable, UDIES, and WCAG 2.2 AA
 
 ## Open/blocked records (confirm whether still applicable)
 

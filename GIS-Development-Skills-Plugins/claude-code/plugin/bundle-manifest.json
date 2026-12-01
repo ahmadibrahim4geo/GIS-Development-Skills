@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "5a1d68b004f655664b11e22017ce48ef308d967621fe436bde7e4a950ce9ddbb",
+  "content_sha256": "bec5a1fb74770a8e10945f3cd65f68a89213dd594724a65f3be659633e771d9e",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,7 +16,7 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 6403250,
+  "expanded_bytes": 6421416,
   "file_count": 827,
   "files": [
     {
@@ -26,12 +26,12 @@
     },
     {
       "path": ".claude-plugin/marketplace.json",
-      "sha256": "71d55c9034c13fbbb6ddf3e0eb46317461ae7f603120685813abfabaedd1656f",
+      "sha256": "52fc7f372aa60eba9e8aab2c998ab6384753ef0956dfe38f9abcde75262133ac",
       "size": 1169
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "c53d96b58e81b9751e088ad9dbbe903b8c52e2c81fb1b14bfc2227355e5ff81f",
+      "sha256": "7f1d9173481343c3630760b7a7f8ba2d550a996fa2e16c831f93971b80413791",
       "size": 1114
     },
     {
@@ -231,8 +231,8 @@
     },
     {
       "path": "assets/home-redesign.css",
-      "sha256": "31adc35bfe480ac2df9cdcfa98978f7e7a0ab8c2edc0899774a47c3c6617604b",
-      "size": 15297
+      "sha256": "80a4ff7c2f9db3bd555824da5d9808bb99a402e3cf6d38b96a498284e0e93084",
+      "size": 22556
     },
     {
       "path": "assets/icon.svg",
@@ -2201,8 +2201,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "7af472ab9d265c2b7866246f29386ea1ebc4f8e03786f58e7716b661f1abf816",
-      "size": 175516
+      "sha256": "804b7715068c5fa548e4117edeafb24793f2f8ee0f779d08ef2746b26804af12",
+      "size": 186423
     },
     {
       "path": "native_tests/README.md",
@@ -4207,7 +4207,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da",
+  "source_commit": "4b2529157c438bd7e420ac6f2a3ca988a9f0ca2f",
   "source_roots": [
     ".github",
     "assets",
