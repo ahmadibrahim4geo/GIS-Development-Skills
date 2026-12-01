@@ -8,7 +8,7 @@ license: MIT
 
 **Free-first default:** Follow [no-cost GIS workflow and licensing policy](../../references/free-first-policy.md). Do not silently require paid GIS execution, LLM/API credits or expiring trials. Disclose vendor-license limits and offer a separately tested analogous free route where feasible.
 
-Use when the deliverable is a Web GIS product (`W01–W12`), PWA, browser spatial editor/EO viewer, or mapping UI in a desktop shell. For cross-engine choice, multi-engine compositions, or framework selection, invoke [Geospatial Engine Selection](../geospatial-engine-selection/SKILL.md) rather than forcing one stack; the existing [project catalog](../../references/project-catalog.json) and [GIS software source registry](../../references/gis-software-source-registry.md) remain the single source of truth.
+Use when the deliverable is a Web GIS product (`W01–W12`), PWA, browser spatial editor/EO viewer, or mapping UI in a desktop shell (general non-GIS marketing/SaaS sites route to [Web Design & Development](../web-design-development/SKILL.md), while web UI polish pairs with [Impeccable #1](../../references/impeccable-integration.md) and [Modern Web Guidance](../modern-web-guidance/SKILL.md)). For cross-engine choice, multi-engine compositions, or framework selection, invoke [Geospatial Engine Selection](../geospatial-engine-selection/SKILL.md) rather than forcing one stack; the existing [project catalog](../../references/project-catalog.json) and [GIS software source registry](../../references/gis-software-source-registry.md) remain the single source of truth.
 
 ## Web GIS Reference Guides (Progressive Disclosure)
 

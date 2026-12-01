@@ -1,10 +1,11 @@
 {
   "schema_version": "1.0",
-  "documentation_version": "0.3.5",
-  "skill_count": 37,
+  "documentation_version": "0.4.0",
+  "skill_count": 41,
   "skill_ids": [
     "agent-development-journal",
     "arcgis-toolbox-engineering",
+    "automated-geospatial-research",
     "clean-room-reference-implementation",
     "completion-evidence",
     "coordinate-reference-systems",
@@ -28,6 +29,7 @@
     "gis-security-guardian",
     "gis-ui-command-audit",
     "gis-ui-ux-design-testing",
+    "git-github-repository-engineering",
     "global-mapper-development",
     "kml-kmz-engineering",
     "mcp-integration-and-tool-orchestration",
@@ -36,12 +38,14 @@
     "qgis-engine-integration",
     "qgis-plugin-development",
     "remote-sensing-pipelines",
+    "software-engineering-and-architecture",
     "spatial-databases",
     "system-capabilities-and-permissions",
     "terrain-hydrology-lidar",
-    "visual-asset-discovery-integration"
+    "visual-asset-discovery-integration",
+    "web-design-development"
   ],
-  "reference_count": 461,
+  "reference_count": 464,
   "api_count": 53,
   "data_repository_count": 26,
   "generated_from": [

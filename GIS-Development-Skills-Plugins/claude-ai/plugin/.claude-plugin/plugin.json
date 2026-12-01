@@ -5,7 +5,7 @@
   "description": "The Heart of Geospatial Innovation \u2014 By Ahmed Ibrahim",
   "icon": "../assets/icon.svg",
   "shared_payload_with": "claude-code",
-  "version": "0.3.5",
-  "source_digest": "0ecbad2a38a470cccccb8b3b0e683939bd02e4f7678b27d7aa89749b38054cb0",
+  "version": "0.4.0",
+  "source_digest": "58b968e2eaa98fb90ae1a5be00003ab55b23c4bc982ee4101ebd421caa63f12c",
   "entrypoint": "SKILL.md"
 }

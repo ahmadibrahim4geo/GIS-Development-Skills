@@ -21,6 +21,10 @@ Reproduce observable functionality and interoperable data behavior of reference 
 
 Strict clean-room claims require enforceable team/context separation and documented information barriers. AI agents sharing the same context are **not** a strict clean room; describe that as reference-driven independent implementation instead.
 
+## Authorized Provider Boundaries (`ACT-RE-01`)
+
+When optional local inspection tools (`craft-anything-cli` / `rea-agents`) are present on host PATH, run read-only diagnostics (`capabilities`, `doctor`, `triage`, static inspection) exclusively against **user-owned repositories, audited open-source code, or synthetic fixtures** with documented evidence in [provider-verification-log.md](../../references/software-engineering/provider-verification-log.md). Refuse requests to bypass licensing/DRM, inspect unauthorized binaries, extract credentials, or copy proprietary UI assets/icons.
+
 ## Workflow
 INTENT -> reference inventory -> allowed observation -> behavior specification -> provenance/license gate -> independent design -> implementation -> unit/integration/UI tests -> reference parity matrix -> evidence-based acceptance -> release.
 

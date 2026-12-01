@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "sequence": 138,
+  "timestamp_utc": "2026-12-01T11:20:27+00:00",
+  "kind": "implementation",
+  "status": "completed",
+  "summary": "Sync bilingual docs, site pages, project-wizard, sitemap, and repository-manifest",
+  "details": "Updated project-wizard.html, sitemap.xml, index.html, explorer.html, README/README.ar, HOW_TO_USE/HOW_TO_USE.ar, CHANGELOG.md; rebuilt repository-manifest.json (41 skills / 464 references / 53 APIs / 26 repos); passed 28/28 website tests.",
+  "references": [],
+  "task_id": "T7_SYNC_BILINGUAL_DOCS",
+  "plan_revision": "r1",
+  "changed_files": [
+    "project-wizard.html",
+    "sitemap.xml",
+    "references/repository-manifest.json"
+  ],
+  "tests": [
+    "website+manifest-suite"
+  ],
+  "test_result": "passed",
+  "commit": "",
+  "previous_hash": "69f905f7e458edef9521d7c07b59911445d5efe9fc09ac5b59c29f14e4aaf86c",
+  "hash": "379868a264d0a8799186d3522d5a0876ef4ff19009d87d4206e97addd2a28110"
+}

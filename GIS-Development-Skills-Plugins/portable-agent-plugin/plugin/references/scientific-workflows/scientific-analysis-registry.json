@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "registry_id": "automated-geospatial-research-domains",
+  "upstream_reference": {
+    "name": "AreaGIS Kit",
+    "url": "https://github.com/Praddy-GByte/areagiskit",
+    "pinned_sha": "8483508028e3e66c65f77c0a6abdf920cde15695",
+    "author": "Pradeepika Kaushik",
+    "code_license": "GPL-3.0-or-later + NOTICE Section 7",
+    "mit_repo_isolation": "Zero GPL upstream code vendored in this MIT repository; methodology, scientific validation gates, and dataset license boundaries encoded independently."
+  },
+  "confidence_grades": ["High", "Medium", "Low", "Not assessed"],
+  "domains": [
+    {
+      "domain_id": "floodstudy",
+      "title": "Flood Hazard, Inundation, Discharge & Vulnerability",
+      "upstream_modules": ["kits/floodstudy.py", "kits/flood/{cnn,depth,design,ems,extra,fuse,gfm,hydro,impact,report_flood,response,suscept}.py"],
+      "primary_inputs": ["Sentinel-1 RTC", "Copernicus Global Flood Monitoring (GFM)", "GloFAS v2.1 / v4 river discharge", "ASF Global 30 m HAND", "Copernicus DEM GLO-30", "JRC Global Surface Water", "Huizinga depth-damage curves", "Meta HRSL / RWI (NC!)"],
+      "mandatory_scientific_gates": [
+        "Separate observed SAR water masks, HAND terrain proxies, and modeled GloFAS discharge rather than conflating return periods.",
+        "Switch off Meta RWI (CC BY-NC 4.0) and Open-Meteo free API on commercial consultancy projects.",
+        "Validate permanent water (JRC GSW) separation before claiming flood extent."
+      ]
+    },
+    {
+      "domain_id": "lulc",
+      "title": "Multi-Epoch Land Use / Land Cover Classification & Landscape Change",
+      "upstream_modules": ["kits/lulckit.py", "kits/lulc/{accuracy,annual,change,classify,compare,composite,extra,landscape,models,rf,s2map,userdata}.py"],
+      "primary_inputs": ["Sentinel-2 L2A", "Impact Observatory 10 m LULC v02", "ESA WorldCover 2021", "GHSL R2023A", "User training signatures"],
+      "mandatory_scientific_gates": [
+        "Inspect Sentinel-2 L2A processing baseline BOA offset (-1000 DN shift post-04.00) before spectral math.",
+        "Enforce spatially-blocked cross-validation (never random pixel split) for accuracy metrics (Kappa / F1 / Producer-User accuracy).",
+        "Report transition matrix area in true equal-area projection units (m2 / km2), never EPSG:4326 degree squares."
+      ]
+    },
+    {
+      "domain_id": "landslide",
+      "title": "Landslide Susceptibility, Triggering, Runout & Infrastructure Exposure",
+      "upstream_modules": ["kits/landslidestudy.py", "kits/landslide/{context,dating,detect,geology,hazard,ml,models,report_landslide,runout,seismic,stability,terrain}.py"],
+      "primary_inputs": ["Copernicus DEM GLO-30", "SoilGrids 250 m (ISRIC)", "Macrostrat lithology API", "USGS ShakeMap", "GEM PGA 475-yr (NC-SA!)", "NASA POWER rain", "Sentinel-2 post-event"],
+      "mandatory_scientific_gates": [
+        "Switch off GEM Global Seismic Hazard Map (CC BY-NC-SA 4.0) when commercial use applies.",
+        "Distinguish static topographic susceptibility (slope, curvature, lithology, HAND) from dynamic rainfall/seismic triggers.",
+        "Require independent landslide inventory points or state confidence as Low / exploratory heuristic."
+      ]
+    },
+    {
+      "domain_id": "cropstudy",
+      "title": "Agricultural Phenology, Crop Health, Moisture, Yield & Fire",
+      "upstream_modules": ["kits/cropstudy.py", "kits/crop/{modis,report_crop,series,soil,types,water,yieldfield}.py"],
+      "primary_inputs": ["Sentinel-2 L2A", "MODIS MOD13Q1 / MCD64A1", "NASA POWER soil wetness GWETROOT/GWETTOP", "USDA CDL (US validation)", "LANID-US"],
+      "mandatory_scientific_gates": [
+        "Apply exact L2 scale/offset per sensor and cloud/snow QA masking prior to NDVI/EVI/NDWI/NDMI curves.",
+        "Do not extrapolate US-calibrated CDL/LANID assumptions blindly outside validated agro-ecological zones."
+      ]
+    },
+    {
+      "domain_id": "urbanstudy",
+      "title": "Urban Heat Island, Air Quality, Built Growth, LCZ & Accessibility",
+      "upstream_modules": ["kits/urbanstudy.py", "kits/urban/{city,climate,heat,network,report_urban,surface,utci,wealth}.py"],
+      "primary_inputs": ["Landsat C2 Level-2 thermal/SR", "MODIS LST MOD11A1/MYD11A1", "Sentinel-5P TROPOMI NO2", "Global LCZ map", "OpenStreetMap Overpass (ODbL)", "Meta HRSL / RWI (NC!)"],
+      "mandatory_scientific_gates": [
+        "Apply Landsat C2 L2 optical scale (0.0000275 * DN - 0.2) and thermal (0.00341802 * DN + 149.0 K) correctly; distinguish LST (surface) from 2 m UTCI air temperature.",
+        "Comply with OSM ODbL 1.0 share-alike attribution and exclude CC BY-NC RWI for commercial reports."
+      ]
+    },
+    {
+      "domain_id": "healthstudy",
+      "title": "Spatial Epidemiology, Exposure Surface & Facility Accessibility",
+      "upstream_modules": ["kits/healthstudy.py", "kits/health/{advanced,extra,forecast,report_health,stats}.py"],
+      "primary_inputs": ["User anonymized case/facility tables", "OSM road network / ODbL", "Meta HRSL 30 m population", "MODIS climate / CAMS PM2.5"],
+      "mandatory_scientific_gates": [
+        "Prohibit logging or exporting raw patient PII / household-exact coordinates in public artifacts; aggregate cleanly to administrative/hex privacy cells.",
+        "Separate Euclidean buffers from real network travel-time isochrones and distinguish ecological association from causation."
+      ]
+    }
+  ]
+}

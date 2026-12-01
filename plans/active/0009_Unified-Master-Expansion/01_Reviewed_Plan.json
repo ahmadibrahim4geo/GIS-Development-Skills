@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "request_id": "GIS-UNIFIED-EXPANSION-0009",
+  "revision": "r1",
+  "intent_revision": "r1",
+  "original_request": "Complete and unify all four Master Expansion plans (Plan 01 v1.2, ENG-ACT, SEC-COM-PAY, and Impeccable Priority #1) into GIS Development Skills with verified sources, security hardening, skill activation evidence, UDIES, Web/ANIM/SEO, SWE architecture, Git/GitHub lifecycle, AreaGIS scientific workflows, 7-platform plugins, bilingual docs/site, and honest DoneProof.",
+  "language": "ar",
+  "status": "approved",
+  "reasoning_level": "L4",
+  "impact_class": "I2",
+  "approval": {
+    "approved_by_user": true,
+    "approved_revision": "r1",
+    "high_risk_approved": false
+  },
+  "approval_evidence_ref": "plans/active/0009_Unified-Master-Expansion/REQUEST.md",
+  "goal": "Integrate all four unified expansion plans across canonical skills, references, schemas, scripts, tests, bilingual web/docs, and all 7 plugin targets while preserving all existing 37 skills, AAREF governance, Brand Kit 3.1, and honest T0-T4 runtime boundaries.",
+  "target": "Canonical GIS Development Skills repository and its 7 deterministic plugin packages (excluding remote Git push, Pages publish, global package installs, and absent external runtimes).",
+  "desired_outcomes": [
+    "Complete verified upstream SHA and license audit (P01/E01/S01/IMP-01) with zero GPL copying and hard Impeccable live-mode safety gate.",
+    "Upgrade orchestration, AAREF, Skill Activation Lifecycle (ACT-01..09), and Security Guardian (SEC-SECRET/SEC-W/RATE/AUTH/DATA/FILE).",
+    "Integrate Impeccable Priority #1 and UDIES with Web/ANIM/SEO, Cross-Stack SWE, Payments/Contact/Uploads, Git/GitHub, and AreaGIS 6-domain research skills (37 -> 41 canonical skills).",
+    "Synchronize bilingual docs, README/CHANGELOG, index/explorer/wizard, manifest, and all 7 plugin bundles with passing validators, tests, DoneProof, and journal."
+  ],
+  "success_criteria": [
+    "All Plan 0009 repository validators, security audit, policy audit, skill graph audit, manifest check, and test suites pass after final canonical edits.",
+    "All 7 plugin bundles rebuild cleanly and pass pipeline --check-only with UP_TO_DATE and manifest/secret parity.",
+    "DoneProof acceptance report passes verify_completion.py against this plan with honest review_mode and explicit NOT RUN/BLOCKED reporting for absent native/external runtimes."
+  ],
+  "assumptions": [
+    "Local Windows host provides Python 3.14.7, Node v26.7.0, Git 2.53.0, dotnet, craft-anything-cli 0.6.1, rea-agents 6.7.0, modern-web-guidance 1.0.1, and ui-ux-pro-max.",
+    "Absent native ArcGIS Pro, QGIS, GDAL CLI, SAST binaries, Playwright, and remote Git push/Pages deploy remain NOT RUN / BLOCKED pending external availability and explicit user confirmation."
+  ],
+  "open_questions": [],
+  "constraints": [
+    "Never modify D:/My Software/Skills/New folder, testing data/, plans/active/0001_Engineering-Suite/, or plans/active/0007_Master-Integration/.",
+    "Enforce IMPECCABLE_LIVE_COPY_AGENT=off and keep AreaGIS GPL-3.0-or-later code outside this MIT repo.",
+    "Do not run git push, create GitHub releases, install global OS tools, or claim simulated native GIS/browser results."
+  ],
+  "non_goals": [
+    "Remote GitHub push, PR creation, or live GitHub Pages deployment (P14 blocked awaiting explicit authorization).",
+    "Live payment processing, live external email delivery, or native ArcGIS/QGIS GUI execution without installed runtimes."
+  ],
+  "material_unknowns": [
+    "Installed native ArcGIS/QGIS/GDAL/Playwright/SAST binary behavior on host remains unknown and explicitly marked NOT_RUN."
+  ],
+  "inferred_assumptions": [
+    "Consolidating UDIES/Impeccable #1, PAY, COM/FILE, and CACHE/JOB/LOAD into 4 minimal new skills plus shared references maximizes routing clarity without skill bloat."
+  ],
+  "protected_inputs": [
+    "D:/My Software/Skills/New folder/",
+    "testing data/",
+    "plans/active/0001_Engineering-Suite/",
+    "plans/active/0007_Master-Integration/"
+  ],
+  "decision_capsules": [
+    {
+      "decision_id": "DEC-0009-UNIFIED-EXPANSION",
+      "question": "Minimal skill topology across Plans 01-04",
+      "selection": "Add 4 new canonical skills (web-design-development, git-github-repository-engineering, automated-geospatial-research, software-engineering-and-architecture) and consolidate cross-cutting frameworks into shared references/validators.",
+      "short_rationale": "Preserves Single Accountable Owner and avoids duplicate routers across existing 37 skills.",
+      "review_mode": "SELF_REVIEW"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T0_BASELINE_AUDIT",
+      "title": "Baseline, unified plan, traceability matrix, and upstream SHA/license audit",
+      "description": "Record P00 baseline on HEAD ff570b7, pin upstream repo SHAs and licenses, compile unified traceability and test matrices, and register quarantined skill/GIS catalog updates.",
+      "priority": "must",
+      "kind": "planning",
+      "owner_skill": "geospatial-engine-selection",
+      "skills": ["geospatial-engine-selection", "gis-security-guardian"],
+      "depends_on": [],
+      "risk": "low",
+      "acceptance_criteria": [
+        "Baseline JSON, unified traceability matrix, master test matrix, and pinned-SHA upstream license audit saved under plans/active/0009_Unified-Master-Expansion/.",
+        "references/external-agent-skills-registry.json, project-catalog.json, and engine-capability-profiles.json pass validate_catalog.py and validate_engine_profiles.py."
+      ],
+      "tools": [{"tool_id": "host.read-only-git-ls-remote", "side_effect": "read"}]
+    },
+    {
+      "id": "T1_ORCH_ACTIVATION",
+      "title": "AAREF, orchestration, and Skill Activation Lifecycle ACT-01..09",
+      "description": "Implement Skill Activation Lifecycle, Grill Me/Karpathy/Superpowers integrations, contextual routing, GAIB ACT-EVAL metrics, and updated AAREF rule registry.",
+      "priority": "must",
+      "kind": "orchestration",
+      "owner_skill": "geospatial-engine-selection",
+      "skills": ["geospatial-engine-selection", "gis-security-guardian", "prompt-intent-orchestrator", "completion-evidence"],
+      "depends_on": ["T0_BASELINE_AUDIT"],
+      "risk": "medium",
+      "acceptance_criteria": [
+        "Activation matrix, ACT-01..09 evidence contract, extended intent_router/skill_readiness/contextual_routing/evaluate_agent, and rule-registry updates pass audit_agent_policy.py and unit tests."
+      ],
+      "tools": [{"tool_id": "host.local-python-test", "side_effect": "read"}]
+    },
+    {
+      "id": "T2_SECURITY_PROVIDERS",
+      "title": "Security Guardian hardening and E04 local provider smoke checks",
+      "description": "Add SEC-SECRET-01..12, SEC-W01..28, RATE/AUTH/DATA/FILE controls, Impeccable live-mode gate, expanded security_audit.py/security_guardian.py checks, and safe fixture smoke checks on craft-anything-cli and rea-agents.",
+      "priority": "must",
+      "kind": "security",
+      "owner_skill": "spatial-databases",
+      "skills": ["spatial-databases", "gis-security-guardian"],
+      "depends_on": ["T1_ORCH_ACTIVATION"],
+      "risk": "medium",
+      "acceptance_criteria": [
+        "Security audit script detects synthetic canary secrets, ZIP traversal/ratio/extension traps, and IMPECCABLE_LIVE_COPY_AGENT=off compliance without printing matched secret strings.",
+        "craft-anything-cli and rea-agents read-only fixture smoke checks and unauthorized bypass refusal checks are recorded accurately."
+      ],
+      "tools": [{"tool_id": "host.local-cli-read-only", "side_effect": "read"}]
+    },
+    {
+      "id": "T3_UDIES_IMPECCABLE_WEB",
+      "title": "Impeccable Primary Design #1, UDIES, Web Design/SEO, and ANIM 3D motion",
+      "description": "Integrate Impeccable #1 (24 commands, M3, Elaya, Vida Arabic, 8x0-2 scoring) into UDIES, add web-design-development skill covering HTML/CSS/JS/SEO-01..38/ANIM §5.9, and update Modern Web Guidance + UI/UX skills.",
+      "priority": "must",
+      "kind": "web-design",
+      "owner_skill": "modern-web-guidance",
+      "skills": ["modern-web-guidance", "gis-ui-ux-design-testing", "gis-internationalization-arabic", "gis-security-guardian"],
+      "depends_on": ["T2_SECURITY_PROVIDERS"],
+      "risk": "medium",
+      "acceptance_criteria": [
+        "Impeccable #1 CONDITIONAL_SHARED integration, UDIES 8-axis rubric, M3 13-concept coverage, SEO-01..38, ANIM §5.9 specs, and web-design-development skill pass skill pack and routing tests."
+      ],
+      "tools": [{"tool_id": "host.node-check", "side_effect": "read"}]
+    },
+    {
+      "id": "T4_SWE_PERF_PAY_COM",
+      "title": "Cross-stack SWE, performance/cache/jobs, payments PAY-01..24, and contact/uploads",
+      "description": "Add software-engineering-and-architecture skill with architecture fitness checks and Humanizer rules, extend PERFORMANCE_RELIABILITY.md (CACHE/JOB/LOAD), and add PAY/COM/FILE contracts plus deterministic offline demos.",
+      "priority": "must",
+      "kind": "architecture",
+      "owner_skill": "geospatial-web-mapping",
+      "skills": ["geospatial-web-mapping", "spatial-databases", "gis-security-guardian"],
+      "depends_on": ["T3_UDIES_IMPECCABLE_WEB"],
+      "risk": "medium",
+      "acceptance_criteria": [
+        "Architecture fitness checks, PAY-01..24 webhook HMAC/idempotency/PCI contracts, COM-01..18/FILE-01..14 validation, and DEMO-01..10 offline fixture demos pass unit and Node contract tests."
+      ],
+      "tools": [{"tool_id": "host.local-python-test", "side_effect": "read"}]
+    },
+    {
+      "id": "T5_GIT_AREAGIS",
+      "title": "Git/GitHub repository lifecycle and AreaGIS automated research workflows",
+      "description": "Add git-github-repository-engineering (GIT-01..30) and automated-geospatial-research (AreaGIS 6-domain methodology, SCI-01..18, GPL/DATA_LICENSES boundaries) plus fixtures and tests.",
+      "priority": "must",
+      "kind": "engineering",
+      "owner_skill": "remote-sensing-pipelines",
+      "skills": ["remote-sensing-pipelines", "geospatial-data-processing", "gis-security-guardian"],
+      "depends_on": ["T4_SWE_PERF_PAY_COM"],
+      "risk": "medium",
+      "acceptance_criteria": [
+        "Git classifier/secret-guard tests pass against isolated temporary bare-remote fixtures and AreaGIS scientific validation/confidence/license-boundary tests pass offline."
+      ],
+      "tools": [{"tool_id": "host.local-git-temp-fixture", "side_effect": "read"}]
+    },
+    {
+      "id": "T6_SYNC_PLUGINS",
+      "title": "Canonical manifest/docs/site sync and 7-platform plugin bundle regeneration",
+      "description": "Synchronize free-first-policy, README/README.ar, HOW_TO_USE/HOW_TO_USE.ar, CHANGELOG, explorer.html, index.html, project-wizard.html, repository-manifest.json, and rebuild all 7 plugins cleanly.",
+      "priority": "must",
+      "kind": "packaging",
+      "owner_skill": "gis-desktop-application-development",
+      "skills": ["gis-desktop-application-development", "gis-internationalization-arabic", "gis-security-guardian"],
+      "depends_on": ["T5_GIT_AREAGIS"],
+      "risk": "medium",
+      "acceptance_criteria": [
+        "build_manifest.py --check, validate_skill_pack.py, and index.html node --check pass across synchronized 41 skills and updated catalog counts.",
+        "All 7 plugin bundles rebuild via Update-All-Plugins.ps1 -BuildOnly / pipeline.py --build-only and pass pipeline.py --check-only with UP_TO_DATE."
+      ],
+      "tools": [{"tool_id": "host.plugin-pipeline-build", "side_effect": "write"}]
+    },
+    {
+      "id": "T10_FINAL_ACCEPTANCE",
+      "title": "Final offline verification, DoneProof, journal closure, and Arabic report",
+      "description": "Execute full repository validators, test suites, behavioral GAIB ACT-EVAL, plugin parity tests, DoneProof validation, append-only journal checkpoint, and final Arabic acceptance report.",
+      "priority": "must",
+      "kind": "qa",
+      "owner_skill": "gis-ui-ux-design-testing",
+      "skills": ["gis-ui-ux-design-testing", "gis-security-guardian", "completion-evidence", "agent-development-journal"],
+      "depends_on": ["T6_SYNC_PLUGINS"],
+      "risk": "low",
+      "acceptance_criteria": [
+        "All canonical validators (validate_catalog, validate_api_catalog, validate_data_repositories, validate_engine_profiles, validate_skill_pack, audit_skill_graph, audit_agent_policy, security_audit, build_manifest --check) pass with zero errors.",
+        "Offline unit tests, Web GIS Node tests, Mobile GIS tests, plugin lifecycle/platform tests, and GAIB ACT-EVAL benchmark pass on final canonical files with absent T2-T4 runtimes explicitly labeled NOT RUN or BLOCKED.",
+        "All 7 plugin packages pass pipeline.py --check-only with UP_TO_DATE and zero leaked secrets or excluded dev files.",
+        "Append-only development journal, checkpoint, DoneProof report, and bilingual documentation/CHANGELOG sync are verified and self-consistent."
+      ],
+      "tools": [{"tool_id": "host.local-python-test", "side_effect": "read"}]
+    }
+  ]
+}

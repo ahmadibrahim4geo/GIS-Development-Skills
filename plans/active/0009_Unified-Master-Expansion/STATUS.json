@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "0009",
+  "request_id": "GIS-UNIFIED-EXPANSION-0009",
+  "title": "Unified Master Expansion (Plans 01–04: Master v1.2, ENG-ACT, SEC-COM-PAY, Impeccable #1)",
+  "predecessor_plan": "plans/active/0007_Master-Integration",
+  "status": "COMPLETED_WITH_ENV_NOT_RUN",
+  "completed_phases": [
+    "P00_E00_S00_IMP00",
+    "T0_BASELINE_AUDIT",
+    "T1_ORCH_ACTIVATION",
+    "T2_SECURITY_PROVIDERS",
+    "T3_UDIES_IMPECCABLE_WEB",
+    "T4_SWE_PERF_PAY_COM",
+    "T5_GIT_AREAGIS",
+    "T7_SYNC_BILINGUAL_DOCS",
+    "T6_SYNC_PLUGINS",
+    "T10_FINAL_ACCEPTANCE"
+  ],
+  "current_phase": "T10_FINAL_ACCEPTANCE",
+  "blocked_phases": [
+    "P14_REMOTE_HOLD"
+  ],
+  "not_run_runtimes": [
+    "ArcGIS Pro / arcpy",
+    "QGIS / qgis_process",
+    "GDAL CLI (ogr2ogr, gdalinfo)",
+    "Playwright / live Chromium visual harness",
+    "External SAST/Dast/Malware CLIs (Gitleaks, Bandit, Semgrep, OSV-Scanner, zizmor, ClamAV, k6)",
+    "Optional Python Pillow (PIL.Image) for visual_assets pixel padding check",
+    "Live payment/email providers (Paymob, Stripe, Kashier, Turnstile, Formspree, Web3Forms, Mailpit)",
+    "Remote Git push, GitHub Release, live GitHub Pages verify, Update-All-Plugins.ps1 under Restricted host policy, and Update-My-Platforms.ps1"
+  ],
+  "master_plan_doc": "plans/active/0009_Unified-Master-Expansion/01_Unified_Master_Plan.md",
+  "reviewed_plan": "plans/active/0009_Unified-Master-Expansion/01_Reviewed_Plan.json",
+  "traceability_matrix": "plans/active/0009_Unified-Master-Expansion/02_Unified_Traceability_Matrix.json",
+  "upstream_audit": "plans/active/0009_Unified-Master-Expansion/03_Upstream_Sources_and_Licenses_Audit.json",
+  "test_matrix": "plans/active/0009_Unified-Master-Expansion/04_Master_Test_Matrix.json",
+  "baseline_report": "plans/active/0009_Unified-Master-Expansion/00_P00_BASELINE.json",
+  "revision": 1,
+  "evidence": [
+    "plans/active/0009_Unified-Master-Expansion/00_P00_BASELINE.json",
+    "plans/active/0009_Unified-Master-Expansion/03_Upstream_Sources_and_Licenses_Audit.json",
+    "reports/gaib/0009_ACT_EVAL_OBSERVED.json",
+    "reports/INDEPENDENT_REVIEW_0009.md",
+    "reports/plugin-lifecycle/037_PLUGIN_LIFECYCLE.json",
+    "reports/0009_FINAL_DONEPROOF.json",
+    "reports/0009_FINAL_ACCEPTANCE.ar.md"
+  ]
+}

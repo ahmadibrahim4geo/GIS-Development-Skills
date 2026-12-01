@@ -22,5 +22,6 @@ license: MIT
 - Null/empty/invalid or mixed geometry, duplicate asset IDs, cross-SRID joins and geographic-distance confusion.
 - False dangles from legitimate terminals, non-noded intersections, and misinterpreted 3D network endpoints.
 - Query plan on indexed vs unindexed **sandbox** data with large and skewed geometries.
+- Multi-tenant Row-Level Security (`DATA-01..07` in [Rate/Auth/Data Fix Kit](../../references/security/rate-auth-data-hardening.md)): transaction-scoped `tenant_id` policies (`FORCE ROW LEVEL SECURITY`), integer minor-unit ledger constraints, and cross-tenant IDOR negative queries.
 
 Start with [sample PostGIS SQL](../../examples/spatial-sql/postgis_network_index.sql), [production examples](../../examples/README.md) and [the quality benchmark](../../docs/QUALITY_BENCHMARK.md). No native database instance is exercised in generic GitHub CI.

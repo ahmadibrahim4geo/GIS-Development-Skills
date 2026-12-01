@@ -147,3 +147,12 @@ and external skill candidate-only registration. Keep the existing project
 journal, CRS/scientific quality rules and DoneProof evidence contract as the
 single sources of truth. Actual skill execution, Windows GUI tests, IDE
 discovery, security scanners and native T2–T4 require available host tools.
+
+## Skill Activation Lifecycle (`ACT-01..09`) & Design Intelligence Precedence
+
+Every skill selected during `ROUTED` transitions explicitly through the 8-state activation lifecycle (+ blocked/fallback states) defined in [skill-activation-matrix.json](orchestration/skill-activation-matrix.json) and [activation-evidence-contract.md](software-engineering/activation-evidence-contract.md):
+`DISCOVERED -> SELECTED -> LOADED -> REQUIREMENTS_RESOLVED -> PREFLIGHT_CHECKED -> VERIFIED_READY -> APPLIED -> VERIFIED_OUTCOME` (with explicit fallback states `FAILED_MISSING_PREREQ`, `BLOCKED_PERMISSION`, `CONFLICT_RESOLVED`, `NOT_APPLICABLE`, `DEGRADED_FALLBACK`).
+
+- **No fake activation:** Listing a skill identifier in chat output is `SELECTED` only; it never counts as `LOADED`, `PREFLIGHT_CHECKED`, `APPLIED`, or `VERIFIED_OUTCOME`.
+- **Impeccable Priority #1 (`CONDITIONAL_SHARED`):** Whenever the request touches websites, landing pages, dashboards, interactive components, HTML/CSS/JS UI, mobile UI, or UI redesign/audit/polish/animation, activate **Impeccable** as Primary Design Intelligence (#1) paired with [Modern Web Guidance](modern-web-guidance-workflow.md), [UI/UX Design & Testing](../skills/gis-ui-ux-design-testing/SKILL.md), and `ui-ux-pro-max`. Enforce **`IMPECCABLE_LIVE_COPY_AGENT=off`** to block unsanctioned live CLI sub-agent bypasses, and never override Brand Kit 3.1, WCAG 2.2 AA contrast, RTL typography, security, or cartographic precision.
+- **Cross-Plan Specialist Consolidation:** Non-GIS general web/SEO/motion routes to `web-design-development`; project Git/GitHub lifecycle routes to `git-github-repository-engineering`; 6-domain automated scientific studies route to `automated-geospatial-research`; cross-stack SWE architecture/TDD/review/Humanizer acts as supporting specialist via `software-engineering-and-architecture`; security/rate/auth/data/payments/contact/uploads enforce [GIS Security Guardian](../skills/gis-security-guardian/SKILL.md) invariants before ship claims.

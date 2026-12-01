@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "matrix_id": "UNIFIED-MASTER-TEST-MATRIX-0009",
+  "generated_on": "2026-12-01",
+  "families": {
+    "ACT": {"count": 15, "range": "ACT-T01..ACT-T15", "suite": "tests/test_skill_activation_evidence.py"},
+    "ENG": {"count": 12, "range": "ENG-T01..ENG-T12", "suite": "tests/test_architecture_fitness.py"},
+    "SC": {"count": 48, "range": "SC-01..SC-48", "suite": "tests/test_security_guardian.py + tests/test_security_pay_com.py"},
+    "IMP": {"count": 22, "range": "IMP-T01..IMP-T22", "suite": "tests/test_impeccable_udies.py + tests/test_contextual_routing.py"},
+    "WEB_ANIM_SEO": {"count": 37, "range": "WEB-T01..15 + AN-T01..12 + SEO-T01..10", "suite": "tests/test_impeccable_udies.py + tests/web-gis/anim_showcase_contract.test.mjs + tests/web-gis/web_gis_contract.test.mjs + tests/test_security_pay_com.py"},
+    "GIT": {"count": 9, "range": "GIT-T01..GIT-T09", "suite": "tests/test_git_repository_delivery.py"},
+    "SCI": {"count": 7, "range": "SCI-T01..SCI-T07", "suite": "tests/test_automated_geospatial_research.py"},
+    "PL_MULTI": {"count": 6, "range": "PL-MULTI-01..PL-MULTI-06", "suite": "plugin-system/tests/test_plugin_lifecycle.py + plugin-system/tests/test_p09_platform_adapters.py"}
+  },
+  "environment_limits": {
+    "offline_t0_t1": "Executable locally and audited cleanly",
+    "external_sast_playwright_gis": "Marked NOT_RUN when binary absent from host PATH",
+    "remote_push_pages_global": "Marked BLOCKED pending explicit owner consent"
+  }
+}

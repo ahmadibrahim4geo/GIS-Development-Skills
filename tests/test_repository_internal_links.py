@@ -36,7 +36,7 @@ class RepositoryInternalLinksTests(unittest.TestCase):
         checked = 0
         for file in sorted(ROOT.rglob("*.md")):
             parts = file.relative_to(ROOT).parts
-            if parts[0] in LOCAL_INPUTS or any(part in {".git", "node_modules", "vendor"} for part in parts):
+            if parts[0] in LOCAL_INPUTS or any(part in {".git", "node_modules", "vendor", ".venv", "venv", ".plugin-staging", ".plugin-local", ".plugin-secrets", ".worktrees"} for part in parts):
                 continue
             for match in LOCAL_LINK.finditer(file.read_text(encoding="utf-8")):
                 target = local_target(file, match.group(1))

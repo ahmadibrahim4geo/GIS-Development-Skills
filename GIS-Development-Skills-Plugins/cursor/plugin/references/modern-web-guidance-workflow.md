@@ -1,6 +1,6 @@
 # Modern Web Guidance and UI/UX Pro Max
 
-Use both providers for new or changed HTML, web interfaces, WebView frontends and the frontend portion of full-stack requests. The [GIS interface skill](../skills/gis-ui-ux-design-testing/SKILL.md) owns usability and acceptance. The [Modern Web Guidance skill](../skills/modern-web-guidance/SKILL.md) coordinates local search and retrieval. Server-only, native desktop UI and text-only edits stay with their existing routes.
+Use both providers alongside **Impeccable Primary Design Intelligence (#1)** ([impeccable-integration.md](impeccable-integration.md), enforcing `IMPECCABLE_LIVE_COPY_AGENT=off`) and [UDIES](unified-design-intelligence.md) for new or changed HTML, web interfaces, WebView frontends and the frontend portion of full-stack requests. The [GIS interface skill](../skills/gis-ui-ux-design-testing/SKILL.md) owns usability and acceptance (and [Web Design & Development](../skills/web-design-development/SKILL.md) owns general non-GIS websites, SEO, and motion). The [Modern Web Guidance skill](../skills/modern-web-guidance/SKILL.md) coordinates local search and retrieval. Server-only, native desktop UI and text-only edits stay with their existing routes.
 
 ## Setup and readiness
 

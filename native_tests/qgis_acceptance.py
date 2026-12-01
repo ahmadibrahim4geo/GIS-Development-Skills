@@ -9,10 +9,11 @@ def run():
                            QgsPointXY, QgsVectorFileWriter, QgsProject)
     from qgis.PyQt.QtCore import QVariant
     from qgis.core import QgsField
-    app = QgsApplication([], False)
-    app.initQgis()
-    try:
-        with tempfile.TemporaryDirectory(prefix="gis_agent_qgis_") as tmp:
+    with tempfile.TemporaryDirectory(prefix="gis_agent_qgis_") as tmp:
+        app = QgsApplication([], False)
+        app.initQgis()
+        layer = check = None
+        try:
             layer = QgsVectorLayer("Point?crs=EPSG:4326", "source", "memory")
             if not layer.isValid():
                 raise AssertionError("PyQGIS memory layer failed")
@@ -35,8 +36,10 @@ def run():
             if not check.isValid() or check.featureCount() != 2 or check.crs().authid() != "EPSG:4326":
                 raise AssertionError("Native QGIS GeoPackage re-read failed")
             print("Native QGIS temporary GeoPackage readback PASS; count=2")
-    finally:
-        app.exitQgis()
+        finally:
+            del check, layer
+            QgsProject.instance().clear()
+            app.exitQgis()
 
 
 if __name__ == "__main__":

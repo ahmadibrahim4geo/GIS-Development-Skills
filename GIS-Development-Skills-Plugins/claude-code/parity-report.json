@@ -3,11 +3,11 @@
   "platform": "claude-code",
   "display_name": "Claude Code",
   "phase_status": "ACTIVE_P09",
-  "version": "0.3.5",
-  "source_commit": "01db0e0065535167dc194bc8e646c009c84ffe71",
-  "source_digest": "0ecbad2a38a470cccccb8b3b0e683939bd02e4f7678b27d7aa89749b38054cb0",
+  "version": "0.4.0",
+  "source_commit": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+  "source_digest": "58b968e2eaa98fb90ae1a5be00003ab55b23c4bc982ee4101ebd421caa63f12c",
   "carried_components": [
-    "skills (37)",
+    "skills (41)",
     "references",
     "schemas",
     "scripts",
@@ -37,5 +37,5 @@
       "alternative": "Canonical repository governance surface"
     }
   ],
-  "notes": "Claude Code package built cleanly (790 files)."
+  "notes": "Claude Code package built cleanly (827 files)."
 }

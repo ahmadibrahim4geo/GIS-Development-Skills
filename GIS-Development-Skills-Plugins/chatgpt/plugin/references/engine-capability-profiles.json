@@ -4,7 +4,7 @@
   "catalog_ref": "references/project-catalog.json",
   "taxonomy_ref": "references/engine-capability-taxonomy.json",
   "policy": "Single unified non-duplicate capability & compatibility index linked 1:1 to project-catalog.json via project_id (REQ-EV2-015, REQ-WM-003). Contains V1/V2 metadata, 18-field verification cards, GDAL transitive edges, non-GitHub official docs, and 45 optional unbundled engineering tools.",
-  "profile_count": 461,
+  "profile_count": 464,
   "non_github_official_docs": [
     {
       "doc_id": "doc-postgresql",
@@ -26232,6 +26232,211 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
+      }
+    },
+    {
+      "profile_id": "praddy-gbyte-areagiskit",
+      "project_id": "praddy-gbyte-areagiskit",
+      "name": "AreaGIS Kit",
+      "entity_type": "Plugin/Add-in",
+      "primary_role": "plugin",
+      "secondary_roles": [
+        "remote-sensing",
+        "terrain",
+        "simulation"
+      ],
+      "platforms": [
+        "qgis",
+        "arcgis-pro",
+        "python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "build_models": [
+        "extend-host",
+        "configure-host",
+        "worker-service"
+      ],
+      "integration_patterns": [
+        "reference-only"
+      ],
+      "capabilities": {
+        "rs.indices": {
+          "support_state": "documented",
+          "confidence_grade": "source-inspected",
+          "evidence_refs": [
+            "https://github.com/Praddy-GByte/areagiskit/blob/8483508028e3e66c65f77c0a6abdf920cde15695/README.md"
+          ]
+        },
+        "rs.classification": {
+          "support_state": "documented",
+          "confidence_grade": "source-inspected",
+          "evidence_refs": [
+            "https://github.com/Praddy-GByte/areagiskit/blob/8483508028e3e66c65f77c0a6abdf920cde15695/kits/lulckit.py"
+          ]
+        },
+        "hydrology.flow_accumulation": {
+          "support_state": "documented",
+          "confidence_grade": "source-inspected",
+          "evidence_refs": [
+            "https://github.com/Praddy-GByte/areagiskit/blob/8483508028e3e66c65f77c0a6abdf920cde15695/kits/floodstudy.py"
+          ]
+        },
+        "simulation.environment": {
+          "support_state": "documented",
+          "confidence_grade": "source-inspected",
+          "evidence_refs": [
+            "https://github.com/Praddy-GByte/areagiskit/blob/8483508028e3e66c65f77c0a6abdf920cde15695/kits/urbanstudy.py"
+          ]
+        }
+      },
+      "relationships": [],
+      "verification_metadata": {
+        "trust_level": "V1",
+        "official_url": "https://github.com/Praddy-GByte/areagiskit",
+        "github_url": "https://github.com/Praddy-GByte/areagiskit",
+        "supported_os": [
+          "windows",
+          "linux",
+          "macos"
+        ],
+        "primary_language": "Python",
+        "license_status": "GPL-3.0-or-later + NOTICE Sec.7 (copyleft, methodology reference-only)",
+        "license_spdx_hint": "GPL-3.0-or-later",
+        "license_reviewed_on": "2026-12-01",
+        "device_requirements": "GDAL/OSGeo runtime for CLI; QGIS/ArcGIS Pro optional",
+        "api_key_or_billing": "Non-commercial exclusions apply to RWI, GEM Seismic Hazard, and Open-Meteo free tier",
+        "offline_rights": "Study code GPL-3.0; external raster datasets streamed on demand under dataset licenses",
+        "dependency_footprint": "Python + OSGeo GDAL/OGR",
+        "security_status": "quarantine-reference-only",
+        "security_notes": "Source-inspected methodology/license only; not bundled; GPL/NC rules strictly enforced.",
+        "last_checked": null,
+        "cost_classification": "open-source",
+        "host_dependency": "QGIS / ArcGIS Pro / Python OSGeo",
+        "version_or_ref": "8483508028e3e66c65f77c0a6abdf920cde15695"
+      }
+    },
+    {
+      "profile_id": "vasturiano-globe-gl",
+      "project_id": "vasturiano-globe-gl",
+      "name": "Globe.GL",
+      "entity_type": "Renderer",
+      "primary_role": "renderer",
+      "secondary_roles": [
+        "3d",
+        "web"
+      ],
+      "platforms": [
+        "web",
+        "3d"
+      ],
+      "languages": [
+        "JavaScript"
+      ],
+      "build_models": [
+        "embedded-engine",
+        "custom-component"
+      ],
+      "integration_patterns": [
+        "reference-only"
+      ],
+      "capabilities": {
+        "render.globe.ellipsoid": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/vasturiano/globe.gl"
+          ]
+        },
+        "render.camera": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/vasturiano/globe.gl"
+          ]
+        }
+      },
+      "relationships": [],
+      "verification_metadata": {
+        "trust_level": "V1",
+        "official_url": "https://github.com/vasturiano/globe.gl",
+        "github_url": "https://github.com/vasturiano/globe.gl",
+        "supported_os": [
+          "browser"
+        ],
+        "primary_language": "JavaScript",
+        "license_status": "verify-upstream",
+        "license_spdx_hint": "MIT (verify upstream)",
+        "license_reviewed_on": "2026-12-01",
+        "device_requirements": "WebGL browser; requires reduced-motion and Canvas/static fallback",
+        "api_key_or_billing": "None",
+        "offline_rights": "Standard open-source package verification required",
+        "dependency_footprint": "Three.js WebGL stack",
+        "security_status": "reviewed-metadata-only",
+        "security_notes": "Reference visualizer only; no GIS projection engine.",
+        "last_checked": null,
+        "cost_classification": "open-source",
+        "host_dependency": "Web browser / Three.js",
+        "version_or_ref": "6820a9c794bddde8e842bb203eaa698f6ed7adfe"
+      }
+    },
+    {
+      "profile_id": "tt-a1i-archify",
+      "project_id": "tt-a1i-archify",
+      "name": "Archify",
+      "entity_type": "CLI",
+      "primary_role": "tool",
+      "secondary_roles": [
+        "architecture-visualization"
+      ],
+      "platforms": [
+        "web",
+        "desktop"
+      ],
+      "languages": [
+        "TypeScript"
+      ],
+      "build_models": [
+        "worker-service",
+        "custom-component"
+      ],
+      "integration_patterns": [
+        "reference-only"
+      ],
+      "capabilities": {
+        "runtime.worker": {
+          "support_state": "documented",
+          "confidence_grade": "source-inspected",
+          "evidence_refs": [
+            "https://github.com/tt-a1i/archify/blob/601d044fcdd86d034e8af0f22807d086e10f3b82/LICENSE"
+          ]
+        }
+      },
+      "relationships": [],
+      "verification_metadata": {
+        "trust_level": "V1",
+        "official_url": "https://github.com/tt-a1i/archify",
+        "github_url": "https://github.com/tt-a1i/archify",
+        "supported_os": [
+          "windows",
+          "linux",
+          "macos"
+        ],
+        "primary_language": "TypeScript",
+        "license_status": "Apache-2.0 (root LICENSE inspected)",
+        "license_spdx_hint": "Apache-2.0",
+        "license_reviewed_on": "2026-12-01",
+        "device_requirements": "Node.js runtime + browser viewer",
+        "api_key_or_billing": "None",
+        "offline_rights": "Apache-2.0 subject to notice retention",
+        "dependency_footprint": "Optional external CLI / visualizer",
+        "security_status": "reviewed-metadata-only",
+        "security_notes": "Render diagrams locally without embedding secrets.",
+        "last_checked": null,
+        "cost_classification": "open-source",
+        "host_dependency": "Node.js + browser",
+        "version_or_ref": "601d044fcdd86d034e8af0f22807d086e10f3b82"
       }
     }
   ]

@@ -6,6 +6,7 @@ This guards archive *structure*, not member payload semantics. It never extracts
 import argparse
 from io import BytesIO
 import json
+import re
 import stat
 import zipfile
 from pathlib import Path, PurePosixPath
@@ -87,6 +88,51 @@ def main(argv=None):
                              max_ratio=args.max_ratio)
     print(json.dumps(result, indent=2))
     return 0 if result["status"] == "pass" else 1
+
+
+MAGIC_SIGNATURES = {
+    ".png": (b"\x89PNG\r\n\x1a\n",),
+    ".pdf": (b"%PDF-",),
+    ".zip": (b"PK\x03\x04", b"PK\x05\x06"),
+    ".kmz": (b"PK\x03\x04", b"PK\x05\x06"),
+    ".gpkg": (b"SQLite format 3\x00",),
+    ".geojson": (b"{", b"["),
+    ".json": (b"{", b"["),
+    ".kml": (b"<",),
+    ".svg": (b"<",),
+}
+
+
+def inspect_upload_candidate(filename, raw_bytes=b"", *, allowed_extensions=(".geojson", ".json", ".kml", ".kmz", ".gpkg", ".png", ".pdf", ".zip"), max_bytes=10 * 1024 * 1024):
+    """Offline FILE-01..14 upload preflight: sanitizes filename, blocks double extensions & magic spoof."""
+    issues = []
+    if not isinstance(filename, str) or not filename.strip():
+        return {"status": "fail", "safe_filename": "", "issues": ["empty-filename"]}
+    clean = filename.strip().replace("\x00", "")
+    if "/" in clean or "\\" in clean or ".." in clean or clean != filename.strip():
+        issues.append("unsafe-filename-path")
+    base = Path(clean).name
+    suffixes = [s.casefold() for s in Path(base).suffixes]
+    ext = suffixes[-1] if suffixes else ""
+    if len(suffixes) > 1 and any(s in {".exe", ".bat", ".cmd", ".ps1", ".sh", ".php", ".js", ".mjs", ".vbs", ".dll"} for s in suffixes):
+        issues.append("double-extension-blocked")
+    if ext not in {e.casefold() for e in allowed_extensions}:
+        issues.append("disallowed-extension")
+    if len(raw_bytes) > max_bytes:
+        issues.append("upload-size-exceeded")
+    stripped = raw_bytes.lstrip()
+    expected = MAGIC_SIGNATURES.get(ext, ())
+    if expected and not any(stripped.startswith(sig) for sig in expected):
+        issues.append("magic-byte-mismatch")
+    if ext == ".svg" and re.search(rb"<\s*(?:script|foreignObject)\b|\bon[a-z]+\s*=|javascript:", stripped, re.I):
+        issues.append("svg-active-script-blocked")
+    return {
+        "status": "pass" if not issues else "fail",
+        "safe_filename": base,
+        "extension": ext,
+        "byte_count": len(raw_bytes),
+        "issues": sorted(set(issues)),
+    }
 
 
 if __name__ == "__main__":

@@ -97,6 +97,41 @@ class SecurityGuardianTests(unittest.TestCase):
             codes = [f["code"] for f in json.loads(process.stdout)["findings"]]
             self.assertIn("remote-pipe-to-shell", codes)
 
+    def test_sc01_02_non_echoing_secret_and_impeccable_live_gate_detection(self):
+        canary_token = "ghp_" + "A1B2C3D4E5F6G7H8I9J0K1L2"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            skill = root / "skills" / "live-bad" / "SKILL.md"
+            skill.parent.mkdir(parents=True)
+            skill.write_text(
+                "---\nname: live-bad\ndescription: bad\n---\n"
+                f"IMPECCABLE_LIVE_COPY_AGENT=on\nTOKEN={canary_token}\n",
+                encoding="utf-8",
+            )
+            (root / ".env").write_text(f"SECRET={canary_token}\n", encoding="utf-8")
+            process = subprocess.run(
+                [sys.executable, str(ROOT / "scripts" / "security_audit.py"), "--root", str(root), "--format", "json"],
+                stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+            )
+            self.assertEqual(1, process.returncode)
+            self.assertNotIn(canary_token, process.stdout)
+            codes = {f["code"] for f in json.loads(process.stdout)["findings"]}
+            self.assertIn("impeccable-live-bypass", codes)
+            self.assertIn("github-pat", codes)
+            self.assertIn("sensitive-root-file", codes)
+
+    def test_file35_39_upload_preflight_blocks_double_ext_spoof_and_svg_xss(self):
+        self.assertEqual("pass", guard.inspect_upload_candidate("study.geojson", b'{"type":"FeatureCollection"}')["status"])
+        dbl = guard.inspect_upload_candidate("parcel.geojson.exe", b"MZ")
+        self.assertEqual("fail", dbl["status"])
+        self.assertIn("double-extension-blocked", dbl["issues"])
+        spoof = guard.inspect_upload_candidate("parcel.png", b"%PDF-1.7 fake")
+        self.assertIn("magic-byte-mismatch", spoof["issues"])
+        svg_xss = guard.inspect_upload_candidate(
+            "icon.svg", b'<svg onload="alert(1)"><script>x</script></svg>', allowed_extensions=(".svg",)
+        )
+        self.assertIn("svg-active-script-blocked", svg_xss["issues"])
+
 
 if __name__ == "__main__":
     unittest.main()

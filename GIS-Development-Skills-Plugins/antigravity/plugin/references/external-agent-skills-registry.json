@@ -1046,6 +1046,323 @@
       "permissions_reviewed": false,
       "approved_for_install": false,
       "auto_execute": false
+    },
+    {
+      "id": "EXT-063",
+      "name": "impeccable",
+      "source": "https://github.com/pbakaus/impeccable",
+      "verified_ref": "d0a9235405a0e7878f6dc674679806d580fd5d8e",
+      "license": "Apache-2.0",
+      "capabilities": [
+        "ui-design-intelligence",
+        "udies-primary",
+        "web-frontend",
+        "design-audit"
+      ],
+      "new_value_vs_existing": "Primary Design Intelligence (#1) across UDIES with 24 commands and 62 anti-slop rules; enforce IMPECCABLE_LIVE_COPY_AGENT=off",
+      "status": "candidate-review-only",
+      "source_plan": "Plan04_IMP-01",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-064",
+      "name": "addyosmani-agent-skills",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "verified_ref": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "license": "MIT",
+      "capabilities": [
+        "software-engineering",
+        "spec-driven",
+        "adr",
+        "code-review"
+      ],
+      "new_value_vs_existing": "26 cross-stack engineering skills covering specs, constraints, doubt-driven review, and frontend engineering",
+      "status": "candidate-review-only",
+      "source_plan": "Plan02_ENG-ACT",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-065",
+      "name": "mattpocock-skills",
+      "source": "https://github.com/mattpocock/skills",
+      "verified_ref": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "license": "MIT",
+      "capabilities": [
+        "structured-interview",
+        "grill-me",
+        "planning"
+      ],
+      "new_value_vs_existing": "Grill-me structured design clarification protocol for ambiguous decisions",
+      "status": "candidate-review-only",
+      "source_plan": "Plan02_ENG-ACT",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-066",
+      "name": "karpathy-guidelines",
+      "source": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "verified_ref": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+      "license": "unverified-no-root-license (frontmatter MIT)",
+      "capabilities": [
+        "coding-discipline",
+        "surgical-changes"
+      ],
+      "new_value_vs_existing": "Reference-only minimal-change, simplicity, and goal-driven coding discipline",
+      "status": "candidate-review-only",
+      "source_plan": "Plan02_ENG-ACT",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-067",
+      "name": "humanizer",
+      "source": "https://github.com/blader/humanizer",
+      "verified_ref": "a32f24407364c74c812b43c15926d638bee1e072",
+      "license": "MIT",
+      "capabilities": [
+        "editorial-quality",
+        "docs-polish"
+      ],
+      "new_value_vs_existing": "Bounded technical documentation clarity gate removing AI writing clichés",
+      "status": "candidate-review-only",
+      "source_plan": "Plan02_ENG-ACT",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-068",
+      "name": "paymob-ai-integration-skill",
+      "source": "https://github.com/PaymobAccept/Paymob-AI-Integration-Skill",
+      "verified_ref": "174b95ac5faca2eaae8a4941e5a1dfc1e1232680",
+      "license": "MIT",
+      "capabilities": [
+        "payments-checkout",
+        "webhooks-hmac",
+        "sandbox-testing"
+      ],
+      "new_value_vs_existing": "Paymob Intention v1 and HMAC callback verification patterns for MENAP commerce",
+      "status": "candidate-review-only",
+      "source_plan": "Plan03_PAY",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-069",
+      "name": "stripe-ai",
+      "source": "https://github.com/stripe/ai",
+      "verified_ref": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
+      "license": "MIT",
+      "capabilities": [
+        "payments-checkout",
+        "subscriptions",
+        "idempotency"
+      ],
+      "new_value_vs_existing": "Stripe Checkout, PaymentIntents, webhook signature verification, and ledger best practices",
+      "status": "candidate-review-only",
+      "source_plan": "Plan03_PAY",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-070",
+      "name": "supabase-agent-skills",
+      "source": "https://github.com/supabase/agent-skills",
+      "verified_ref": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "license": "MIT",
+      "capabilities": [
+        "postgres-rls",
+        "spatial-db",
+        "auth-isolation"
+      ],
+      "new_value_vs_existing": "Postgres RLS policies, multi-tenant isolation, and SQL performance guidance",
+      "status": "candidate-review-only",
+      "source_plan": "Plan03_DATA",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-071",
+      "name": "material-design-3-ui-skill",
+      "source": "https://github.com/skydashnet/material-design-3-ui-skill",
+      "verified_ref": "82783f76de4a5b08a60421cae935cf8de7ca1ee8",
+      "license": "MIT",
+      "capabilities": [
+        "material-design-3",
+        "design-tokens",
+        "a11y"
+      ],
+      "new_value_vs_existing": "13 Material Design 3 core token, motion, shape, elevation, and WCAG specs",
+      "status": "candidate-review-only",
+      "source_plan": "Plan01_UDIES",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-072",
+      "name": "elaya-ai-design-skills",
+      "source": "https://github.com/elayadesign/ai-design-skills",
+      "verified_ref": "456d9e0d3e2d84c748bb143c6ca3d90c45e16213",
+      "license": "MIT",
+      "capabilities": [
+        "landing-hierarchy",
+        "design-tokens"
+      ],
+      "new_value_vs_existing": "Landing hierarchy and token architecture complement alongside elayadesign/redesign-skill",
+      "status": "candidate-review-only",
+      "source_plan": "Plan01_UDIES",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-073",
+      "name": "elaya-redesign-skill",
+      "source": "https://github.com/elayadesign/redesign-skill",
+      "verified_ref": "7df13f6a289f4a7f91c5fe3efd70f51fd584ec28",
+      "license": "MIT",
+      "capabilities": [
+        "ui-redesign",
+        "token-migration"
+      ],
+      "new_value_vs_existing": "Safe UI redesign audit pattern without breaking domain invariants",
+      "status": "candidate-review-only",
+      "source_plan": "Plan01_UDIES",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-074",
+      "name": "vida-arabic-design-skills",
+      "source": "https://github.com/Vidaaieg/ai-design-skills-arabic",
+      "verified_ref": "f771ba18cbfae5fe08f4433baa61401f5da96fff",
+      "license": "unverified-no-root-license",
+      "capabilities": [
+        "arabic-ui",
+        "rtl-typography"
+      ],
+      "new_value_vs_existing": "Reference-only Arabic RTL UI concepts synthesized in original UDIES guides",
+      "status": "candidate-review-only",
+      "source_plan": "Plan01_UDIES",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-075",
+      "name": "vida-security-audit",
+      "source": "https://github.com/Vidaaieg/vibe-code-security-audit",
+      "verified_ref": "96e7044edb0aa770fea0f4125829ecdfa40e98b7",
+      "license": "unverified-no-root-license",
+      "capabilities": [
+        "security-audit",
+        "web-hardening"
+      ],
+      "new_value_vs_existing": "Reference-only vibe-code pre-launch security concepts synthesized under Security Guardian",
+      "status": "candidate-review-only",
+      "source_plan": "Plan01_SEC",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-076",
+      "name": "better-web-ui",
+      "source": "https://github.com/aladicf/better-web-ui",
+      "verified_ref": "af21dcfa71d83104a9e0beb04ffedf79f800f53c",
+      "license": "Custom modified MIT (non-proprietary restriction)",
+      "capabilities": [
+        "web-frontend",
+        "a11y"
+      ],
+      "new_value_vs_existing": "Quarantined reference-only UI patterns; custom license forbids unrestricted MIT reuse",
+      "status": "candidate-review-only",
+      "source_plan": "Plan04_IMP",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-077",
+      "name": "design-index-and-systems",
+      "source": "https://github.com/WhiteKiwi/design-index",
+      "verified_ref": "c088330fa1b5888fe3d45b01420b961a58f34582",
+      "license": "MIT",
+      "capabilities": [
+        "design-systems",
+        "tokens"
+      ],
+      "new_value_vs_existing": "Design index reference alongside mitaraifail/zero-to-design and frankxai/awesome-design-agent-skills",
+      "status": "candidate-review-only",
+      "source_plan": "Plan01_UDIES",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-078",
+      "name": "git-authoring-and-workflow",
+      "source": "https://github.com/n-shadloo/git-authoring",
+      "verified_ref": "4e0a3786347d2d858b1ba47978e0b95626044f8a",
+      "license": "MIT",
+      "capabilities": [
+        "git-commits",
+        "pr-hygiene",
+        "semver"
+      ],
+      "new_value_vs_existing": "Atomic commit and Git workflow references alongside TitusKirch/skills, oleg-koval/agent-skills, milad-ahmd/agent-skills, and skrrt-sh/skills",
+      "status": "candidate-review-only",
+      "source_plan": "Plan01_GIT",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-079",
+      "name": "github-mcp-server",
+      "source": "https://github.com/github/github-mcp-server",
+      "verified_ref": "707a6bdc903ae95b777136a69cc4469cac091052",
+      "license": "MIT",
+      "capabilities": [
+        "mcp-github",
+        "repo-automation"
+      ],
+      "new_value_vs_existing": "Official optional GitHub MCP integration reference requiring host auth grant",
+      "status": "candidate-review-only",
+      "source_plan": "Plan01_GIT",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
+    },
+    {
+      "id": "EXT-080",
+      "name": "areagiskit",
+      "source": "https://github.com/Praddy-GByte/areagiskit",
+      "verified_ref": "8483508028e3e66c65f77c0a6abdf920cde15695",
+      "license": "GPL-3.0-or-later (NOTICE Sec. 7: credit Pradeepika Kaushik; restrict name/icon)",
+      "capabilities": [
+        "scientific-gis-6-domains",
+        "elevation-climate-water-soil-hazard-urban",
+        "methodological-reference-only"
+      ],
+      "new_value_vs_existing": "Multi-domain scientific GIS methodology reference; isolated from MIT core code due to GPL-3.0-or-later + CC BY-NC dataset exclusions",
+      "status": "reference-only",
+      "source_plan": "Plan01_SCI",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
     }
   ]
 }

@@ -1,129 +1,80 @@
 {
   "schema_version": "1.0",
   "plugin_id": "ahmadibrahim4geo.gis-development-skills",
-  "version": "0.3.5",
-  "source_commit": "01db0e0065535167dc194bc8e646c009c84ffe71",
-  "source_digest": "0ecbad2a38a470cccccb8b3b0e683939bd02e4f7678b27d7aa89749b38054cb0",
-  "bundle_digest": "316f779117974eeca47b1d73db6a520bb6ca64307bfbf20c860abbad888309da",
+  "version": "0.4.0",
+  "source_commit": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+  "source_digest": "58b968e2eaa98fb90ae1a5be00003ab55b23c4bc982ee4101ebd421caa63f12c",
+  "bundle_digest": "534371cedfa92520404e2d602dfe406a74402258e82e39f8a62393bca3bedbda",
   "platforms": {
     "portable": {
       "platform": "portable",
-      "state": "UP_TO_DATE",
+      "state": "BUILT",
       "phase_status": "ACTIVE_P02",
-      "bundle_sha256": "e61d6125440fbef2a303babb1692182ec0ed19606e10bbdad578e95d239faff5",
-      "archive_sha256": "a613fe5564e02b3dd0f5a25cdb04f2dbbd70f71ea5f94d8b3434a5209b7a8f49",
-      "notes": "Source digest and built manifest match; skipped rebuild.",
-      "sync": {
-        "platform": "portable",
-        "state": "SYNCED_VERIFIED",
-        "installed_digest": "e61d6125440fbef2a303babb1692182ec0ed19606e10bbdad578e95d239faff5",
-        "built_digest": "e61d6125440fbef2a303babb1692182ec0ed19606e10bbdad578e95d239faff5",
-        "actions": [
-          "Synchronized portable bundle atomically to configured localSyncDir (SYNCED_VERIFIED)."
-        ]
-      }
+      "bundle_sha256": "c77dc906f00b31db15519d8bcb3f7145a79a9341c571985ae2192fb67342a5db",
+      "archive_sha256": "04b544e783101b18b1f418824da9651e20ef23ce45e42f0ebf4a6a03bb4cd1e4",
+      "archive_path": "GIS-Development-Skills-Plugins/portable-agent-plugin/artifacts/gis-development-suite.zip",
+      "file_count": 825,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
     },
     "codex": {
       "platform": "codex",
-      "state": "UP_TO_DATE",
+      "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "d90dc930564d1b1dd36e27428d92a43184ca094079858932ed27fa0c8505b1e9",
-      "archive_sha256": "eae5d82ec45eeaf69eeb5bc29a4bcfe373fe0658b835dea2129d6a2217adb2cd",
-      "notes": "Source digest and built manifest match; skipped rebuild.",
-      "sync": {
-        "platform": "codex",
-        "state": "NOT_INSTALLED",
-        "installed_digest": null,
-        "built_digest": "d90dc930564d1b1dd36e27428d92a43184ca094079858932ed27fa0c8505b1e9",
-        "actions": [
-          "OpenAI Codex (CLI / Desktop) CLI/client not installed and no external localSyncDir configured; skipped cleanly."
-        ]
-      }
+      "bundle_sha256": "9484a7fd77eda44888e5039f3c4bc705b67a47bc1b91a43070b058054014a280",
+      "archive_sha256": "68215d678a779737dd8497bb0997ec9adb63ac5f45341e6b660cbbbe98ddc22f",
+      "archive_path": "GIS-Development-Skills-Plugins/codex/artifacts/gis-development-skills-codex.zip",
+      "file_count": 825,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
     },
     "chatgpt": {
       "platform": "chatgpt",
-      "state": "UP_TO_DATE",
+      "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "840ca1f3bf4670c8c12cb90b997248f58299d33be00aa60f39c8daa9598cb828",
-      "archive_sha256": "2d980f0bedd903d94e5d80bf935fc9dafd519e489bbfe6912c7874fd08f789c1",
-      "notes": "Source digest and built manifest match; skipped rebuild.",
-      "sync": {
-        "platform": "chatgpt",
-        "state": "MANUAL_ACTION_REQUIRED",
-        "installed_digest": null,
-        "built_digest": "840ca1f3bf4670c8c12cb90b997248f58299d33be00aa60f39c8daa9598cb828",
-        "actions": [
-          "ChatGPT requires manual/organization portal upload or refresh; package staged cleanly."
-        ]
-      }
+      "bundle_sha256": "84e1c75e86b369306bd107ff7e9b2a5673f80ef0d6c4f7c2dc8e6042f4eb39b7",
+      "archive_sha256": "37cc976a4bf08ab06624e2d8fd3e7b692865def6f58e6690daae5c5868eb2acf",
+      "archive_path": "GIS-Development-Skills-Plugins/chatgpt/artifacts/gis-development-skills-chatgpt.zip",
+      "file_count": 825,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
     },
     "claude-code": {
       "platform": "claude-code",
-      "state": "UP_TO_DATE",
+      "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "6b77813be2d27900be0abc6960922b58e106f01a897fe72746fbd02f25307870",
-      "archive_sha256": "01b06316cd59cf65760877e7a6da6ef11bdb427fa967fdb7eaa3f455538e8c27",
-      "notes": "Source digest and built manifest match; skipped rebuild.",
-      "sync": {
-        "platform": "claude-code",
-        "state": "NOT_INSTALLED",
-        "installed_digest": null,
-        "built_digest": "6b77813be2d27900be0abc6960922b58e106f01a897fe72746fbd02f25307870",
-        "actions": [
-          "Claude Code CLI/client not installed and no external localSyncDir configured; skipped cleanly."
-        ]
-      }
+      "bundle_sha256": "d8412bfffef070af0f55c8836614157bdd9b94e148203da2a341e0c445843da4",
+      "archive_sha256": "5f26a10c8334e6b0a0ca7e9777b398350aa2c52befeec14b577c4505462e4aa5",
+      "archive_path": "GIS-Development-Skills-Plugins/claude-code/artifacts/gis-development-skills-claude-code.zip",
+      "file_count": 827,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
     },
     "claude-ai": {
       "platform": "claude-ai",
-      "state": "UP_TO_DATE",
+      "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "03214fc93803206b19e02c96c68b4cc1e9889ec15beec6b378121dd00438f709",
-      "archive_sha256": "bac79e1d90daccd4e96b33619baa07ebc8aa2cfda621fe4b1c923cf1a6787cc4",
-      "notes": "Source digest and built manifest match; skipped rebuild.",
-      "sync": {
-        "platform": "claude-ai",
-        "state": "MANUAL_ACTION_REQUIRED",
-        "installed_digest": null,
-        "built_digest": "03214fc93803206b19e02c96c68b4cc1e9889ec15beec6b378121dd00438f709",
-        "actions": [
-          "Claude AI / Cowork requires manual/organization portal upload or refresh; package staged cleanly."
-        ]
-      }
+      "bundle_sha256": "5f7356051978096f1466b8bfe7f84bc550751ca727b2d118a6bb2bc87cd775e0",
+      "archive_sha256": "ef3d6f8bc0101466122af34f979e76c8541a6032513639d62e5e8cf0ad620d8f",
+      "archive_path": "GIS-Development-Skills-Plugins/claude-ai/artifacts/gis-development-skills-claude-ai.zip",
+      "file_count": 826,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
     },
     "antigravity": {
       "platform": "antigravity",
-      "state": "UP_TO_DATE",
+      "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "b411aaaac9ea3334b9fe914e69b1bbed6b57609d53c61c6377e956fc5d524f39",
-      "archive_sha256": "a2574e6c09530312cbd28bf1fd68d2f127526dd9709665344ff0a0aa72b71137",
-      "notes": "Source digest and built manifest match; skipped rebuild.",
-      "sync": {
-        "platform": "antigravity",
-        "state": "NOT_INSTALLED",
-        "installed_digest": null,
-        "built_digest": "b411aaaac9ea3334b9fe914e69b1bbed6b57609d53c61c6377e956fc5d524f39",
-        "actions": [
-          "Google Antigravity CLI/client not installed and no external localSyncDir configured; skipped cleanly."
-        ]
-      }
+      "bundle_sha256": "e68cd499a903b00aefbb8dcbe19f53285f4e9d371d61f49f60835fc0a54be001",
+      "archive_sha256": "1bdb4b70cc9fd49fd91042ea187bf3da5b0522d7d93d9e0f3c0982796c693290",
+      "archive_path": "GIS-Development-Skills-Plugins/antigravity/artifacts/gis-development-skills-antigravity.zip",
+      "file_count": 826,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
     },
     "cursor": {
       "platform": "cursor",
-      "state": "UP_TO_DATE",
+      "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "ecb7da5d1233698a5f1483dcd34307398cd80c10c0f945be2498739aa0e5ab83",
-      "archive_sha256": "2ef9dff96863afdbc80f59c831f81362e03a1aaa4a6c8b6986a9710c7856a226",
-      "notes": "Source digest and built manifest match; skipped rebuild.",
-      "sync": {
-        "platform": "cursor",
-        "state": "NOT_INSTALLED",
-        "installed_digest": null,
-        "built_digest": "ecb7da5d1233698a5f1483dcd34307398cd80c10c0f945be2498739aa0e5ab83",
-        "actions": [
-          "Cursor CLI/client not installed and no external localSyncDir configured; skipped cleanly."
-        ]
-      }
+      "bundle_sha256": "540e577df77758017de208bf180557c501a9d928e81bfedfd6348ae7b51bc55e",
+      "archive_sha256": "03e24c6e503f86db586917276ea7320d6b2d6abf25463aed8469c83be5abaaa8",
+      "archive_path": "GIS-Development-Skills-Plugins/cursor/artifacts/gis-development-skills-cursor.zip",
+      "file_count": 826,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
     }
   }
 }

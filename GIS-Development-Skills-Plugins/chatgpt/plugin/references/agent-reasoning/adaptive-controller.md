@@ -58,3 +58,18 @@ Extend (never duplicate) the `Prompt Intent Orchestrator` plan envelope (`script
 AAREF phases map 1:1 to [`repository-wide-skill-orchestration.md`](../repository-wide-skill-orchestration.md) states (`scripts/intent_router.py` `WORKFLOW_PHASES`):
 `INTAKE` -> `RECEIVED` · `GROUNDED` + `CLASSIFIED` -> `INTERPRETED` · `PLAN_DRAFT` -> `DRAFTED` · `APPROVAL_REQUIRED` -> `AWAITING_REVIEW` · `APPROVED` -> `APPROVED` · `READY` -> `ROUTED` + `PREFLIGHT` · `EXECUTING` -> `EXECUTING` · `REVIEWING` + `TESTING` + `ACCEPTANCE` -> `VERIFYING` · `COMPLETE / PARTIAL / FAILED / CANCELLED` -> `REPORTED` (`BLOCKED` / `REPLAN` -> `BLOCKED` / `NEEDS_REVISION`).
 No consequential (`I2–I3`) slice may enter `EXECUTING` before host-authenticated approval. Plan JSON fields (`approved_by_user: true`) remain declarative self-assertions and never authenticate consent.
+
+## 4. Clarification Interview Modes (`Direct` / `Guided` / `Deep`)
+
+Adapting structured requirement interviews (`mattpocock/skills` `grill-me`, `MIT`), match discovery questioning strictly to uncertainty and impact rather than interrogating routine edits:
+
+- **`Direct` (`L0–L1`):** Clear isolated request -> zero interview ceremony; proceed straight to bounded verification or read-only reply.
+- **`Guided` (`L2–L3`):** Bounded ambiguity (missing host version, unresolved `UI.js`, partial delivery params) -> ask 2–4 concise high-leverage questions distinguishing non-negotiable constraints from reversible defaults.
+- **`Deep` (`L4–L5` or greenfield UI/architecture/security/payments):** Walk design decision branches systematically (goal & target -> domain/CRS/security boundaries -> integration/design system -> measurable verification) one slice at a time until unresolved material assumptions close cleanly.
+
+## 5. Core Coding Discipline (`karpathy-guidelines` Synthesis, Reference-Only)
+
+1. **Think Before Coding:** Surface material unknowns, inspect relevant code first, and verify rather than guessing silently.
+2. **Simplicity First:** Implement clean minimal abstractions justified by present requirements, never speculative frameworks.
+3. **Surgical Changes:** Keep diffs localized, preserve unrelated existing comments and verified interfaces, and remove only unused artifacts introduced by the change.
+4. **Goal-Driven Execution:** Pair every change with concrete invariant checks, post-edit readback, and regression verification (`DoneProof`).

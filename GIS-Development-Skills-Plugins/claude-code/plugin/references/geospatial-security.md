@@ -1,6 +1,6 @@
 # GIS Security Standard
 
-**Companion execution skill:** [GIS Security Guardian](../skills/gis-security-guardian/SKILL.md), [Agent trust boundaries](security/agent-safety.md), [GIS file threat scenarios](security/gis-input-threats.md), [free-first scanning tools](security/tooling-and-ci.md). Security rules are not equivalent to OS process/network isolation.
+**Companion execution skill:** [GIS Security Guardian](../skills/gis-security-guardian/SKILL.md), [Agent trust boundaries](security/agent-safety.md), [GIS file threat scenarios](security/gis-input-threats.md), [free-first scanning tools](security/tooling-and-ci.md), [28 Web/App security controls](security/web-app-security-28.md), [Rate/Auth/Data/Secret hardening](security/rate-auth-data-hardening.md), and [Impeccable live security gate](security/impeccable-live-security-gate.md). Security rules are not equivalent to OS process/network isolation.
 
 Applies across all agent skills, APIs, GIS uploads and databases. Treat GeoJSON, Shapefile ZIP, KMZ/KML, GPKG, SVG, GeoTIFF, STAC metadata and remote URLs as untrusted.
 

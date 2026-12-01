@@ -7,7 +7,7 @@ compatibility: Python 3.11+, Node.js 22+, reviewed Modern Web Guidance npm archi
 
 # Modern Web Guidance
 
-For browser UI work, use the [paired workflow](../../references/modern-web-guidance-workflow.md) with UI/UX Pro Max even when the user simply asks for an HTML file. Keep the existing framework and design system on edits. Add [Geospatial Web Mapping](../geospatial-web-mapping/SKILL.md) for work on an actual map renderer.
+For browser UI work, activate **Impeccable (#1)** per [impeccable-integration.md](../../references/impeccable-integration.md) (`IMPECCABLE_LIVE_COPY_AGENT=off`) alongside this [paired workflow](../../references/modern-web-guidance-workflow.md) with **UI/UX Pro Max** even when the user asks for a single HTML file (`WEB-UI-PAIR-01`). Keep the existing framework, Brand Kit 3.1, and design system on edits. Add [Geospatial Web Mapping](../geospatial-web-mapping/SKILL.md) for work on an actual spatial map renderer, or [Web Design & Development](../web-design-development/SKILL.md) for general non-GIS websites, SEO, and interactive motion.
 
 1. Review provider provenance and permissions with [Security Guardian](../gis-security-guardian/SKILL.md). Use a working Python interpreter to run the paired readiness command in the workflow. If either provider fails, report the missing requirement and keep the paired route pending.
 2. Before writing UI code, search Modern Web Guidance using a focused English capability query and retrieve matching guide IDs. Follow the browser support and fallback advice. Use UI/UX Pro Max to generate a design system for new pages, or run a focused UX lookup for an existing interface.

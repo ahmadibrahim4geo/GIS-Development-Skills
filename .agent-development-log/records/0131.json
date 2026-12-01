@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "sequence": 131,
+  "timestamp_utc": "2026-12-01T11:01:45+00:00",
+  "kind": "request",
+  "status": "approved",
+  "summary": "Initiate Unified Master Expansion (Plans 01-04) in canonical source",
+  "details": "Preserve 37 existing skills and AAREF/Security/Brand invariants; integrate Plan 01 v1.2, ENG-ACT, SEC-COM-PAY, and Impeccable Priority #1 via minimal 4-skill expansion and shared canonical modules.",
+  "references": [],
+  "task_id": "0009-UNIFIED-EXPANSION",
+  "plan_revision": "r1",
+  "changed_files": [
+    "plans/active/0009_Unified-Master-Expansion/REQUEST.md"
+  ],
+  "tests": [],
+  "test_result": "not_run",
+  "commit": "",
+  "previous_hash": "ae98642fc6a6abf405987c33c67f5a6f77fd4d2f3adc5a48d0298d5b10f9823f",
+  "hash": "b4f7797717af6d206268ba05ee0a8dd7cafc3764beac8767ca81382e36f3ccec"
+}

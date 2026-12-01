@@ -11,6 +11,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -549,6 +550,69 @@ def plan_move(root, source, destination):
     }
 
 
+SENSITIVE_GIT_NAMES = {".env", ".env.local", ".env.production", "credentials.json", "secrets.json", "id_rsa", "id_ed25519"}
+SENSITIVE_GIT_EXT = {".pem", ".key", ".p12", ".pfx"}
+LARGE_BINARY_EXT = {".tif", ".tiff", ".laz", ".las", ".copc", ".gpkg", ".shp", ".dem", ".mbtiles", ".pmtiles", ".zip"}
+GENERATED_PREFIXES = ("dist/", "node_modules/", ".pytest_cache/", "__pycache__/", "coverage/")
+
+
+def classify_git_tree(root, *, max_binary_bytes=10 * 1024 * 1024):
+    """Read-only NUL-safe Git working-tree classifier and secret/LFS guard (GIT-01..08)."""
+    root = Path(root).resolve()
+    status_proc = subprocess.run(
+        ["git", "-C", str(root), "status", "--porcelain=v1", "-z", "-uall"],
+        capture_output=True, check=False,
+    )
+    if status_proc.returncode != 0:
+        return {"status": "NOT_A_GIT_REPO", "classes": {}, "blockers": [], "lfs_candidates": [], "branch": None}
+    branch_proc = subprocess.run(
+        ["git", "-C", str(root), "rev-parse", "--abbrev-ref", "HEAD"],
+        capture_output=True, text=True, check=False,
+    )
+    raw = status_proc.stdout
+    tokens = [t.decode("utf-8", errors="replace") for t in raw.split(b"\x00") if t]
+    classes = {}
+    blockers = []
+    lfs_candidates = []
+    idx = 0
+    while idx < len(tokens):
+        entry = tokens[idx]
+        idx += 1
+        if len(entry) < 4:
+            continue
+        xy, path_rel = entry[:2], entry[3:]
+        if "R" in xy or "C" in xy:
+            if idx < len(tokens):
+                path_rel = tokens[idx]
+                idx += 1
+        rel_posix = path_rel.replace("\\", "/")
+        name = Path(rel_posix).name
+        suffix = Path(rel_posix).suffix.casefold()
+        full = root / path_rel
+        if "D" in xy:
+            cls = "DELETED"
+        elif name in SENSITIVE_GIT_NAMES or suffix in SENSITIVE_GIT_EXT:
+            cls = "SENSITIVE"
+            blockers.append({"path": rel_posix, "reason": "sensitive-file-never-stage"})
+        elif rel_posix.startswith(GENERATED_PREFIXES):
+            cls = "GENERATED"
+        elif rel_posix.startswith(("reports/", "plans/")):
+            cls = "REVIEW"
+        elif full.is_file() and (full.stat().st_size > max_binary_bytes or suffix in LARGE_BINARY_EXT and full.stat().st_size > 1024 * 1024):
+            cls = "LFS_CANDIDATE"
+            lfs_candidates.append({"path": rel_posix, "bytes": full.stat().st_size})
+        else:
+            cls = "SOURCE"
+        classes.setdefault(cls, []).append(rel_posix)
+    return {
+        "status": "BLOCKED_SENSITIVE" if blockers else "CLEAN_READ_ONLY",
+        "branch": branch_proc.stdout.strip() or None,
+        "classes": {k: sorted(v) for k, v in classes.items()},
+        "blockers": blockers,
+        "lfs_candidates": lfs_candidates,
+    }
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--project", type=Path, default=Path("."))
@@ -619,6 +683,7 @@ def main(argv=None):
     review.add_argument("--id", required=True)
     review.add_argument("--snapshot", required=True, help="Project-relative ZIP")
     review.add_argument("--sha256", required=True)
+    commands.add_parser("git-audit", help="Read-only Git tree classifier and secret/LFS pre-stage guard")
     opts = parser.parse_args(argv)
     root = opts.project.expanduser().resolve()
     try:
@@ -669,6 +734,8 @@ def main(argv=None):
                                     dependencies=opts.dependency)
         elif opts.action == "review-skill":
             result = review_skill(root, opts.id, opts.snapshot, opts.sha256)
+        elif opts.action == "git-audit":
+            result = classify_git_tree(root)
         else:
             raise ValueError("Unrecognized action")
         print(json.dumps(result, ensure_ascii=False, indent=2))

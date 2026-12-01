@@ -11,7 +11,7 @@
 5. A model-running agent must have deterministic local actions without purchasing a hosted LLM. Local/GPU computation and data transfer can still incur practical expenses. Earth Engine and hosted cloud datasets may require eligible accounts or quotas.
 6. If a free solution is not equivalent in accuracy/outputs to a paid GIS feature, state the limitation; do not invent feature parity.
 
-## All 37 specialists
+## All 41 specialists
 
 | Specialist | Free independent path | Optional dependency or limitation |
 | --- | --- | --- |
@@ -34,6 +34,7 @@
 | `spatial-databases` | Local PostgreSQL/PostGIS or SQLite/SpatiaLite | Managed hosted databases may charge |
 | `geospatial-web-mapping` | MapLibre/Leaflet/CesiumJS with permitted local/self-hosted layers | Hosted imagery/terrain/maps may charge or forbid caching |
 | `modern-web-guidance` | Local GoogleChrome CLI and guides with UI/UX Pro Max using Node.js and Python | Review the Apache-2.0 artifact and its notices, and the MIT design provider and data provenance |
+| `web-design-development` | Static HTML/CSS/ESM builds, Tailwind, Impeccable #1 principles (`IMPECCABLE_LIVE_COPY_AGENT=off`), SEO/JSON-LD offline validators, and reduced-motion Canvas/WebGL fallbacks | Hosted SSR/CDN tiers, live Lighthouse/Playwright viewports, and third-party commercial SaaS forms/checkout terms remain separate |
 | `gis-desktop-application-development` | .NET, Tauri and free GIS engines under their licenses | ArcGIS/Global Mapper runtime DLLs need paid licensing |
 | `gis-mobile-application-development` | Free/native Android/iOS SDKs with license-reviewed MapLibre/Qt/QGIS adapters and local geodata; deterministic offline sync tests | Signing, native hardware tests, optional provider accounts and map data rights require separate verification and user permission |
 | `geospatial-data-discovery` | Metadata catalogs and independently permitted free datasets | Downloading or redistributing assets may be restricted |
@@ -52,6 +53,9 @@
 | `gis-data-flow-diagnostics` | Free local JSON trace validation and GDAL/QGIS-capable independent readback where licensed | Real GIS engines, data service permissions and optional remote telemetry require separate authorization |
 | `gis-ui-ux-design-testing` | Free design documentation, keyboard/manual checks, open-source Penpot/axe and reusable CSS/Qt/WPF patterns | Native assistive technology and proprietary UI frameworks or design services may have platform/license requirements |
 | `gis-security-guardian` | Offline Python 3 standard-library security audits and ZIP/KMZ archive guards; optional open-source scanners by risk | Third-party scanning services may require network/API keys; policy text does not enforce OS sandbox |
+| `software-engineering-and-architecture` | Dependency-free Python/Node contract checks, architecture fitness patterns (`import-linter`/`dependency-cruiser`/`ArchUnit`/`NetArchTest`), TDD, systematic debugging, and bounded Humanizer clarity guidelines | Optional external architecture analyzers and native language toolchains run only when installed cleanly in target repo |
+| `git-github-repository-engineering` | Standard Git CLI status classification, pre-stage secret and oversized-binary guards, atomic commits, SemVer changelog templates, and SHA-pinned GitHub Actions | Remote push/PR/release creation requires explicit user consent; optional `gh` CLI and `actionlint`/`zizmor` remain separate |
+| `automated-geospatial-research` | Methodological 6-domain research guidance (`floodstudy`, `lulc`, `landslide`, `cropstudy`, `urbanstudy`, `healthstudy`), sensor scaling, independent spatial CV, and confidence grading without GPL code | External AreaGIS Kit (`GPL-3.0-or-later` Sec. 7) stays unbundled; commercial consultancy requires switching off `CC BY-NC` datasets (`Meta RWI`, `GEM`, free `Open-Meteo`) |
 
 ## API classification (catalog review, not live verification)
 

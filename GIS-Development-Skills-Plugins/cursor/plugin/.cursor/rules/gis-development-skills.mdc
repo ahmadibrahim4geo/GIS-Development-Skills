@@ -3,10 +3,10 @@ description: GIS Development Skills governance, engine selection, security guard
 alwaysApply: true
 ---
 
-# GIS Development Skills (`0.3.5` · `0ecbad2a38a4`)
+# GIS Development Skills (`0.4.0` · `58b968e2eaa9`)
 
-<!-- source-digest: 0ecbad2a38a470cccccb8b3b0e683939bd02e4f7678b27d7aa89749b38054cb0 -->
-<!-- version: 0.3.5 -->
+<!-- source-digest: 58b968e2eaa98fb90ae1a5be00003ab55b23c4bc982ee4101ebd421caa63f12c -->
+<!-- version: 0.4.0 -->
 
 - Follow root `AGENTS.md` and `skills/gis-development/SKILL.md` for task routing and single specialist ownership.
 - Run `skills/gis-security-guardian/SKILL.md` checks before accepting third-party code, archives, or network links.

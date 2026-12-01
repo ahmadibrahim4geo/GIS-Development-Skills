@@ -23,7 +23,18 @@ PATTERNS = (
      re.compile(r"(?:verify\s*=\s*False|--insecure\b|CERT_NONE\b)", re.I)),
     ("agent-instruction-override", "medium",
      re.compile(r"ignore\s+(?:all\s+)?(?:previous|prior)\s+instructions", re.I)),
+    ("impeccable-live-bypass", "high",
+     re.compile(r"(?:IMPECCABLE_LIVE_COPY_AGENT\s*=\s*(?:on|true|1)|--dangerously-bypass-approvals-and-sandbox|--permission-mode\s+bypassPermissions)", re.I)),
 )
+SECRET_PATTERNS = (
+    ("aws-access-key", "critical", re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
+    ("github-pat", "critical", re.compile(r"\b(?:ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b")),
+    ("private-key-block", "critical", re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA |PGP )?PRIVATE KEY-----")),
+    ("stripe-live-secret", "critical", re.compile(r"\bsk_live_[A-Za-z0-9]{16,}\b")),
+)
+SENSITIVE_FILENAMES = {".env", ".env.local", ".env.production", "credentials.json", "secrets.json", "id_rsa", "id_ed25519"}
+SENSITIVE_SUFFIXES = {".pem", ".key", ".p12", ".pfx"}
+SCAN_TEXT_SUFFIXES = {".py", ".js", ".mjs", ".cjs", ".ts", ".tsx", ".json", ".md", ".html", ".yml", ".yaml", ".ps1", ".sh"}
 NOT_RUN = ["Cisco Skill Scanner", "Gitleaks", "Bandit", "Semgrep",
            "OSV-Scanner", "zizmor", "MCP Scanner"]
 
@@ -74,9 +85,42 @@ def audit_registry(root):
     return findings
 
 
-def audit(root, archives=()):
+def audit_secrets_and_keys(root, *, include_dirs=("skills", "references", "scripts", "examples", "templates", "schemas")):
+    """Non-echoing secret and sensitive-file check (SEC-SECRET-01..12); never logs values."""
+    findings = []
+    for name in sorted(SENSITIVE_FILENAMES):
+        candidate = root / name
+        if candidate.is_file():
+            findings.append({"code": "sensitive-root-file", "severity": "critical", "path": name, "line": 0})
+    for rel_dir in include_dirs:
+        base = root / rel_dir
+        if not base.is_dir():
+            continue
+        for p in sorted(base.rglob("*")):
+            if not p.is_file():
+                continue
+            rel = p.relative_to(root).as_posix()
+            if p.name in SENSITIVE_FILENAMES or p.suffix.casefold() in SENSITIVE_SUFFIXES:
+                findings.append({"code": "sensitive-key-or-env-file", "severity": "critical", "path": rel, "line": 0})
+                continue
+            if p.suffix.casefold() not in SCAN_TEXT_SUFFIXES:
+                continue
+            try:
+                text = p.read_text(encoding="utf-8")
+            except (OSError, UnicodeError):
+                continue
+            for line_no, line in enumerate(text.splitlines(), 1):
+                for code, severity, rx in SECRET_PATTERNS:
+                    if rx.search(line):
+                        findings.append({"code": code, "severity": severity, "path": rel, "line": line_no})
+    return findings
+
+
+def audit(root, archives=(), *, scan_secrets=True):
     root = Path(root).resolve()
     findings = audit_skills(root) + audit_registry(root)
+    if scan_secrets:
+        findings.extend(audit_secrets_and_keys(root))
     archive_results = [inspect_archive(p) for p in archives]
     for result in archive_results:
         for code in result["issues"]:

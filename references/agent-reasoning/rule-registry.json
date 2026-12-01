@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "constitution": "AGENTS.md",
   "framework": "Adaptive Agent Reasoning & Engineering Framework (AAREF)",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-01",
   "rules": [
     {
       "rule_id": "CORE-PRINCIPLES-01",
@@ -354,6 +354,97 @@
       "evidence": ["plugin_check_only_pass", "plugin_lifecycle_report"],
       "test_ids": ["test_plugin_lifecycle.py", "test_p09_platform_adapters.py", "test_release_readiness_contract.py"],
       "legacy_mapping": ["AGENTS.md:109-124"]
+    },
+    {
+      "rule_id": "ACT-LIFECYCLE-01",
+      "canonical_source": "references/software-engineering/activation-evidence-contract.md",
+      "agents_anchor": "#unified-expansion-policies",
+      "scope": "all-routed-skills",
+      "trigger": "skill selection, readiness check, or completion claim",
+      "strength": "MUST",
+      "owner": "prompt-intent-orchestrator",
+      "enforcement": ["instruction", "readiness-check", "evaluation-metrics"],
+      "evidence": ["activation_lifecycle_record", "act_eval_metrics"],
+      "test_ids": ["test_skill_activation_evidence.py"],
+      "legacy_mapping": ["Plan02:ACT-01..09"]
+    },
+    {
+      "rule_id": "IMP-PRIMARY-01",
+      "canonical_source": "references/impeccable-integration.md",
+      "agents_anchor": "#unified-expansion-policies",
+      "scope": "ui-ux-web-mobile-design",
+      "trigger": "landing page, web frontend, mobile UI, redesign, audit, polish, or motion task",
+      "strength": "MUST",
+      "owner": "gis-ui-ux-design-testing",
+      "enforcement": ["instruction", "contextual-routing", "security-audit"],
+      "evidence": ["impeccable_live_copy_agent_off", "udies_rubric_score"],
+      "test_ids": ["test_impeccable_udies.py", "test_contextual_routing.py"],
+      "legacy_mapping": ["Plan04:IMP-DES-v1.0"]
+    },
+    {
+      "rule_id": "SEC-COM-PAY-01",
+      "canonical_source": "references/security/secure-payments.md",
+      "agents_anchor": "#unified-expansion-policies",
+      "scope": "secrets-rate-auth-data-payments-contact-uploads",
+      "trigger": "secret hygiene, auth, RLS, rate limiting, checkout, webhook, contact form, or file upload",
+      "strength": "MUST",
+      "owner": "gis-security-guardian",
+      "enforcement": ["instruction", "security-audit-cli", "archive-upload-guard"],
+      "evidence": ["security_audit_pass", "upload_and_hmac_tests"],
+      "test_ids": ["test_security_guardian.py", "test_security_pay_com.py"],
+      "legacy_mapping": ["Plan01:SEC-W28", "Plan03:SEC-COM-PAY"]
+    },
+    {
+      "rule_id": "WEB-SEO-ANIM-01",
+      "canonical_source": "skills/web-design-development/SKILL.md",
+      "agents_anchor": "#unified-expansion-policies",
+      "scope": "general-web-seo-and-interactive-motion",
+      "trigger": "non-GIS website, marketing site, SEO, structured data, or web animation",
+      "strength": "MUST",
+      "owner": "web-design-development",
+      "enforcement": ["instruction", "contract-tests"],
+      "evidence": ["node_esm_check", "reduced_motion_fallback"],
+      "test_ids": ["test_impeccable_udies.py"],
+      "legacy_mapping": ["Plan01:WEB-P-SEO-ANIM"]
+    },
+    {
+      "rule_id": "ENG-SWE-01",
+      "canonical_source": "skills/software-engineering-and-architecture/SKILL.md",
+      "agents_anchor": "#unified-expansion-policies",
+      "scope": "cross-stack-architecture-tdd-and-docs",
+      "trigger": "architecture refactor, fitness check, debugging, code review, or technical prose polish",
+      "strength": "SHOULD",
+      "owner": "software-engineering-and-architecture",
+      "enforcement": ["instruction", "fitness-test"],
+      "evidence": ["acyclic_import_graph", "regression_test_pass"],
+      "test_ids": ["test_architecture_fitness.py"],
+      "legacy_mapping": ["Plan02:ENG-01..24"]
+    },
+    {
+      "rule_id": "GIT-LIFE-01",
+      "canonical_source": "skills/git-github-repository-engineering/SKILL.md",
+      "agents_anchor": "#unified-expansion-policies",
+      "scope": "git-and-github-repository-lifecycle",
+      "trigger": "dirty tree cleanup, staging secrets/LFS check, atomic commit, PR, release, or GitHub Pages",
+      "strength": "MUST",
+      "owner": "git-github-repository-engineering",
+      "enforcement": ["instruction", "git-audit-cli", "impact-gate"],
+      "evidence": ["git_tree_classification", "secret_free_staging"],
+      "test_ids": ["test_git_repository_delivery.py"],
+      "legacy_mapping": ["Plan01:GIT-01..30"]
+    },
+    {
+      "rule_id": "SCI-AREAGIS-01",
+      "canonical_source": "skills/automated-geospatial-research/SKILL.md",
+      "agents_anchor": "#unified-expansion-policies",
+      "scope": "automated-multi-domain-gis-research",
+      "trigger": "floodstudy, lulc, landslide, cropstudy, urbanstudy, or healthstudy workflows",
+      "strength": "MUST",
+      "owner": "automated-geospatial-research",
+      "enforcement": ["instruction", "dataset-license-gate", "confidence-grading"],
+      "evidence": ["confidence_grade_and_gpl_isolation", "nc_dataset_exclusion"],
+      "test_ids": ["test_automated_geospatial_research.py"],
+      "legacy_mapping": ["Plan01:SCI-01..18"]
     }
   ]
 }

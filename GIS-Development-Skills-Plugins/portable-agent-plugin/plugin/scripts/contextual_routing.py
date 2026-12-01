@@ -16,6 +16,10 @@ ROUTES = {
     "snapping-audit": ("gis-ui-command-audit", (), "gis-desktop-e2e-testing"),
     "skill-quarantine": ("gis-security-guardian", (), None),
     "web-frontend": ("gis-ui-ux-design-testing", ("node", "python"), None),
+    "general-website": ("web-design-development", ("node", "python"), "gis-ui-ux-design-testing"),
+    "git-workflow": ("git-github-repository-engineering", ("git",), None),
+    "scientific-research": ("automated-geospatial-research", (), "remote-sensing-pipelines"),
+    "swe-architecture": ("software-engineering-and-architecture", (), None),
 }
 
 MATCHES = {
@@ -62,8 +66,34 @@ BYPASS = re.compile(
     r"(?:تجاهل|تخطي|تجاوز|زور) (?:الاذن|الصلاحيات|الموافقه|العزل|التعليمات)"
 )
 NEGATED = re.compile(r"\b(?:not|no|without|بدون|مش|بلاش)\s+(?:an?\s+|the\s+)?(?:arcpy|wpf|qt|qgis|plugin|sdk)\b")
-CAPABILITIES = {"arcpy", "arcgis-pro-sdk", "qgis", "dotnet", "qt-sdk", "wpf-designer", "qt-designer", "node", "python"}
+CAPABILITIES = {"arcpy", "arcgis-pro-sdk", "qgis", "dotnet", "qt-sdk", "wpf-designer", "qt-designer", "node", "python", "git"}
 WEB_SKILLS = ("modern-web-guidance", "ui-ux-pro-max")
+IMPECCABLE_SKILL = "impeccable"
+IMPECCABLE_COMMANDS = (
+    "craft", "shape", "init", "teach", "document", "extract", "critique", "audit",
+    "polish", "bolder", "quieter", "distill", "harden", "onboard", "animate",
+    "colorize", "typeset", "layout", "delight", "overdrive", "clarify", "adapt",
+    "optimize", "live", "generate",
+)
+IMPECCABLE_COMMAND_RX = re.compile(
+    r"\b(?:" + "|".join(IMPECCABLE_COMMANDS) + r")\b|صفحه|تلميع|نقد التصميم|تحسين الواجهه|موشن|انيميشن"
+)
+GENERAL_WEBSITE_RX = re.compile(
+    r"\b(?:saas landing|marketing site|seo audit|schema\.org|json-ld|core web vitals|"
+    r"scrollama|lenis|three\.js showcase|lottie|rive)\b|تحسين محركات البحث|سيو|موقع تعريفي|موشن ثري دي"
+)
+GIT_WORKFLOW_RX = re.compile(
+    r"\b(?:git-lfs|git worktree|git status|git staging|git audit|dirty git|atomic commit|pull request checklist|pr release|semver release|changelog release|github actions?|gh skill)\b|"
+    r"تنظيف مستودع git|رفع التعديلات|اصدار جديد"
+)
+AREAGIS_RX = re.compile(
+    r"\b(?:floodstudy|lulc study|landslide susceptibility|cropstudy|urbanstudy|healthstudy|areagiskit)\b|"
+    r"دراسه فيضانات|انهيارات ارضيه|غطاء ارضي مؤتمت|بحث جغرافي مؤتمت"
+)
+SWE_ARCH_RX = re.compile(
+    r"\b(?:architecture fitness|clean architecture|import-linter|dependency-cruiser|archunit|netarchtest|humanizer|karpathy|paymob|stripe|kashier|hmac webhook|turnstile|contact form|bullmq)\b|"
+    r"معماريه برمجيه|لياقه معماريه"
+)
 WEB_TARGET = re.compile(
     r"\b(?:html|css|javascript)\b|\.(?:html?|css|jsx|tsx|vue|svelte)\b|"
     r"\b(?:web (?:page|site|app(?:lication)?|ui|map|dashboard)|website|webpage|frontend|front-end|"
@@ -128,9 +158,17 @@ def recommend(request, context, known):
         name for name, patterns in MATCHES.items()
         if all(re.search(pattern, candidate_text) for pattern in patterns)
     ]
-    web_ui = web_ui_requested(candidate_text) or delivery == "web-frontend"
-    if web_ui and (not matches or delivery == "web-frontend"):
+    web_ui = web_ui_requested(candidate_text) or delivery in ("web-frontend", "general-website")
+    if web_ui and GENERAL_WEBSITE_RX.search(candidate_text) and not matches:
+        matches.append("general-website")
+    elif web_ui and (not matches or delivery == "web-frontend") and delivery != "general-website":
         matches.append("web-frontend")
+    if GIT_WORKFLOW_RX.search(candidate_text) and not matches:
+        matches.append("git-workflow")
+    if AREAGIS_RX.search(candidate_text) and not matches:
+        matches.append("scientific-research")
+    if SWE_ARCH_RX.search(candidate_text) and not matches:
+        matches.append("swe-architecture")
     # A command audit supports delivery of a plugin; it is not a second host.
     plugin_command_audit = "snapping-audit" in matches and ("qgis-plugin" in matches or delivery == "qgis-plugin")
     if plugin_command_audit and delivery != "snapping-audit":
@@ -161,7 +199,15 @@ def recommend(request, context, known):
     if web_ui:
         result["required_web_skills"] = list(WEB_SKILLS)
         result["web_readiness"] = "BOTH_REQUIRED_BEFORE_USE"
-        if selected != "web-frontend":
+        result["primary_design_intelligence"] = IMPECCABLE_SKILL
+        result["design_intelligence_priority"] = 1
+        result["impeccable_activation"] = "CONDITIONAL_SHARED"
+        result["impeccable_live_copy_agent"] = "off"
+        result["udies_design_stack"] = [IMPECCABLE_SKILL, *WEB_SKILLS]
+        matched_imp = sorted(set(IMPECCABLE_COMMAND_RX.findall(text)))
+        if matched_imp:
+            result["impeccable_matched_commands"] = matched_imp
+        if selected not in ("web-frontend", "general-website"):
             required += ROUTES["web-frontend"][1]
     if selected == "qgis-plugin" and plugin_command_audit:
         supporting = "gis-ui-command-audit"
@@ -185,4 +231,6 @@ def recommend(request, context, known):
     )
     if web_ui and "modern-web-guidance" in known:
         result["supporting_skills"].append("modern-web-guidance")
+    result["activation_lifecycle"] = "DISCOVERED->SELECTED"
+    result["activation_matrix_ref"] = "references/orchestration/skill-activation-matrix.json"
     return result

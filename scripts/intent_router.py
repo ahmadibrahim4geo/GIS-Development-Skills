@@ -12,17 +12,20 @@ import re
 import sys
 from pathlib import Path, PurePosixPath
 
+ROOT = Path(__file__).resolve().parents[1]
+if not __package__ and str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 if __package__:
     from .contextual_routing import WEB_SKILLS, web_ui_requested
 else:
     try:
         from scripts.contextual_routing import WEB_SKILLS, web_ui_requested
     except ModuleNotFoundError as exc:
-        if exc.name != "scripts":
+        if exc.name not in {"scripts", "scripts.contextual_routing"}:
             raise
         from contextual_routing import WEB_SKILLS, web_ui_requested
 
-ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 DOMAINS = (
     ("modern-web-guidance", ("modern-web-guidance", "modern web guidance")),
@@ -69,6 +72,26 @@ DOMAINS = (
     ("gis-data-flow-diagnostics", ("data flow", "data lineage", "gis diagnostics", "trace id", "تدفق البيانات", "تتبع البيانات", "رحلة البيانات", "تشخيص تدفق")),
     ("gis-ui-ux-design-testing", ("ui/ux", "ui ux", "ux design", "usability testing", "accessibility audit", "تصميم واجهة", "تصميم الواجهة", "تجربة المستخدم", "اختبار قابلية الاستخدام")),
     ("global-mapper-development", ("global mapper", "جلوبال مابر", "جلوبال مابَر")),
+    ("web-design-development", (
+        "web design", "saas landing", "seo", "structured data", "json-ld", "core web vitals",
+        "scrollama", "lenis", "three.js", "lottie", "rive", "impeccable", "material design 3",
+        "موقع ويب", "موقع تعريفي", "صفحة هبوط", "سيو", "تحسين محركات البحث", "رسوم متحركة"
+    )),
+    ("software-engineering-and-architecture", (
+        "software architecture", "clean architecture", "architecture fitness", "import-linter", "dependency-cruiser",
+        "archunit", "netarchtest", "tdd", "systematic debugging", "humanizer", "grill me",
+        "paymob", "stripe", "kashier", "webhook", "turnstile", "contact form",
+        "هندسة البرمجيات", "لياقة معمارية", "مراجعة الكود"
+    )),
+    ("git-github-repository-engineering", (
+        "git-lfs", "git lfs", "git worktree", "git status", "git audit", "dirty git", "pr release",
+        "atomic commit", "pull request", "semver", "github release",
+        "gh skill", "gitignore", "تنظيف git", "مستودع git", "رفع التعديلات", "إصدار github"
+    )),
+    ("automated-geospatial-research", (
+        "areagis", "areagiskit", "floodstudy", "lulc study", "landslide study", "cropstudy",
+        "urbanstudy", "healthstudy", "بحث جغرافي مؤتمت", "دراسة فيضانات", "انهيارات أرضية"
+    )),
 )
 RISKS = {"low", "medium", "high", "critical"}
 SIDE_EFFECTS = {"read", "write", "network", "destructive"}
@@ -182,11 +205,18 @@ def classify_reasoning_profile(dimensions):
         methods.extend(["Uncertainty Management", "Root Cause Analysis"])
     if impact in ("I2", "I3") or depth in ("L4", "L5"):
         methods.extend(["Systems Thinking", "Decision Intelligence", "Critical Thinking"])
+    if depth in ("L4", "L5") or clean["uncertainty"] in ("high", "unknown") or impact == "I3":
+        interview_mode = "Deep"
+    elif depth in ("L2", "L3"):
+        interview_mode = "Guided"
+    else:
+        interview_mode = "Direct"
 
     return {
         "schema_version": "1.0",
         "reasoning_level": depth,
         "impact_class": impact,
+        "clarification_interview_mode": interview_mode,
         "requires_plan_review": impact in ("I2", "I3"),
         "requires_high_impact_gate": impact == "I3",
         "blocked": impact == "I4",
@@ -227,7 +257,11 @@ def route_hints(request, known=None):
         "next_step": "Hosting AI must infer and show the user goal, deliverables, constraints and measurable success criteria; no execution from keywords.",
         "language_hint": "ar" if re.search(r"[\u0600-\u06ff]", request) else "en",
         "suggested_skills": list(dict.fromkeys(hits)),
-        **({"required_web_skills": web_skills} if web_skills else {}),
+        **({"required_web_skills": web_skills,
+            "primary_design_intelligence": "impeccable",
+            "impeccable_activation": "CONDITIONAL_SHARED",
+            "impeccable_live_copy_agent": "off"} if web_skills else {}),
+        "activation_contract_ref": "references/software-engineering/activation-evidence-contract.md",
         "requires_semantic_review": True,
         "architecture_review": architecture_review,
         "approval": "not_requested",

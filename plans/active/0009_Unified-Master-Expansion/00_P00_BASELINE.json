@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "phase": "P00_E00_S00_IMP00",
+  "captured_on": "2026-12-01",
+  "repository_root": "d:/My Software/Skills/GIS Development Skills",
+  "git": {
+    "branch": "codex/engineering-suite",
+    "head_sha": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+    "main_sha": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+    "origin_main_sha": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+    "origin_codex_engineering_suite_sha": "ff570b724e353f78eb324d93c8a6_unmodified_ff570b724e353f78eb324d93c8454b06f4f49a21",
+    "clean_working_tree": true
+  },
+  "inventory": {
+    "version": "0.3.5",
+    "skills_count": 37,
+    "project_catalog_count": 461,
+    "engine_capability_profiles_count": 461,
+    "free_apis_count": 53,
+    "data_repositories_count": 26,
+    "external_skill_candidates_count": 62,
+    "aaref_rule_count": 27,
+    "plugin_platforms": ["portable", "codex", "chatgpt", "claude-code", "claude-ai", "antigravity", "cursor"],
+    "plugin_bundle_file_count": 786,
+    "last_journal_sequence": 130,
+    "predecessor_active_plans": ["0001_Engineering-Suite", "0007_Master-Integration"],
+    "archived_plans_count": 6
+  },
+  "baseline_checks": {
+    "validate_catalog": "PASS (461 sources)",
+    "validate_api_catalog": "PASS (53 services)",
+    "validate_skill_pack": "PASS (37 skills)",
+    "audit_skill_graph": "PASS (skills=37, routed=35, lexical domains=32)",
+    "audit_agent_policy": "PASS (rules=27, skills=37)",
+    "security_audit": "PASS (37 skills, 0 findings; external scanners NOT RUN)",
+    "build_manifest_check": "PASS (37/461/53/26)",
+    "web_guidance_check": "READY (modern-web-guidance 1.0.1 + ui-ux-pro-max + node v26.7.0 + python 3.14.7)",
+    "audit_license_catalog": "PASS (22/461 verified, 439 unverified)",
+    "validate_data_repositories": "PASS (26 entries)",
+    "validate_evidence_tiers": "PASS",
+    "web_gis_contract_test": "PASS (6/6)",
+    "mobile_gis_tests": "PASS (10/10)",
+    "plugin_pipeline_check_only": "UP_TO_DATE (exit 0, 786 files)",
+    "plugin_lifecycle_tests": "PASS (10/10 in test_plugin_lifecycle.py, 13/13 in test_p09_platform_adapters.py)",
+    "full_unittest_suite": "PASS (600 ran in 225.924s, 599 ok, 1 skipped Windows symlink)"
+  },
+  "host_runtime_probe": {
+    "installed": {
+      "python": "3.14.7",
+      "node": "v26.7.0",
+      "git": "2.53.0.windows.4",
+      "dotnet": "available",
+      "craft_anything_cli": "0.6.1",
+      "rea_agents": "6.7.0",
+      "ui_ux_pro_max_local": "installed",
+      "modern_web_guidance_check": "READY"
+    },
+    "not_installed": [
+      "gh", "qgis", "qgis_process", "ogr2ogr", "gdalinfo",
+      "gitleaks", "bandit", "semgrep", "osv-scanner", "zizmor",
+      "clamscan", "k6", "playwright"
+    ]
+  },
+  "identified_gaps": [
+    "No verified end-to-end Skill Activation Lifecycle (ACT-01..09) or requirement-to-evidence schema yet.",
+    "No general non-GIS web-design-development owner covering HTML/CSS/SPA/SSR/SEO-01..38/ANIM §5.9 separately from geospatial-web-mapping.",
+    "No Impeccable Primary Design Intelligence (#1) integration or IMPECCABLE_LIVE_COPY_AGENT=off security gate.",
+    "No unified UDIES specification (WEB-D01..15, M3-01..15, 8x0-2 scoring, Elaya/Vida Arabic, DES-MOTION-01).",
+    "No cross-stack SWE/Architecture/Fitness/TDD/Humanizer supporting skill & checks (ENG-01..24).",
+    "security_audit.py lacks opt-in secret/PII canary scanning, ZIP-member/double-extension magic checks, and Impeccable live-agent gate check (SEC-SECRET/SEC-W/RATE/AUTH/DATA/FILE).",
+    "No secure payments (PAY-01..24) or secure contact/support/upload (COM-01..18, FILE-01..14) specifications, contracts, or deterministic offline demos (DEMO-01..10).",
+    "No Git/GitHub repository lifecycle engineering skill (GIT-01..30) or automated 6-domain scientific GIS research skill (AreaGIS Kit SCI-01..18 + GPL-3.0-or-later Sec.7 isolation)."
+  ]
+}

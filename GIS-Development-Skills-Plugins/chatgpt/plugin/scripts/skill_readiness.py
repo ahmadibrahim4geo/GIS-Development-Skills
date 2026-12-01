@@ -19,6 +19,12 @@ PROFILES = {
     "modern-web-guidance": ((), ("node",), ()),
     "ui-ux-pro-max": (("scripts/search.py", "data/catalog-summary.json"),
                       ("python", "python3", "py"), ()),
+    "impeccable": ((), ("node", "npx"), ("impeccable-design-intelligence",)),
+    "areagiskit": ((), ("python", "gdalinfo", "qgis_process"), ("areagis-gpl-external",)),
+    "git-cli": ((), ("git",), ()),
+    "git-github-repository-engineering": ((), ("git",), ()),
+    "payment-sandbox": ((), (), ("payment-sandbox-adapter",)),
+    "email-test-sink": ((), (), ("mailpit-or-mock",)),
     "craft-anything": ((), ("craft-anything-cli",), ("craft-mcp",)),
     "reverse-engineer-anything": ((), (), ("rea-mcp", "rea-cli")),
     "github-delivery": ((), ("gh",), ("github-connector",)),
@@ -106,4 +112,47 @@ def inspect(project, skill, *, skill_dir=None, require_files=(), require_command
         "runtime_compatibility": "NOT CHECKED", "license_and_permissions": "HOST REVIEW REQUIRED",
         "functional_test": "NOT RUN", "execution_authorized": False,
         "next_action": "Review missing capabilities, source, terms and permissions. Verify the actual version, schema and behavior in the host before use.",
+    }
+
+
+LIFECYCLE_STATES = (
+    "DISCOVERED", "SELECTED", "LOADED", "REQUIREMENTS_RESOLVED",
+    "PREFLIGHT_CHECKED", "VERIFIED_READY", "APPLIED", "VERIFIED_OUTCOME",
+)
+
+
+def assess_activation_readiness(project, skills, *, which=shutil.which, suite=SUITE,
+                                impeccable_live_copy_agent="off",
+                                available_capabilities=()):
+    """Check readiness across multiple selected skills cleanly without auto-installing."""
+    if impeccable_live_copy_agent != "off":
+        return {
+            "overall_state": "BLOCKED_PERMISSION",
+            "impeccable_live_copy_agent": impeccable_live_copy_agent,
+            "reason": "IMPECCABLE_LIVE_COPY_AGENT must remain 'off' unless explicitly overridden by owner.",
+            "skills": [],
+        }
+    reports = []
+    for name in dict.fromkeys(skills):
+        report = inspect(project, name, suite=suite, which=which,
+                         available_capabilities=available_capabilities)
+        if report["status"] == "QUARANTINED":
+            state = "BLOCKED_PERMISSION"
+        elif report["status"] == "MISSING_REQUIREMENTS":
+            state = "FAILED_MISSING_PREREQ"
+        else:
+            state = "PREFLIGHT_CHECKED"
+        report["activation_state"] = state
+        reports.append(report)
+    if any(r["activation_state"] == "BLOCKED_PERMISSION" for r in reports):
+        overall = "BLOCKED_PERMISSION"
+    elif any(r["activation_state"] == "FAILED_MISSING_PREREQ" for r in reports):
+        overall = "FAILED_MISSING_PREREQ"
+    else:
+        overall = "PREFLIGHT_CHECKED"
+    return {
+        "overall_state": overall,
+        "impeccable_live_copy_agent": "off",
+        "lifecycle_states": list(LIFECYCLE_STATES),
+        "skills": reports,
     }

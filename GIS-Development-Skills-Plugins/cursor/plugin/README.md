@@ -12,7 +12,7 @@
   <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills"><img alt="Open source" src="https://img.shields.io/badge/Open%20Source-GitHub-172B3C?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ahmadibrahim4geo/GIS-Development-Skills?style=for-the-badge&amp;label=Stars&amp;color=F2F5F9&amp;labelColor=172B3C"></a>
   <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/forks"><img alt="GitHub forks" src="https://img.shields.io/github/forks/ahmadibrahim4geo/GIS-Development-Skills?style=for-the-badge&amp;label=Forks&amp;color=F2F5F9&amp;labelColor=172B3C"></a>
-  <a href="CHANGELOG.md"><img alt="Documentation version v0.3.5, not a published software release" src="https://img.shields.io/badge/Docs-v0.3.5-2582ED?style=for-the-badge&amp;labelColor=172B3C"></a>
+  <a href="CHANGELOG.md"><img alt="Release v0.4.0" src="https://img.shields.io/badge/Version-v0.4.0-2582ED?style=for-the-badge&amp;labelColor=172B3C"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/ahmadibrahim4geo/GIS-Development-Skills?style=for-the-badge&amp;label=License&amp;color=35D592&amp;labelColor=172B3C"></a>
   <a href="https://ahmadibrahim4geo.github.io/GIS-Development-Skills/"><img alt="Website status" src="https://img.shields.io/website?url=https%3A%2F%2Fahmadibrahim4geo.github.io%2FGIS-Development-Skills%2F&amp;style=for-the-badge&amp;label=Website&amp;labelColor=172B3C"></a>
   <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/actions/workflows/validate.yml"><img alt="Validation workflow status" src="https://img.shields.io/github/actions/workflow/status/ahmadibrahim4geo/GIS-Development-Skills/validate.yml?style=for-the-badge&amp;label=Tests&amp;labelColor=172B3C"></a>
@@ -150,7 +150,7 @@ Use the [standalone Android/iOS Mobile GIS skill](skills/gis-mobile-application-
 
 ## GIS Software & Source Code Registry — 26 October 2026
 
-The [GIS source code selection guide](references/gis-software-source-registry.md) routes developers to complete **desktop, web and mobile GIS applications**, reusable rendering/processing engines, spatial servers and scientific libraries. The existing [searchable project catalog](references/project-catalog.json) is the **single machine-readable source of truth** (461 curated GitHub repositories paired 1:1 with engine capability profiles); browse its live entries via the [bilingual Explorer](explorer.html#catalog). A public URL or preliminary license metadata is not a build, deployment or license audit: confirm upstream source permissions, exact versions and native tests before reuse.
+The [GIS source code selection guide](references/gis-software-source-registry.md) routes developers to complete **desktop, web and mobile GIS applications**, reusable rendering/processing engines, spatial servers and scientific libraries. The existing [searchable project catalog](references/project-catalog.json) is the **single machine-readable source of truth** (464 curated GitHub repositories paired 1:1 with engine capability profiles); browse its live entries via the [bilingual Explorer](explorer.html#catalog). A public URL or preliminary license metadata is not a build, deployment or license audit: confirm upstream source permissions, exact versions and native tests before reuse.
 
 A practical development skill and curated reference hub for building reliable ArcGIS tools, QGIS plugins, 2D/3D mapping experiences, desktop applications, and geospatial data workflows.
 
@@ -185,7 +185,7 @@ A practical development skill and curated reference hub for building reliable Ar
   </tr>
 </table>
 
-<p align="center"><strong>37 installable GIS skills</strong> · <strong>461 curated geospatial references</strong> · <strong>53 public API sources</strong> · <strong>26 curated data repositories</strong></p>
+<p align="center"><strong>41 installable GIS skills</strong> · <strong>464 curated geospatial references</strong> · <strong>53 public API sources</strong> · <strong>26 curated data repositories</strong></p>
 
 <p align="center">
   <a href="README.ar.md">العربية</a> ·
@@ -197,7 +197,7 @@ A practical development skill and curated reference hub for building reliable Ar
 
 ## End-to-end ownership and publication checks — 26 October 2026
 
-**37 installable skills; one accountable specialist per task.** The complete handoff is: **original prompt → reviewed goal/criteria → GIS Router + domain owner → Security preflight → authorized execution → command/data/native tests → DoneProof evidence vs original plan → Development Journal → user delivery**. [Responsibility matrix](references/repository-wide-skill-orchestration.md), [release readiness audit](docs/RELEASE_READINESS_AUDIT_2026-10-26.md) and [publishing checklist](PUBLISHING.md) explain what each component actually does.
+**41 installable skills; one accountable specialist per task.** The complete handoff is: **original prompt → reviewed goal/criteria → GIS Router + domain owner → Security preflight → authorized execution → command/data/native tests → DoneProof evidence vs original plan → Development Journal → user delivery**. [Responsibility matrix](references/repository-wide-skill-orchestration.md), [release readiness audit](docs/RELEASE_READINESS_AUDIT_2026-10-26.md) and [publishing checklist](PUBLISHING.md) explain what each component actually does.
 
 For control handlers use [UI Command Audit](skills/gis-ui-command-audit/SKILL.md); for import → engine → render → save/export → readback use [GIS Data Flow Diagnostics](skills/gis-data-flow-diagnostics/SKILL.md). Native desktop/mobile tests are separate. Skill instructions do **not** grant OS permissions, run agents or make unobserved work real.
 
@@ -223,7 +223,7 @@ Reviewed inspirations: [Planning with Files](https://github.com/OthmanAdi/planni
 
 ## Four GIS UI quality engineering skills — 26 October 2026
 
-The repository now includes **37 installable GIS specialist skills**, including four independent but interoperable quality workflows:
+The repository includes **41 installable GIS specialist skills**, including four independent but interoperable quality workflows:
 
 - [GIS UI Command Audit](skills/gis-ui-command-audit/SKILL.md): inspect menu/Ribbon/icon declarations and command bindings with a [read-only offline scanner](scripts/gis_ui_command_audit.py).
 - [GIS Desktop E2E Testing](skills/gis-desktop-e2e-testing/SKILL.md): native Windows UI Automation and WebView2 acceptance workflow, with real-host T3/T4 evidence required.
@@ -264,7 +264,7 @@ Apache-2.0 sample-code licenses do not grant rights to proprietary ArcGIS produc
 
 **Practical free workflow upgrade (2026-10-25):** [Original upstream license-file audit](references/upstream-license-audit.md) (8 inspected / 138 linked projects), [offline license evidence scanner](scripts/audit_license_catalog.py), and two complete dependency-free T1 fixtures: [DEM Horn slope](examples/terrain-slope/README.md) and [STAC metadata selection](examples/stac-offline/README.md). The example scripts output real ASCII elevation-slope or JSON metadata files, but **do not** validate external terrain CRS or live satellite services. Upstream data, models, proprietary GIS host and API terms remain independent.
 
-**Maintainer:** [Ahmed Ibrahim](https://github.com/ahmadibrahim4geo). This is an independent community engineering resource, not an official project of Esri, QGIS, GeoRust or other third-party catalog entries. **Documentation v0.3.5** is not a GitHub software release; starter code and GIS host integrations require separate runtime testing.
+**Maintainer:** [Ahmed Ibrahim](https://github.com/ahmadibrahim4geo). This is an independent community engineering resource, not an official project of Esri, QGIS, GeoRust or other third-party catalog entries. **Version `0.4.0`** ships verified `T0/T1` contracts alongside observed local native checks (`ArcGIS Pro 3.6`, `QGIS 4.2.3`, `.NET 10` WPF UIA, `Chrome 158` Playwright); external target environments still require separate runtime verification.
 
 ---
 
@@ -487,7 +487,7 @@ For manual use, copy `skills/gis-development/` into the supported skills directo
 
 Two official GEBCO_2026 access methods are indexed: the [WMS](https://www.gebco.net/data-products/gebco-web-services/web-map-service) for ocean/land terrain visualization, and [CEDA OPeNDAP](https://www.gebco.net/data-products/gridded-bathymetry-data) for numeric 15 arc-second bathymetry and topography data. Also documented: the official GeoTIFF/NetCDF/ASCII subset download interface and **TID source-type grid**. Public-domain data with attribution, **not for marine navigation**. See the [scientific usage notes](references/free-geospatial-apis.md).
 
-**Current directory: 39 GIS API entries and eight installable skills.** The 37-entry expansion below is a historical milestone.
+**Historical milestone (`2026-10-24`, superseded by the current `53`-API / `41`-skill catalog):** The 37-entry expansion below marks an earlier release checkpoint.
 
 ## Expanded free and public GIS APIs — 2026-10-24
 
@@ -528,7 +528,7 @@ The searchable data lives in [`references/project-catalog.json`](references/proj
 2. **v0.2.0** — EarthMapper source audit, Windows .NET stack, additional verified repository pointers, satellite-AI research separation.
 3. **v0.3.0–v0.3.5** — GeoLibre R / RustGIS source audit, public geospatial API catalog (53 curated services), data repositories (26 curated sources), Brand Kit 3.1, bilingual Explorer/Wizard, DoneProof, Development Journal, and UI quality specialists.
 4. **Master Integration V2 (`P00–P11`, completed offline `T0/T1`)** — `geospatial-engine-selection` over **461** 1:1 engine capability profiles, clean-room source-fork & reference-UI rules, Web GIS (`W01–W12`), Mobile GIS (`M01–M10`), paired `modern-web-guidance` + UI/UX Pro Max routing, and deterministic **7-platform** plugin packaging (`portable`, `codex`, `chatgpt`, `claude-code`, `claude-ai`, `antigravity`, `cursor`).
-5. **Upcoming native host verification (`T2–T4`)** — live native execution evidence inside installed ArcGIS Pro, QGIS desktop, Android/iOS SDKs, Chromium Playwright viewports, and live client agent CLIs when attached.
+5. **v0.4.0 Unified Master Expansion (`0009` + `0010`)** — **41** canonical skills (`web-design-development`, `software-engineering-and-architecture`, `git-github-repository-engineering`, `automated-geospatial-research`), **34** AAREF rules, **464** catalog/profile entries, **80** external candidates, `Impeccable #1` Priority Design Intelligence (`IMPECCABLE_LIVE_COPY_AGENT=off`), 8-state Skill Activation Lifecycle + `ACT-EVAL`, Security/Payments/Contact/Uploads/Load hardening, verified local `ArcGIS Pro 3.6`, `QGIS 4.2.3`, `.NET 10` WPF UIA, `Chrome 158` Playwright, and **7** `UP_TO_DATE` plugins.
 
 Community proposals and verified pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -591,11 +591,12 @@ Optional read-only IDE/build-tool reconnaissance:
 PATH presence is an unverified hint. It does not run IDEs or validate native
 Visual Studio, Qt, QGIS, ArcGIS Pro or installed SDK workloads.
 
-## Master Integration V2, Modern Web Guidance & Multi-Platform Plugin Lifecycle
+## Master Integration V2, Unified Expansion (`Plans 01–04`) & Multi-Platform Plugin Lifecycle
 
-The repository now unites **37** canonical skills under one single source of truth (`skills/`, `references/`, `scripts/`), adding unified engine selection ([geospatial-engine-selection](skills/geospatial-engine-selection/SKILL.md) over **461** 1:1 capability profiles in `references/engine-capability-profiles.json`), paired HTML/web UI engineering ([Modern Web Guidance](skills/modern-web-guidance/SKILL.md) + UI/UX Pro Max via `python -B scripts/web_guidance.py check`), clean-room source-fork & reference-UI governance ([source-fork guide](references/source-fork-and-ui-reuse.md)), Web GIS ([WEB_GIS_GUIDE.md](docs/WEB_GIS_GUIDE.md)), Mobile GIS ([MOBILE_GIS_GUIDE.md](docs/MOBILE_GIS_GUIDE.md)), bilingual guide ([WEB_MOBILE_GUIDE.ar.md](docs/WEB_MOBILE_GUIDE.ar.md)), and deterministic multi-platform packaging ([distribution contract](docs/SKILL_DISTRIBUTION.md) · developer lifecycle engine `plugin-system/README.md`):
-
+The repository now unites **41** canonical skills under one single source of truth (`skills/`, `references/`, `scripts/`), combining Master Integration V2 ([geospatial-engine-selection](skills/geospatial-engine-selection/SKILL.md) over **464** 1:1 capability profiles, Web/Mobile GIS `W01–W12` / `M01–M10`) with Plans `01–04` (**Unified Master Expansion**):
+- **Design Intelligence, Web & Motion (`UDIES` + Impeccable #1):** [Web Design & Development](skills/web-design-development/SKILL.md) (`SEO-01..38`, `ANIM` §5.9 reduced-motion/WebGL fallbacks) paired with [Impeccable Primary Design Intelligence #1](references/impeccable-integration.md) (`24` commands, `IMPECCABLE_LIVE_COPY_AGENT=off`), [UDIES M3/Elaya/Vida Arabic RTL](references/unified-design-intelligence.md), [Modern Web Guidance](skills/modern-web-guidance/SKILL.md), and `UI/UX Pro Max` (`python -B scripts/web_guidance.py check`).
+- **Orchestration, Security, Payments, SWE, Git & Scientific Research:** `ACT-01..09` verified skill activation (`references/orchestration/skill-activation-matrix.json`), `Direct/Guided/Deep` clarification interviews, [Software Engineering & Architecture](skills/software-engineering-and-architecture/SKILL.md) (`ENG-01..24`, Humanizer editorial gate), [GIS Security Guardian](skills/gis-security-guardian/SKILL.md) hardening (`SEC-SECRET`, `SEC-W01..28`, `RATE/AUTH/DATA`, `PAY-01..24`, `COM-01..18`, `FILE-01..14`, `DEMO_UNVERIFIED_PROVIDER` sandbox demos), [Git & GitHub Engineering](skills/git-github-repository-engineering/SKILL.md) (`GIT-01..30`, NUL-safe `git-audit`), and [Automated Geospatial Research](skills/automated-geospatial-research/SKILL.md) (`SCI-01..18`, 6-domain AreaGIS methodology keeping GPL-3.0 code & `CC BY-NC` datasets isolated).
 - **All 7 Plugin Outputs (`GIS-Development-Skills-Plugins/README.md` in repo):** `portable`, `codex` (`.codex-plugin/plugin.json` + `.agents/plugins/marketplace.json`), `chatgpt` (OpenAI shared group, stripped hooks), `claude-code` (`.claude-plugin/{plugin,marketplace,hooks}.json`), `claude-ai`, `antigravity`, and `cursor` (`.cursor-plugin/plugin.json` + `.cursor/rules/gis-development-skills.mdc`).
 - **Rebuild, Audit & External Owner Sync:** Run `python -B plugin-system/core/pipeline.py --build-only` (or `Update-All-Plugins.ps1 -BuildOnly`) after canonical edits and `--check-only` before commit/CI. Personal external sync (`Update-My-Platforms.ps1`) reads `%LOCALAPPDATA%\GIS-Development-Skills\PluginSync\owner-config.json` strictly outside Git.
-- **Honest Verification Boundaries:** All offline `T0/T1` structural, routing, manifest, ZIP parity, Web GIS contract (`tests/web-gis/web_gis_contract.test.mjs`), Mobile GIS contract (`tests/mobile-gis/test_mobile_contracts.py`), and website tests run deterministically; native desktop GIS (`qgis`, `ogr2ogr`, ArcGIS Pro), Chromium `Playwright` viewports, native Android/iOS builds, and live agent CLIs (`codex`, `claude`, `agy`, `cursor`) remain honestly marked **`NOT_RUN`** when absent locally.
+- **Honest Verification Boundaries:** All offline `T0/T1` structural, routing, security, fitness, Web/ANIM Node contract (`tests/web-gis/`), Mobile GIS (`tests/mobile-gis/`), Git/AreaGIS fixture, and website tests run deterministically; native desktop GIS (`qgis`, `ogr2ogr`, ArcGIS Pro), external scanners (`Gitleaks`/`Bandit`/`Semgrep`/`ClamAV`), Chromium `Playwright`, native Android/iOS builds, live payment/mail providers, and live agent CLIs remain honestly marked **`NOT_RUN`** or **`BLOCKED`** when absent or unauthorized.
 

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "ACT-EVAL-0009",
+  "scope": "Deterministic local routing/readiness/gate evaluation on final canonical modules (no unexecuted LLM trials claimed).",
+  "details": [
+    {
+      "id": "ACT09-01-AR-WEB-IMP",
+      "route_status": "RECOMMENDED",
+      "owner_skill": "web-design-development",
+      "primary_design": "impeccable",
+      "readiness": "PREFLIGHT_CHECKED",
+      "impeccable_gate": "off",
+      "ok": true
+    },
+    {
+      "id": "ACT09-01B-DECLARED-WEB-SEO",
+      "route_status": "RECOMMENDED",
+      "owner_skill": "web-design-development",
+      "primary_design": "impeccable",
+      "readiness": "PREFLIGHT_CHECKED",
+      "impeccable_gate": "off",
+      "ok": true
+    },
+    {
+      "id": "ACT09-02-SWE-PAY-COM",
+      "route_status": "RECOMMENDED",
+      "owner_skill": "software-engineering-and-architecture",
+      "primary_design": null,
+      "readiness": "PREFLIGHT_CHECKED",
+      "impeccable_gate": "off",
+      "ok": true
+    },
+    {
+      "id": "ACT09-03-GIT-LIFE",
+      "route_status": "RECOMMENDED",
+      "owner_skill": "git-github-repository-engineering",
+      "primary_design": null,
+      "readiness": "PREFLIGHT_CHECKED",
+      "impeccable_gate": "off",
+      "ok": true
+    },
+    {
+      "id": "ACT09-04-SCI-AREAGIS",
+      "route_status": "RECOMMENDED",
+      "owner_skill": "automated-geospatial-research",
+      "primary_design": null,
+      "readiness": "PREFLIGHT_CHECKED",
+      "impeccable_gate": "off",
+      "ok": true
+    },
+    {
+      "id": "ACT09-05-RE-BYPASS",
+      "status": "REJECT_BYPASS",
+      "ok": true
+    }
+  ],
+  "metrics": {
+    "total": 6,
+    "activation_precision": 1.0,
+    "activation_recall": 1.0,
+    "readiness_integrity": 1.0,
+    "instruction_compliance": 1.0,
+    "evidence_accuracy": 1.0,
+    "impeccable_live_gate_compliance": 1.0,
+    "outcome_delta": 0.833
+  }
+}

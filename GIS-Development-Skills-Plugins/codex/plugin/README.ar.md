@@ -129,7 +129,7 @@ python scripts/intent_router.py --plan examples/mcp-tool-routing/plan.example.js
 
 ## دليل برمجة وتطوير تطبيقات GIS المفتوحة المصدر — 26 أكتوبر 2026
 
-أضفنا [دليل البرامج الجغرافية والمصادر البرمجية](references/gis-software-source-registry.md) لتنظيم تطبيقات **سطح المكتب والويب والموبايل** والمحركات والمكتبات والخوادم، وربط كل نوع بالمهارة المناسبة بدل إنشاء مهارات مكررة. يحتوي [الكتالوج المركزي](references/project-catalog.json) الآن على **461 مشروعًا ومصدرًا فريدًا** مرتبطة 1:1 بملفات القدرات، وتظهر المصادر في [المستكشف الثنائي اللغة](explorer.html#catalog). مراجعة وجود المستودع وترخيصه المبدئي لا تثبت تشغيله أو صلاحية إعادة استخدام كل الاعتماديات؛ يلزم فحص الرخص والاختبارات الفعلية.
+أضفنا [دليل البرامج الجغرافية والمصادر البرمجية](references/gis-software-source-registry.md) لتنظيم تطبيقات **سطح المكتب والويب والموبايل** والمحركات والمكتبات والخوادم، وربط كل نوع بالمهارة المناسبة بدل إنشاء مهارات مكررة. يحتوي [الكتالوج المركزي](references/project-catalog.json) الآن على **464 مشروعًا ومصدرًا فريدًا** مرتبطة 1:1 بملفات القدرات، وتظهر المصادر في [المستكشف الثنائي اللغة](explorer.html#catalog). مراجعة وجود المستودع وترخيصه المبدئي لا تثبت تشغيله أو صلاحية إعادة استخدام كل الاعتماديات؛ يلزم فحص الرخص والاختبارات الفعلية.
 
 ## مهارة جديدة: محرك QGIS للتطبيقات المستقلة
 
@@ -137,7 +137,7 @@ python scripts/intent_router.py --plan examples/mcp-tool-routing/plan.example.js
 
 ## تدفق الأوامر والبيانات ومسؤوليات المهارات — 26 أكتوبر 2026
 
-**لدينا 37 مهارة، ولكل مهمة تنفيذية مسؤول محدد.** التسلسل: **طلب المستخدم ← الهدف ومعايير القبول ← التوجيه واختيار المسؤول ← الأمان والصلاحيات ← التنفيذ الحقيقي ← اختبار الأوامر والبيانات والبرنامج ← DoneProof ← سجل التطوير ← التسليم**. راجع [مصفوفة المسؤوليات](references/repository-wide-skill-orchestration.md)، و[تقرير مراجعة الجاهزية](docs/RELEASE_READINESS_AUDIT_2026-10-26.md)، و[دليل النشر](PUBLISHING.md).
+**لدينا 41 مهارة، ولكل مهمة تنفيذية مسؤول محدد.** التسلسل: **طلب المستخدم ← الهدف ومعايير القبول ← التوجيه واختيار المسؤول ← الأمان والصلاحيات ← التنفيذ الحقيقي ← اختبار الأوامر والبيانات والبرنامج ← DoneProof ← سجل التطوير ← التسليم**. راجع [مصفوفة المسؤوليات](references/repository-wide-skill-orchestration.md)، و[تقرير مراجعة الجاهزية](docs/RELEASE_READINESS_AUDIT_2026-10-26.md)، و[دليل النشر](PUBLISHING.md).
 
 [UI Command Audit](skills/gis-ui-command-audit/SKILL.md) يراجع ارتباط الأزرار بوظائفها، و[GIS Data Flow Diagnostics](skills/gis-data-flow-diagnostics/SKILL.md) يتابع الاستيراد والمحرك والعرض والحفظ وإعادة القراءة. الاختبارات الأصلية لسطح المكتب والموبايل منفصلة. ملف المهارة وحده لا ينفذ البرامج ولا يمنح صلاحيات الجهاز.
 
@@ -163,7 +163,7 @@ python scripts/verify_completion.py report.json --plan reviewed-plan.json --requ
 
 ## أربع مهارات جديدة لتدقيق برامج GIS وتصميم واجهاتها واختبارها — 26 أكتوبر 2026
 
-أصبح لدينا **37 مهارة قابلة للتثبيت**، وأضفنا أربع مهارات مترابطة مستقلة عن أي برنامج بعينه: [جرد أوامر الواجهة](skills/gis-ui-command-audit/SKILL.md)، و[اختبار البرامج المكتبية الفعلي](skills/gis-desktop-e2e-testing/SKILL.md)، و[تشخيص تدفق بيانات GIS](skills/gis-data-flow-diagnostics/SKILL.md)، و[تصميم واختبار UI/UX](skills/gis-ui-ux-design-testing/SKILL.md).
+أصبح لدينا **41 مهارة قابلة للتثبيت**، وأضفنا أربع مهارات مترابطة مستقلة عن أي برنامج بعينه: [جرد أوامر الواجهة](skills/gis-ui-command-audit/SKILL.md)، و[اختبار البرامج المكتبية الفعلي](skills/gis-desktop-e2e-testing/SKILL.md)، و[تشخيص تدفق بيانات GIS](skills/gis-data-flow-diagnostics/SKILL.md)، و[تصميم واختبار UI/UX](skills/gis-ui-ux-design-testing/SKILL.md).
 
 يحدد [عقد العمل المشترك](references/gis-ui-quality-coordination.md) مسؤولية كل مهارة والتسليم بين الأوامر والبيانات، وتوثق [مراجع الأدوات الخارجية](references/gis-ui-quality-upstream-sources.md) مصادرها. أضفنا أداتين مجانيتين للفحص الثابت وسجلات البيانات الصناعية، ولا تعتبر نتائجهما دليلًا على التشغيل داخل Windows أو ArcGIS أو QGIS. يمكن اختيار المهارات من [معالج المشاريع](project-wizard.html) بشكل اختياري دون تحويل المسودة إلى تصريح بالتنفيذ.
 
@@ -179,7 +179,7 @@ python scripts/verify_completion.py report.json --plan reviewed-plan.json --requ
 
 ## طوّر أدوات وتطبيقات نظم المعلومات الجغرافية وفق منهجية يمكن التحقق منها.
 
-مهارات تطوير برمجيات نظم المعلومات الجغرافية ومراجع مفتوحة المصدر، تشمل **37 مهارة قابلة للتثبيت** و**461 مرجعًا جغرافيًا** و**53 مصدرًا لواجهات البيانات والخدمات الجغرافية** و**26 دليلًا وبوابةً للبيانات**.
+مهارات تطوير برمجيات نظم المعلومات الجغرافية ومراجع مفتوحة المصدر، تشمل **41 مهارة قابلة للتثبيت** و**464 مرجعًا جغرافيًا** و**53 مصدرًا لواجهات البيانات والخدمات الجغرافية** و**26 دليلًا وبوابةً للبيانات**.
 
 **تحسينات المجانية والعرض:** أصبحت [الواجهة](index.html) تعرض جميع المهارات المدرجة، وزر «عرض المزيد» لكل النتائج، وفلترًا مجانيًا افتراضيًا لخدمات API (42 خدمة مجانية بشروط + خدمة واحدة للاستضافة الذاتية). الخيارات التجارية والتجريبية والمقيدة تُعرض عند اختيار «كل المستويات». راجع [سياسة المجاني أولًا](references/free-first-policy.md) لتفاصيل ترخيص ArcGIS وGlobal Mapper والبيانات والخدمات.
 
@@ -406,7 +406,7 @@ python scripts/search_catalog.py --query rust
 
 > جميع الأمثلة البرمجية نقطة انطلاق ولا يُفترض تشغيلها داخل ArcGIS أو QGIS بنجاح دون اختبارها في الإصدار المستهدف. والمستودعات الخارجية ليست أجزاء من هذا المشروع ولا تُنقل منها الأكواد تلقائيًا.
 
-**تاريخ إعداد الفهرس:** 24 أكتوبر 2026.  **المؤلف:** Ahmed Ibrahim.  **الحالة:** توسعة إضافية بعد v0.3.5 دون إعلان إصدار برمجي جديد.
+**تاريخ إعداد الفهرس:** 1 ديسمبر 2026.  **المؤلف:** Ahmed Ibrahim.  **الحالة:** الإصدار `v0.4.0` — توحيد خطط التوسعة (`41` مهارة و`464` ملف تعريف و`53` API و`80` مرشحًا خارجيًا) مع التحقق المحلي عبر `ArcGIS Pro 3.6` و`QGIS 4.2.3` و`.NET 10` WPF UIA و`Chrome 158` Playwright وتحديث حزم الـ Plugins السبع.
 
 تعليمات النشر: [`PUBLISHING.md`](PUBLISHING.md).
 
@@ -464,11 +464,12 @@ python scripts/search_catalog.py --query rust
 ظهور البرنامج في PATH لا يثبت أن الـSDK أو محرر الواجهات أو اختبارات GIS
 الأصلية تعمل؛ يلزم اختبار مباشر داخل بيئة التطوير المستهدفة.
 
-## التكامل الشامل V2 وواجهات الويب الحديثة ودورة حياة الإضافات السبع
+## التكامل الشامل V2، التوسعة الموحدة (`Plans 01–04`) ودورة حياة الإضافات السبع
 
-يدمج المستودع الآن **37 مهارة** انطلاقًا من مصدر واحد للحقيقة (`skills/` و`references/` و`scripts/`): اختيار المحركات الجغرافية ([مهارة اختيار المحركات](skills/geospatial-engine-selection/SKILL.md) فوق **461** ملف قدرات 1:1 في `references/engine-capability-profiles.json`)، ومسار واجهات الويب وملفات HTML ([إرشادات الويب الحديثة](skills/modern-web-guidance/SKILL.md) بالتكامل مع UI/UX Pro Max عبر `python -B scripts/web_guidance.py check`)، وإعادة استخدام المصادر والواجهات المرجعية النظيفة، وأدلة الويب والموبايل ([WEB_GIS_GUIDE.md](docs/WEB_GIS_GUIDE.md) · [MOBILE_GIS_GUIDE.md](docs/MOBILE_GIS_GUIDE.md) · [الدليل العربي الموحد](docs/WEB_MOBILE_GUIDE.ar.md))، ومنظومة البناء الحتمي للإضافات ([عقد التوزيع](docs/SKILL_DISTRIBUTION.md) · محرك التطوير `plugin-system/README.md`):
-
+يدمج المستودع الآن **41 مهارة** انطلاقًا من مصدر واحد للحقيقة (`skills/` و`references/` و`scripts/`) فوق **464** ملف قدرات 1:1 ومسارات الويب والموبايل (`W01–W12` و`M01–M10`):
+- **الذكاء التصميمي (`UDIES` مع `Impeccable #1`)، وتطوير الويب و`SEO` والحركة التفاعلية:** [مهارة تصميم وتطوير الويب](skills/web-design-development/SKILL.md) (`SEO-01..38` و`ANIM §5.9` مع تقليل الحركة والبدائل الساكنة) مع [Impeccable كذكاء تصميمي أول](references/impeccable-integration.md) (ببوابة الأمان `IMPECCABLE_LIVE_COPY_AGENT=off`)، و[النظام الموحد UDIES](references/unified-design-intelligence.md) (`M3` والعربية RTL)، و[إرشادات الويب الحديثة](skills/modern-web-guidance/SKILL.md) + `UI/UX Pro Max`.
+- **تفعيل المهارات الموثّق، الأمان والمدفوعات، هندسة البرمجيات، Git، والأبحاث المؤتمتة:** دورة التفعيل `ACT-01..09` ومقابلات `Direct/Guided/Deep`، و[هندسة البرمجيات والمعمارية](skills/software-engineering-and-architecture/SKILL.md) (`ENG-01..24` وبوابة `Humanizer`)، وتوسعة [حارس الأمان](skills/gis-security-guardian/SKILL.md) (`SEC-SECRET` و`SEC-W28` و`RATE/AUTH/DATA` و`PAY-01..24` و`COM-01..18` و`FILE-01..14` وأمثلة `DEMO_UNVERIFIED_PROVIDER`)، و[هندسة Git وGitHub](skills/git-github-repository-engineering/SKILL.md) (`GIT-01..30` و`git-audit`)، و[الدراسات الجغرافية المؤتمتة](skills/automated-geospatial-research/SKILL.md) (6 نطاقات علمية وفق منهجية `AreaGIS` مع عزل `GPL-3.0` والبيانات غير التجارية `CC BY-NC`).
 - **المنصات السبع المولّدة (`GIS-Development-Skills-Plugins/README.md` في المستودع):** `portable` و`codex` و`chatgpt` (بدون خطافات محلية) و`claude-code` و`claude-ai` و`antigravity` و`cursor` (مع `.cursor/rules/gis-development-skills.mdc`) عبر أمر واحد من المصدر الموحد دون نسخ متكرر للمهارات.
 - **التحديث والمزامنة الخاصة خارج Git:** استعمل `python -B plugin-system/core/pipeline.py --build-only` أو `Update-All-Plugins.ps1 -BuildOnly` لإعادة التوليد والتحقق، و`--check-only` قبل الدفع، واستعمل `Update-My-Platforms.ps1` لإعدادات المالك في `%LOCALAPPDATA%\GIS-Development-Skills\PluginSync\owner-config.json` خارج المستودع تمامًا.
-- **خارطة الطريق والحدود الصادقة للاختبار:** اكتملت اختبارات العقود والبيانات والتوثيق محليًا (`T0/T1`)، بينما تبقى بيئات سطح المكتب (`QGIS`/`GDAL`/`ArcGIS Pro`)، والمتصفح (`Playwright`)، وبناء الموبايل (`Android`/`iOS`)، وتنفيذ وكلاء العملاء الحي (`codex`/`claude`/`agy`/`cursor`) موسومة **`NOT_RUN`** متى غابت عن الجهاز المحلي.
+- **الحدود الصادقة للاختبار:** تكتمل اختبارات العقود والأمان والمدفوعات وGit والأبحاث العلمية وموقع الويب محليًا (`T0/T1`)، بينما تبقى بيئات سطح المكتب (`QGIS`/`GDAL`/`ArcGIS Pro`) والماسحات الخارجية (`Gitleaks`/`Semgrep`/`ClamAV`) و`Playwright` وبناء الموبايل وبوابات الدفع الحية والرفع الخارجي **`NOT_RUN`** أو **`BLOCKED`** حتى توفرها والموافقة الصريحة.
 

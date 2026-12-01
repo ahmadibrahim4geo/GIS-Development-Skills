@@ -98,6 +98,11 @@ Use [GIS Decision Tree](agent-decision-tree.md) and [GIS Security Guardian](../s
 
 For all tasks, specify observable acceptance criteria **before** execution, then record test-level evidence using [T0–T4 rubric](../docs/QUALITY_BENCHMARK.md), [acceptance report](../templates/GIS_ACCEPTANCE_REPORT.md) and [evidence validator](../scripts/validate_evidence.py). A unit test is not a native desktop GUI test.
 
+## Clarification Interview Depth & Skill Activation Verification (`ACT-01..09`)
+
+1. Calibrate design clarification depth (`Direct` for `L0–L1`, `Guided` for bounded ambiguity, `Deep` Grill Me dependency-branch interview for `L4–L5` architecture/security/UX greenfield work) per [adaptive-controller.md](agent-reasoning/adaptive-controller.md).
+2. Enforce [skill-activation-matrix.json](orchestration/skill-activation-matrix.json) and [activation-evidence-contract.md](software-engineering/activation-evidence-contract.md): every activated skill transitions explicitly through `DISCOVERED -> SELECTED -> LOADED -> REQUIREMENTS_RESOLVED -> PREFLIGHT_CHECKED -> VERIFIED_READY -> APPLIED -> VERIFIED_OUTCOME` without substituting skill names for real verification evidence.
+
 ## Failure handling
 
 If the source is missing, a plugin is unavailable or a security gate rejects an operation, mark that task BLOCKED; preserve unaffected work and report next steps. Dependency failure blocks dependent tasks, not unrelated tasks. Avoid auto-retry of destructive actions. Reassess both plan revision and permission on modification. Do not claim completed execution from a generated plan or a passing structural validator.

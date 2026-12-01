@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261201T113839Z",
+  "mode": "build-only",
+  "version": "0.3.5",
+  "source_commit": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+  "source_digest": "8b0634e2d3aa64e4576ee55074cde7de0695104caa3788797d91e7235ac8a6d9",
+  "bundle_digest": "05af59a08f8e5d792fdf909c61330d792a6b7a140339f0637720521f24cd3490",
+  "bundle_file_count": 823,
+  "exit_code": 0,
+  "overall_state": "BUILT",
+  "owner_config_source": "external-file:owner-config.json",
+  "platforms": {
+    "portable": {
+      "platform": "portable",
+      "state": "UP_TO_DATE",
+      "phase_status": "ACTIVE_P02",
+      "bundle_sha256": "3b097ce3e94434e251fe2162ef5174285b89ba637f38c2ad2ff72ecc6326efdd",
+      "archive_sha256": "eb535a0524579140446f45823a402d53757c391532a7c98de74f66eb6fa69db6",
+      "notes": "Source digest and built manifest match; skipped rebuild."
+    },
+    "codex": {
+      "platform": "codex",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "e48949162c64c8c21d68f6971349fa6c3475c00c446ea5710d3cc44e8a20c137",
+      "archive_sha256": "53fb96988a7591825b104903b1c441102683b3bb739cc30cea74a90b37300558",
+      "archive_path": "GIS-Development-Skills-Plugins/codex/artifacts/gis-development-skills-codex.zip",
+      "file_count": 825,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "chatgpt": {
+      "platform": "chatgpt",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "11ac184b498964ee2713c16d1449e65c25aeabdab0714d0d39d7d571f0e38ebc",
+      "archive_sha256": "75ec6ed84c51c894434014d2e3406b1b1ca3eea019616f862f2b965f3e5fb0eb",
+      "archive_path": "GIS-Development-Skills-Plugins/chatgpt/artifacts/gis-development-skills-chatgpt.zip",
+      "file_count": 825,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "claude-code": {
+      "platform": "claude-code",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "da6eb7d340cd10dca745477b5835953e861b84e24cb3205c488304b2572db9bf",
+      "archive_sha256": "ec89d4b479929805aafa420f630edf13583fe8adfcf902a16f89e6849efbb171",
+      "archive_path": "GIS-Development-Skills-Plugins/claude-code/artifacts/gis-development-skills-claude-code.zip",
+      "file_count": 827,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "claude-ai": {
+      "platform": "claude-ai",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "935f6247123aa55d6145483dd449f4bfc1b3ba539d85bb6a2eddb7a0e2edb732",
+      "archive_sha256": "04b2e1ea97ac37750bd9d5c0338398a116d8e86d1bb801312a0059865b6fd239",
+      "archive_path": "GIS-Development-Skills-Plugins/claude-ai/artifacts/gis-development-skills-claude-ai.zip",
+      "file_count": 826,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "antigravity": {
+      "platform": "antigravity",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "14bbb19e778a6cd029aa8de5967c197366099ef41e2dc5dd43c369c89d07262c",
+      "archive_sha256": "ae20ac6847b7b46b9a2d70196e7082523d8523841ff204dd780b4731449339e6",
+      "archive_path": "GIS-Development-Skills-Plugins/antigravity/artifacts/gis-development-skills-antigravity.zip",
+      "file_count": 826,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "cursor": {
+      "platform": "cursor",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "9df0b81fd48a9b3e715c4313873ef4c869f91e7023aa5d6de650e9f988b3d785",
+      "archive_sha256": "453a9e890a951bdc62b9fd4d87bd5bc31d4ca10648de6ccbec0e8fc06c195e8e",
+      "archive_path": "GIS-Development-Skills-Plugins/cursor/artifacts/gis-development-skills-cursor.zip",
+      "file_count": 826,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    }
+  }
+}

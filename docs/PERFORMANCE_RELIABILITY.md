@@ -39,3 +39,7 @@ Never cite invented FPS or RAM limits (`"guaranteed 60 FPS"`). Instead, measure 
 9. **Crash Recovery & Corrupted Input Rejection:** Atomic storage commits before optimistic UI confirmation, bad-CRS/self-intersection refusal (`GIS-006`, `GIS-008`).
 10. **Accessibility & Subpath Parity:** Keyboard tab order/focus restore (`WEB-QA-03`), screen-reader tabular feature view (`WEB-QA-15`), `dir="rtl"` Web layout (`WEB-QA-04`), and relative subpath URLs (`WEB-QA-11`).
 
+## Caching, Background Jobs & Load Engineering (`CACHE / JOB / LOAD`)
+
+For backend APIs, spatial services, e-commerce checkouts, and serverless workers, pair these budgets with [application-performance-reliability.md](../references/application-performance-reliability.md) (`CACHE-01..06` Valkey/CDN cache isolation + stampede jitter, `JOB-01..08` idempotent retries + DLQ via `BullMQ`/`Dramatiq`/`Celery`, and `LOAD-01..07` isolated `k6`/`Locust` staging tests — never run load tools against live public services without authorization).
+

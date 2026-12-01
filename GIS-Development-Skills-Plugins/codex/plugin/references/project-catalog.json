@@ -11232,6 +11232,87 @@
       "primary_skill": "gis-mobile-application-development",
       "source_availability": "public-repository;metadata-indexed-only",
       "license_metadata_unverified": "Apache-2.0 (preliminary GitHub metadata)"
+    },
+    {
+      "project_id": "praddy-gbyte-areagiskit",
+      "name": "AreaGIS Kit",
+      "url": "https://github.com/Praddy-GByte/areagiskit",
+      "category": "remote-sensing",
+      "role": "plugin",
+      "platforms": [
+        "qgis",
+        "arcgis-pro",
+        "python"
+      ],
+      "description": "Open-source 6-domain automated research workflow toolkit (Flood, LULC, Landslide, Crop, Urban, Health) for QGIS, ArcGIS Pro, and Python CLI.",
+      "reviewed_on": "2026-12-01",
+      "license": "GPL-3.0-or-later + NOTICE Section 7",
+      "integration": "reference-only",
+      "status": "unknown",
+      "last_checked": null,
+      "tested_by_repository": false,
+      "native_runtime_verified": false,
+      "license_verified": true,
+      "license_scope": "inspected-repository-license-notice-data-licenses",
+      "license_evidence_url": "https://github.com/Praddy-GByte/areagiskit/blob/HEAD/LICENSE",
+      "license_checked_on": "2026-12-01",
+      "license_caveat": "GPL-3.0-or-later plus Section 7 NOTICE requiring Pradeepika Kaushik credit and prohibiting AreaGIS Kit name/icon reuse; RWI/GEM/Open-Meteo free datasets are non-commercial only.",
+      "repository_access_checked_on": "2026-12-01",
+      "programming_language": "Python",
+      "primary_skill": "automated-geospatial-research",
+      "license_metadata_unverified": "GPL-3.0-or-later + NOTICE Section 7 (file-verified)"
+    },
+    {
+      "project_id": "vasturiano-globe-gl",
+      "name": "Globe.GL",
+      "url": "https://github.com/vasturiano/globe.gl",
+      "category": "3d",
+      "role": "renderer",
+      "platforms": [
+        "web",
+        "3d"
+      ],
+      "description": "Three.js/WebGL library for interactive 3D data visualization globes in browsers (arcs, hexbin, polygons, paths) distinct from full GIS analysis engines.",
+      "reviewed_on": "2026-12-01",
+      "license": "verify-upstream",
+      "integration": "reference-only",
+      "status": "unknown",
+      "last_checked": null,
+      "tested_by_repository": false,
+      "native_runtime_verified": false,
+      "license_verified": false,
+      "repository_access_checked_on": "2026-12-01",
+      "programming_language": "JavaScript",
+      "primary_skill": "web-design-development",
+      "license_metadata_unverified": "MIT (preliminary GitHub metadata; verify upstream)"
+    },
+    {
+      "project_id": "tt-a1i-archify",
+      "name": "Archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "category": "desktop-web",
+      "role": "tool",
+      "platforms": [
+        "web",
+        "desktop"
+      ],
+      "description": "Interactive architecture and workflow diagram visualizer paired cleanly via gis-architecture-visualization with proposed/source-reviewed/observed fidelity tags.",
+      "reviewed_on": "2026-12-01",
+      "license": "Apache-2.0",
+      "integration": "reference-only",
+      "status": "unknown",
+      "last_checked": null,
+      "tested_by_repository": false,
+      "native_runtime_verified": false,
+      "license_verified": true,
+      "license_scope": "inspected-repository-license-file-only",
+      "license_evidence_url": "https://github.com/tt-a1i/archify/blob/HEAD/LICENSE",
+      "license_checked_on": "2026-12-01",
+      "license_caveat": "Apache-2.0 root LICENSE inspected; external runtime/browser dependency must be checked independently.",
+      "repository_access_checked_on": "2026-12-01",
+      "programming_language": "TypeScript / Node.js",
+      "primary_skill": "gis-architecture-visualization",
+      "license_metadata_unverified": "Apache-2.0 (root LICENSE verified)"
     }
   ]
 }

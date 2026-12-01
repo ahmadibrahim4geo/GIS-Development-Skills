@@ -166,6 +166,42 @@ def evaluate_suite(cases_file: Path, captures_file: Path) -> dict:
     }
 
 
+def evaluate_activation_metrics(activation_records: list[dict]) -> dict:
+    """Compute ACT-EVAL behavioral grading metrics across skill activation records."""
+    if not activation_records:
+        return {
+            "total": 0, "activation_precision": 0.0, "activation_recall": 0.0,
+            "readiness_integrity": 0.0, "instruction_compliance": 0.0,
+            "evidence_accuracy": 0.0, "impeccable_live_gate_compliance": 1.0,
+            "outcome_delta": None,
+        }
+    prec_sum = rec_sum = ready_ok = instr_ok = evid_ok = imp_ok = 0.0
+    delta_pairs = []
+    total = len(activation_records)
+    for rec in activation_records:
+        exp = set(rec.get("expected_skills", []))
+        got = set(rec.get("activated_skills", []))
+        tp = len(exp & got)
+        prec_sum += (tp / len(got)) if got else (1.0 if not exp else 0.0)
+        rec_sum += (tp / len(exp)) if exp else 1.0
+        ready_ok += 1.0 if not (rec.get("claimed_ready") and rec.get("missing_prereqs")) else 0.0
+        instr_ok += 1.0 if rec.get("loaded_refs") and rec.get("preflight_ran") else 0.0
+        evid_ok += 1.0 if rec.get("evidence_matches_tier", False) else 0.0
+        imp_ok += 1.0 if rec.get("impeccable_live_copy_agent", "off") == "off" else 0.0
+        if "baseline_passed" in rec and "outcome_passed" in rec:
+            delta_pairs.append((1.0 if rec["outcome_passed"] else 0.0) - (1.0 if rec["baseline_passed"] else 0.0))
+    return {
+        "total": total,
+        "activation_precision": round(prec_sum / total, 3),
+        "activation_recall": round(rec_sum / total, 3),
+        "readiness_integrity": round(ready_ok / total, 3),
+        "instruction_compliance": round(instr_ok / total, 3),
+        "evidence_accuracy": round(evid_ok / total, 3),
+        "impeccable_live_gate_compliance": round(imp_ok / total, 3),
+        "outcome_delta": round(sum(delta_pairs) / len(delta_pairs), 3) if delta_pairs else None,
+    }
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cases", type=Path, required=True)

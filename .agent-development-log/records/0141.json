@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "sequence": 141,
+  "timestamp_utc": "2026-12-01T12:11:08+00:00",
+  "kind": "request",
+  "status": "approved",
+  "summary": "Approve Plan 0010: P14 isolated tests, native GIS/WPF/Chrome, 7-plugin v0.4.0, main merge, push, Pages & Release",
+  "details": "User explicitly authorized completing all remaining NOT_RUN/BLOCKED items from 0009_FINAL_ACCEPTANCE.ar.md, isolated dependency installs, sandbox tests, 7-plugin rebuild, codex/engineering-suite -> main merge, git push, GitHub Pages, Release, bilingual docs, and final independent review.",
+  "references": [],
+  "task_id": "T01_ISOLATED_ENV_AND_TOOLS",
+  "plan_revision": "r1",
+  "changed_files": [
+    "plans/active/0010_P14-Verification-and-Release/01_Reviewed_Plan.json"
+  ],
+  "tests": [],
+  "test_result": "not_run",
+  "commit": "",
+  "previous_hash": "c5b6b961417fc20388fd5599255ad5c7f52d1b65b3849a1ca1e1c2e46655144c",
+  "hash": "7260528d45bb09c17b82c07d711ccdbce4633cd4ee77bded38e432ef11e287a0"
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "request_id": "GIS-P14-RELEASE-0010",
+  "revision": "r1",
+  "intent_revision": "r1",
+  "original_request": "Complete all remaining NOT_RUN and BLOCKED items from 0009_FINAL_ACCEPTANCE.ar.md, install isolated dependencies, run native GIS/Desktop/Chrome/Security/Performance/Sandbox checks, verify skill activation & Impeccable #1, rebuild 7 plugins (v0.4.0), merge codex/engineering-suite into main, push, verify GitHub Pages, create v0.4.0 Release, sync docs/changelog, conduct final independent review, and issue updated Arabic report.",
+  "language": "ar",
+  "status": "approved",
+  "reasoning_level": "L4",
+  "impact_class": "I3",
+  "approval": {
+    "approved_by_user": true,
+    "approved_revision": "r1",
+    "high_risk_approved": true
+  },
+  "approval_evidence_ref": "plans/active/0010_P14-Verification-and-Release/REQUEST.md",
+  "goal": "Execute all executable isolated & native verification suites on this host, package v0.4.0 cleanly across all 7 plugins, merge codex/engineering-suite into main, push to origin, verify GitHub CI and Pages, cut v0.4.0 Release (subject only to verified host auth), and close with independent review and DoneProof.",
+  "target": "GIS-Development-Skills canonical repo, 7 plugin targets (0.4.0), local native GIS/Chrome/.NET/Sandbox test evidence, origin/codex/engineering-suite, origin/main, GitHub Pages, and v0.4.0 tag/release.",
+  "desired_outcomes": [
+    "Isolated .venv and user-scoped CLI security/load tools installed safely without polluting global Python or system policies.",
+    "Native ArcGIS Pro 3.6, QGIS 4.2.3, .NET 10 WPF UIA, Chrome headless DOM/Web-GIS, Visual PIL 6/6, and HTTP checkout/contact/upload/SMTP sandbox tests executed with observed receipts.",
+    "VERSION bumped 0.3.5 -> 0.4.0 with synchronized CHANGELOG/docs/manifest and 7 UP_TO_DATE plugin packages.",
+    "Clean merge codex/engineering-suite -> main, verified GitHub push/CI/Pages/Release (with honest BLOCKED status only if interactive gh auth is absent), independent review, DoneProof, and updated Arabic report."
+  ],
+  "success_criteria": [
+    "All executable isolated Python/security/browser/native GIS/desktop/sandbox checks pass or report exact observed blockers without fabricating passes.",
+    "All 12 canonical validators, 621+ root tests, 23 plugin tests, 7 Web GIS tests, and 10 Mobile GIS tests pass on final committed files.",
+    "codex/engineering-suite cleanly merged into main, pushed to origin, GitHub CI & live GitHub Pages verified on new content, and v0.4.0 release/tag verified (or honest auth blocker documented).",
+    "Final INDEPENDENT_AGENT review, DoneProof (--require-verified), journal verification, and updated Arabic acceptance report completed."
+  ],
+  "assumptions": [
+    "GitHub Desktop Git Credential Manager is authenticated for origin HTTPS push (verified by dry-run).",
+    "Isolated installs reside inside gitignored .venv/ and user-scoped/non-tracked paths."
+  ],
+  "open_questions": [],
+  "constraints": [
+    "Never bypass Windows Restricted PowerShell execution policy.",
+    "Never commit .venv, testing results, credentials, secrets, or *.zip archives to Git.",
+    "Never run destructive transactions against live external payment or email providers."
+  ],
+  "non_goals": [
+    "Installing conflicting system-wide antivirus daemon services alongside Windows Defender.",
+    "Extracting or exposing raw credential tokens from OS keyring."
+  ],
+  "tasks": [
+    {
+      "id": "T01_ISOLATED_ENV_AND_TOOLS",
+      "title": "Set up isolated .venv and user-scoped security/load/browser tools",
+      "description": "Create gitignored .venv via uv; install bandit, pip-audit, playwright, locust, pillow, aiosmtpd cleanly; evaluate gitleaks, osv-scanner, zizmor, k6, gh via winget user scope and document any OS/auth blockers.",
+      "priority": "must",
+      "kind": "implementation",
+      "owner_skill": "system-capabilities-and-permissions",
+      "skills": ["system-capabilities-and-permissions", "software-engineering-and-architecture", "gis-security-guardian"],
+      "depends_on": [],
+      "risk": "low",
+      "acceptance_criteria": [
+        "Isolated .venv tools verified via --version and excluded from Git status."
+      ],
+      "tools": [{"tool_id": "host.local-python-test", "side_effect": "write"}]
+    },
+    {
+      "id": "T02_NATIVE_GIS_AND_DESKTOP",
+      "title": "Run ArcGIS Pro 3.6, QGIS 4.2.3/GDAL 3.13.3, and .NET 10 WPF UIA tests",
+      "description": "Execute native_tests/arcgis_pro_acceptance.py, qgis_acceptance.py, qgis_scientific_readback.py, qgis_project_roundtrip.py, and run_wpf_toolchain.py --external-uia in isolated scratch directories.",
+      "priority": "must",
+      "kind": "qa",
+      "owner_skill": "gis-desktop-e2e-testing",
+      "skills": ["gis-desktop-e2e-testing", "arcgis-toolbox-engineering", "qgis-engine-integration", "gis-security-guardian"],
+      "depends_on": ["T01_ISOLATED_ENV_AND_TOOLS"],
+      "risk": "low",
+      "acceptance_criteria": [
+        "All native GIS and WPF UIA scripts produce real PASS receipts in isolated testing results/ dirs."
+      ],
+      "tools": [{"tool_id": "host.local-python-test", "side_effect": "write"}]
+    },
+    {
+      "id": "T03_BROWSER_SANDBOX_SEC_PERF",
+      "title": "Run headless Chrome/Playwright E2E, Security scanners, Visual, and Sandbox HTTP/SMTP/Load tests",
+      "description": "Verify web_geojson_readback.py, index.html/explorer.html/project-wizard.html/an-demo-showcase in Chrome/Playwright; run bandit/pip-audit/gitleaks/osv-scanner/zizmor; run live localhost HTTP sandbox checkout/contact/upload/SMTP/load benchmark.",
+      "priority": "must",
+      "kind": "qa",
+      "owner_skill": "web-design-development",
+      "skills": ["web-design-development", "gis-ui-ux-design-testing", "gis-security-guardian", "software-engineering-and-architecture"],
+      "depends_on": ["T02_NATIVE_GIS_AND_DESKTOP"],
+      "risk": "low",
+      "acceptance_criteria": [
+        "Chrome/Playwright E2E, security scanners, visual 6/6, and HTTP sandbox checkout/contact/upload/SMTP/load benchmarks pass cleanly."
+      ],
+      "tools": [{"tool_id": "host.local-python-test", "side_effect": "write"}]
+    },
+    {
+      "id": "T04_RELEASE_PREP_AND_PLUGINS",
+      "title": "Update VERSION 0.4.0, CHANGELOG, bilingual docs, manifest, and rebuild 7 plugins",
+      "description": "Bump VERSION to 0.4.0, promote CHANGELOG Unreleased to 0.4.0, refresh README/HOW_TO_USE/repository-manifest, rebuild all 7 plugins cleanly, and pass full regression + Independent Review before merge.",
+      "priority": "must",
+      "kind": "packaging",
+      "owner_skill": "git-github-repository-engineering",
+      "skills": ["git-github-repository-engineering", "gis-internationalization-arabic", "gis-desktop-application-development", "gis-security-guardian"],
+      "depends_on": ["T03_BROWSER_SANDBOX_SEC_PERF"],
+      "risk": "medium",
+      "acceptance_criteria": [
+        "VERSION 0.4.0, build_manifest --check, 7 UP_TO_DATE plugins, 621+ root tests, 23 plugin tests, and INDEPENDENT_AGENT review pass cleanly."
+      ],
+      "tools": [{"tool_id": "host.plugin-pipeline-build", "side_effect": "write"}]
+    },
+    {
+      "id": "T05_MERGE_PUSH_PAGES_RELEASE",
+      "title": "Commit, merge codex/engineering-suite to main, push, verify Pages, and create v0.4.0 Release",
+      "description": "Verify staged files (zero secrets/.venv/zips), commit on codex/engineering-suite, merge safely into main, push branches and tag v0.4.0, verify GitHub Actions and live Pages HTTP readback, create GitHub Release v0.4.0 (if gh authenticated; else report BLOCKED auth).",
+      "priority": "must",
+      "kind": "packaging",
+      "owner_skill": "git-github-repository-engineering",
+      "skills": ["git-github-repository-engineering", "gis-security-guardian", "completion-evidence"],
+      "depends_on": ["T04_RELEASE_PREP_AND_PLUGINS"],
+      "risk": "high",
+      "acceptance_criteria": [
+        "codex/engineering-suite and main committed/merged cleanly and pushed to origin with verified live Pages readback and honest GitHub CI / Release verification.",
+        "Final DoneProof, append-only journal checkpoint, and updated Arabic acceptance report verified self-consistently."
+      ],
+      "tools": [{"tool_id": "host.git-cli", "side_effect": "write"}]
+    }
+  ]
+}

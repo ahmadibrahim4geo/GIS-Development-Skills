@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261201T114949Z",
+  "mode": "build-only",
+  "version": "0.3.5",
+  "source_commit": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+  "source_digest": "f2688591bc8361fff227475c0cd4fae90454bb6190bc4b98f528b075ac8ea8d3",
+  "bundle_digest": "31c5bff6773009ee2b10425b2c1293d094afbb87270a31c8d186719bbe6546c0",
+  "bundle_file_count": 823,
+  "exit_code": 0,
+  "overall_state": "UP_TO_DATE",
+  "owner_config_source": "external-file:owner-config.json",
+  "platforms": {
+    "portable": {
+      "platform": "portable",
+      "state": "UP_TO_DATE",
+      "phase_status": "ACTIVE_P02",
+      "bundle_sha256": "63b7b8bc29bb03e059df33aef4226e46d5e274aad02384935497961268538edc",
+      "archive_sha256": "077755de44ecdf2a069dd3933c6b6f8372e538db88a2bc711bab4b1cfd0f57e1",
+      "notes": "Source digest and built manifest match; skipped rebuild."
+    },
+    "codex": {
+      "platform": "codex",
+      "state": "UP_TO_DATE",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "2979122775bffcf165583f1d264343ebef9413dbbffa7af526011f135e534c39",
+      "archive_sha256": "03e1efb6da09eddef96b78a1421877c895cd13bd1a9ae54728b169ece75695d3",
+      "notes": "Source digest and built manifest match; skipped rebuild."
+    },
+    "chatgpt": {
+      "platform": "chatgpt",
+      "state": "UP_TO_DATE",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "4cbaee969a3bdcf15225c8f3d4e238a38e28a7cd044c61002e19cbf4e1738e22",
+      "archive_sha256": "448df3414c63ba9f9d290ca38bf2ce0bed245c207806d8a730a5788c9bca5649",
+      "notes": "Source digest and built manifest match; skipped rebuild."
+    },
+    "claude-code": {
+      "platform": "claude-code",
+      "state": "UP_TO_DATE",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "cb4395e08eeae17bca98eae44d2e5e8128d4535868a4eb7884f954fc3f1f56cf",
+      "archive_sha256": "9b4b882c3f3a07782302b30e4b6d362aad46ce18d5c4876a8a0a568db8f504b6",
+      "notes": "Source digest and built manifest match; skipped rebuild."
+    },
+    "claude-ai": {
+      "platform": "claude-ai",
+      "state": "UP_TO_DATE",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "fcc3686ed35cd0e63fe7ac6211821f198104f50592d28da3b050a72439040ea5",
+      "archive_sha256": "dd4e87993de4c6713ff9f6f0ac5c7dd6315deb01d4b765b43655b1c704ae6c93",
+      "notes": "Source digest and built manifest match; skipped rebuild."
+    },
+    "antigravity": {
+      "platform": "antigravity",
+      "state": "UP_TO_DATE",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "75c3641bc8b2010fa592bf9703865a99bde3b6fdaee6356530bea134702c0c10",
+      "archive_sha256": "29b58167f4a8236d1f5f652dab76acb54be9f6b7f9af08384ee6ba8c3702c395",
+      "notes": "Source digest and built manifest match; skipped rebuild."
+    },
+    "cursor": {
+      "platform": "cursor",
+      "state": "UP_TO_DATE",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "5a094db269560d8860cc1f13b6ccd5978a83a81246db635d17794d0038b42bdd",
+      "archive_sha256": "8131c6ac7d3c91928b637e579378aa00592314a20e76a7478e5b0ec57b2426ed",
+      "notes": "Source digest and built manifest match; skipped rebuild."
+    }
+  }
+}

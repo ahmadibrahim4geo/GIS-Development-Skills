@@ -1,4 +1,14 @@
-# Unreleased — Adaptive Agent Reasoning & Engineering Framework (AAREF) & Plugin Metadata Alignment (2026-11-26)
+## 0.4.0 — 2026-12-01
+
+**Unified Master Expansion (Plans 01–04) & Verified Runtime Hardening (`41` Skills / `34` AAREF Rules / `464` Catalog Profiles / `7` Platform Plugins):**
+
+- **Governance, Skill Activation Lifecycle (`ACT-01..09`) & AAREF Expansion:** Added `references/orchestration/skill-activation-matrix.json`, `references/software-engineering/activation-evidence-contract.md`, `Direct/Guided/Deep` clarification interview modes (`mattpocock/skills`), `obra/superpowers` (15-skill) & `addyosmani/agent-skills` (26-skill) crosswalks, Karpathy 4 core coding pillars (`karpathy-guidelines`), read-only multi-skill readiness checks (`scripts/skill_readiness.py`), `ACT-EVAL` behavioral scoring metrics (`scripts/evaluate_agent.py`), and 7 new AAREF rules (`34` total rules across `41` skills in `AGENTS.md` and `references/agent-reasoning/rule-registry.json`). Verified locally installed `craft-anything-cli 0.6.1` and `rea-agents 6.7.0` read-only on synthetic fixtures with strict `ACT-RE-01` clean-room / bypass refusal bounds.
+- **Impeccable Primary Design Intelligence (`#1`), UDIES, Web Engineering, SEO & ANIM (`§5.9`):** Added `skills/web-design-development/SKILL.md` (`#38`) alongside `references/impeccable-integration.md` (all 24 Impeccable commands + `pin`/`hooks`/`doctor`/`foundations`, `Persuade/Operate/Read/Experience`, iOS/Android native vs WPF/Qt desktop boundary), `references/unified-design-intelligence.md` (`UDIES` 8-axis `0–2` rubric, Material Design 3 13 concepts, Elaya & Vida Arabic RTL scales, `DES-MOTION-01`), `references/web-development/{web-engineering-and-hosting,seo-and-discoverability-38,advanced-web-animation-and-interactive-3d}.md`, and upgraded contextual routing (`primary_design_intelligence: "impeccable"`).
+- **Cross-Stack SWE, Performance/Cache/Jobs & Security/Payments/Contact/Uploads:** Added `skills/software-engineering-and-architecture/SKILL.md` (`#39`) with architecture fitness checks (`tests/test_architecture_fitness.py`), TDD/debugging/review, and bounded `Humanizer` AR/EN editorial gate; extended `docs/PERFORMANCE_RELIABILITY.md` via `references/application-performance-reliability.md` (`CACHE-01..06`, `JOB-01..08`, `LOAD-01..07`); added `references/security/{web-app-security-28,rate-auth-data-hardening,impeccable-live-security-gate,secure-payments,secure-contact-and-uploads}.md` enforcing **`IMPECCABLE_LIVE_COPY_AGENT=off`**, non-echoing secret scanning (`scripts/security_audit.py`), upload double-extension/magic-byte/SVG XSS blocking (`scripts/security_guardian.py`), `Paymob`/`Stripe`/`Kashier` HMAC/idempotency/minor-unit ledger rules (`PAY-01..24`), and deterministic offline demos (`examples/web-development/`, `DEMO_UNVERIFIED_PROVIDER`, `AN-DEMO` showcase).
+- **Git/GitHub Lifecycle (`#40`) & AreaGIS 6-Domain Scientific Research (`#41`):** Added `skills/git-github-repository-engineering/SKILL.md` (`GIT-01..30`, NUL-safe `git-audit` classifier and secret/LFS pre-stage guard in `scripts/project_governance.py`) and `skills/automated-geospatial-research/SKILL.md` (`SCI-01..18` across `floodstudy`, `lulc`, `landslide`, `cropstudy`, `urbanstudy`, `healthstudy`, preserving AreaGIS Kit `GPL-3.0-or-later` Sec. 7 isolation, Pradeepika Kaushik credit, and `CC BY-NC` commercial exclusions). Synchronized `464` catalog/profile pairs and `80` external candidates (`EXT-001..080`) with pinned SHAs.
+- **Native Runtime, Browser E2E, Sandbox & CI Security Verification (`P14`):** Executed real local `ArcGIS Pro 3.6` (`arcpy` GDB readback), `QGIS 4.2.3 / GDAL 3.13.3` scientific + `.qgs` roundtrip (fixing Windows `.gpkg` handle release order in `native_tests/qgis_acceptance.py`), `.NET 10.0.300` WPF External UIA, headless `Chrome 158` + Playwright live DOM/RTL checks across `index.html`, `explorer.html`, `project-wizard.html`, and `examples/web-development/an-demo-showcase/index.html` (adding explicit `favicon.svg` links to clear 404 console errors), visual benchmark (`6/6`, Pillow), localhost Checkout/Contact/Upload/`aiosmtpd`/Locust sandbox (`4,988` reqs in 5s, `0` failures, `1,245` RPS), `Bandit`, `Gitleaks`, `pip-audit` (`0` vulns), and hardened `.github/workflows/{monitor-services,validate}.yml` (`zizmor 1.33.1` `0` findings). Remaining absent/policy-gated items (`Semgrep`, `k6`, `ClamAV`, `Update-All-Plugins.ps1` under `Restricted` policy, unauthenticated `gh` CLI) are documented explicitly.
+
+### Included in 0.4.0 — Adaptive Agent Reasoning & Engineering Framework (AAREF) & Plugin Metadata Alignment (2026-11-26)
 
 - **Central Constitution & Progressive Disclosure (`AGENTS.md`, `references/agent-reasoning/`):** Refactored `AGENTS.md` (125 -> 95 lines) into a clear, rule-indexed constitution mapped 1:1 to `references/agent-reasoning/rule-registry.json`, offloading dense website/Brand Kit markup rules into `references/agent-reasoning/website-and-repo-contracts.md` while preserving all Plan `0007` and regression invariants.
 - **Adaptive Reasoning (`L0–L5`) & Independent Impact Gating (`I0–I4`):** Extended `scripts/intent_router.py` (`classify_reasoning_profile`, `--classify-profile`, `intent_revision`, `material_unknowns`, `inferred_assumptions`, `decision_capsules`, `I0–I4` gate enforcement), `skills/prompt-intent-orchestrator/SKILL.md`, and `references/agent-reasoning/{adaptive-controller,cognitive-and-decision-methods,scientific-gis-reasoning,failure-recovery-and-learning,model-host-adaptation}.md`.
@@ -7,7 +17,7 @@
 - **GAIB Behavioral Benchmark & Independent Review:** Captured isolated pre/post evaluations (`reports/gaib/AR08_GAIB_REPORT.md` — `8/8` Pilot pass across A/B/C, `6/6` Holdout pass on C, `62.5%` reduction in `L0` file reads on `E01` from `8` to `3`) and resolved all 11 findings from isolated `INDEPENDENT_AGENT` review (`reports/INDEPENDENT_REVIEW_0008.md`).
 - **7-Platform Plugin Icon & Credit Synchronization:** Aligned `icon: "assets/icon.svg"` and `"The Heart of Geospatial Innovation — By Ahmed Ibrahim"` across `portable`, `antigravity`, `codex`, `chatgpt`, `claude-code`, `claude-ai`, `cursor`, and marketplace JSONs (`plugin-system/`). Absent native GIS toolchains, Playwright, external scanners, and client CLIs remain honestly `NOT_RUN`.
 
-# Unreleased — Master Integration V2, Multi-Platform Plugin Lifecycle & Web/Mobile Engineering (2026-11-25)
+### Included in 0.4.0 — Master Integration V2, Multi-Platform Plugin Lifecycle & Web/Mobile Engineering (2026-11-25)
 
 - Complete Phases `P00–P11` of `plans/active/0007_Master-Integration`:
   - **Engine Selection V2 & 461 Capability Profiles (`skills/geospatial-engine-selection`):** Added atomic capability taxonomy (`references/engine-capability-taxonomy.json`), 1:1 `references/engine-capability-profiles.json` (461 projects), `schemas/engine-*.schema.json`, 6 discovery/comparison/recommendation/audit CLI helpers (`scripts/{discover_engines,compare_engines,recommend_stack,validate_engine_profiles,engine_repo_metadata,inventory_ui_actions}.py`), source-fork `KEEP/HIDE/DISABLE/REMOVE` & clean-room reference UI guides, and 8 example stacks (`examples/engine-selection/`).
@@ -16,7 +26,7 @@
   - **GitHub Delivery Reconciliation (`origin/main` + Docs/Web):** Integrated `0adcbeb` + `8747283` (`modern-web-guidance` skill #37 + paired UI/UX Pro Max readiness `scripts/web_guidance.py` + accessible copy/picker improvements), refreshed `README.md`, `README.ar.md`, `index.html`, and `explorer.html` for all 37 skills / 461 profiles / 7 plugin targets, and synchronized `references/repository-manifest.json`.
   - **Honest Verification & QA (`P10`–`P11`):** Consolidated full T0/T1 verification, ZIP/Git secret hygiene, and honest `NOT_RUN` declarations for absent T2–T4 native GIS/GPU/browser/mobile/CLI runtimes inside `reports/plugin-lifecycle/023_QA_REPORT.md` and `026_P11_FINAL_ACCEPTANCE.md`.
 
-# Unreleased — universal desktop CAD/GIS, parametric modeling, and reversible AI copilot standards (2026-11-19)
+### Included in 0.4.0 — universal desktop CAD/GIS, parametric modeling, and reversible AI copilot standards (2026-11-19)
 
 - Establish a universal engineering standard across all desktop CAD/GIS applications, geoprocessing tools, and AI copilot development, incorporating specifications from 78 open-source GitHub repositories, 7 industry benchmarks, interactive prototypes, and local software projects.
 - Add `references/urban-design-competency-coverage.md` mapping 55+ technical competencies (LOD 0-3, Double Precision Local Origin, decoupled core, 4 subsurface networks), 78 GitHub repositories, 7 industry benchmarks, and local projects to universal standards.
@@ -29,7 +39,7 @@
 - Update target skills (`gis-desktop-application-development`, `geospatial-data-processing`, `terrain-hydrology-lidar`, `geospatial-ai-agents`), enrich `scripts/intent_router.py` with bilingual CAD/GIS keywords, and synchronize English/Arabic READMEs without exceeding router character limits. Native GIS T2–T4 runtimes remain NOT RUN.
 - Tune `skills/gis-desktop-application-development` and `skills/prompt-intent-orchestrator`: upgrade frontmatter description, activate clickable markdown links for all 10 architectural references, expand engine selection table with CAD engines (Clipper2, earcut, SARibbon, IfcOpenShell, libOpenDRIVE), add Desktop CAD/GIS Invariants section, and update homepage (`index.html`) quick options.
 
-# Unreleased — remote sensing indices, band mappings, and scientific interpretation (2026-11-19)
+### Included in 0.4.0 — remote sensing indices, band mappings, and scientific interpretation (2026-11-19)
 
 - Enhance `skills/remote-sensing-pipelines` with a comprehensive spectral index catalog, physical band mappings, and scientific interpretation guidance without creating a duplicate skill.
 - Add `references/remote-sensing-indices.json` (19 core indices across optical and SAR domains with mathematical ranges and authoritative citations) and `references/remote-sensing-indices.md`.
@@ -39,13 +49,13 @@
 - Add reproducible synthetic evaluation engine `examples/remote-sensing/synthetic_index_calculator.py` and 23 unit tests in `tests/test_remote_sensing_indices.py` covering exact formulas, edge cases (zero division, NaN, negative reflectance), alias disambiguation (NDWI, NDSI, RVI), and threshold safety guards.
 - Integrate bilingual routing in `scripts/intent_router.py` and synchronize English and Arabic documentation. Native GIS T2–T4 runtimes remain NOT RUN.
 
-# Unreleased — portable execution guidance (2026-11-15)
+### Included in 0.4.0 — portable execution guidance (2026-11-15)
 
 - Add shared model/agent-independent guidance with proportionate Lite/Standard/Deep effort, capability-based tools, reuse decisions and bounded diagnosis.
 - Connect existing intake, routing, code discovery, agent engineering, journal and DoneProof owners; preserve approval, security and evidence requirements without adding a skill or parallel workflow.
 - Explain the guidance in English/Arabic READMEs and the homepage guide. Cross-client behavior and native GIS execution remain unverified by these documentation changes.
 
-# Unreleased — architectural intent and UI/engine contracts (2026-11-05)
+### Included in 0.4.0 — architectural intent and UI/engine contracts (2026-11-05)
 
 - Route ribbon, UI shell and engine integration requests through explicit source/target and component ownership; keep unknown UI.js identity unresolved until source/version preflight.
 - Preserve typed architecture, constraints, task descriptions, I/O contracts and command correlation in workflow previews; distinguish dependency edges from declared data contracts.
@@ -54,7 +64,7 @@
 - Extend bilingual wizard/homepage/README guidance and regression scenarios; keep all 35 skills and existing catalog counts. Full offline verification: 423 tests, 422 passed and one Windows symlink privilege skip. Native GIS T2–T4 and Archify rendering remain NOT RUN. See the [Arabic engineering review](docs/ARCHITECTURE_INTENT_REVIEW_2026-11-05.ar.md).
 - Use no-clobber atomic rename for journal writes on Windows workspaces that disallow hard links; preserve existing canonical history.
 
-# Unreleased — OpenGeoHub and time-aware Data Explorer reference (2026-10-30)
+### Included in 0.4.0 — OpenGeoHub and time-aware Data Explorer reference (2026-10-30)
 
 - Register five upstream GIS code/research repositories (scikit-map, soildb, GEDTM30, spatial-prediction-eml, spatial-layers) with root licenses or explicit unverified status.
 - Register OpenGeoHub STAC API (`opengeohub-stac-api`) under public-fair-use in `free-geospatial-apis.json` (OAS 3.1, POST /search, COG assets, QML/SLD symbology), expanding API catalog to 53 services.
@@ -62,34 +72,34 @@
 - Integrate routing keywords in `intent_router.py` and `gis_code_discovery.py` for spatial prediction, soil properties, multi-epoch land cover, COG raster review, and research repository comparisons.
 - Synchronize manifest and public inventory counters (193 project references, 53 APIs, 26 data repositories, 17 code/research sources across READMEs, index.html and explorer.html). Desktop runtime not modified.
 
-# Unreleased — project-driven visual sources (2026-10-28)
+### Included in 0.4.0 — project-driven visual sources (2026-10-28)
 
 - Clarify that visual source discovery has no fixed website/provider allowlist or mandatory search order. Sources change with the project and task.
 - Permit direct selection of suitable imagery embedded or linked inside the current project source website, after the existing relevance/source/terms review. Named catalogs and optional skills remain non-exclusive examples.
 - Align the source/workflow guides, acceptance example, policy, bilingual README and homepage wording. No runtime or provider restriction was introduced.
 
-# Unreleased — visual asset discovery and integration (2026-10-27)
+### Included in 0.4.0 — visual asset discovery and integration (2026-10-27)
 
 - Add a general specialist for internet/source discovery, official logos, thumbnails, illustrations, screenshots, covers and backgrounds, with source/brand review and real-versus-illustrative preview rules.
 - Connect the main router, bilingual lexical hints, Desktop/Web/Mobile/UI specialists, free-first policy, README languages, homepage and Explorer. Preserve existing identity, author/footer and sources.
 - Add an optional local Pillow helper for safe new raster variants, alpha/padding, source/variant hashes and metadata readback, with behavioral tests. It does not search, download, generate, authenticate licenses or prove native UI integration.
 - Document extensible sources and optional related design/search skills without automatically installing dependencies or paid providers; require independent T2–T4 evidence for live source/render/UI/package behavior.
 
-# Unreleased — conditional Archify visualization (2026-10-27)
+### Included in 0.4.0 — conditional Archify visualization (2026-10-27)
 
 - Add GIS Architecture & Workflow Visualization as shared support for explicit diagram explanations, reviewed feature designs, cross-component diagnosis and structural changes.
 - Connect main/intent routing, validate declared purpose/type/evidence/language, retain domain ownership and non-executing workflow previews.
 - Add an independently authored workflow example, bilingual copyable requests and runtime/license/Arabic RTL guidance; synchronize discovery, policy and generated skill inventory.
 - External renderer/browser checks are separate from native GIS proof; missing optional runtime leaves unrelated GIS work available.
 
-# Unreleased — MCP/native capability orchestration (2026-10-26)
+### Included in 0.4.0 — MCP/native capability orchestration (2026-10-26)
 
 - Add independent optional MCP Integration & Tool Orchestration skill, capability/effect registry, non-executing stdlib candidate selector with native fallback, and adversarial offline tests.
 - Connect the capability preflight to the goal-first workflow CLI via `--mcp-inventory`; retain domain ownership, Security Guardian host gates, command/data trace, DoneProof and Journal responsibilities.
 - Refresh bilingual README, homepage, Explorer, graph reachability, free-first catalog, generated inventory and CI checks without altering branded author/footer content.
 - Candidate inventories and T1/T2 fixture checks **do not** prove a real connected MCP server, native GIS engine, device automation, approval or T3/T4 run.
 
-# Unreleased — full skill workflow and release-readiness hardening (2026-10-26)
+### Included in 0.4.0 — full skill workflow and release-readiness hardening (2026-10-26)
 
 - Audit all **30 installed skills** for router reachability, documented handoffs, free-first coverage and lexical-domain routing, with a read-only standard-library auditor enforced by GitHub CI.
 - Fix mobile and OS/device permission keyword routing; reject malformed plan fields safely and require one explicit accountable domain `owner_skill` for each compiled task.
@@ -99,20 +109,20 @@
 - Refresh bilingual READMEs, How to Use, publishing guide, Explorer and public `index.html` into an eight-stage workflow while leaving brand/author/footer data intact.
 - GitHub Actions structural/static/offline checks cannot certify a live target GIS engine, a packaged desktop/mobile app, user approval or an external provider receipt.
 
-# Unreleased — dedicated GIS Mobile Application Development (2026-10-26)
+### Included in 0.4.0 — dedicated GIS Mobile Application Development (2026-10-26)
 
 - Add independent Android/iOS mobile GIS skill with architecture, local geodata, GNSS, secure sign-in, offline-first synchronization and native release/test guidelines.
 - Route mobile projects through the general GIS router and bilingual Project Wizard; keep Android/iOS device verification separate from Windows Desktop E2E.
 - Introduce offline edit/idempotency/conflict regression fixture plus mobile device-evidence schema validator; do not claim an APK/IPA, a GNSS reading or live OAuth test from repository CI.
 - Update the 29-skill inventory, free-first policies and mobile sources in the canonical 188-entry catalog, without overriding the existing author footer or desktop workflows.
 
-# Unreleased — cross-platform system capability and permission skill (2026-10-26)
+### Included in 0.4.0 — cross-platform system capability and permission skill (2026-10-26)
 
 - Add platform-wide System Capabilities & Permissions Agent Skill, external skill/library candidate registry, native permission/driver acceptance contract and offline standard-library planner with tests.
 - Integrate Device Context, GIS Router, Security, Desktop, Web, UX/E2E, bilingual Explorer/homepage and Project Wizard; preserve protected author details and existing runtime engines.
 - Native permission prompts, hardware, Bluetooth/GPS and Windows installations have NOT been tested by these offline additions.
 
-# Unreleased — four GIS UI quality specialist skills (2026-10-26)
+### Included in 0.4.0 — four GIS UI quality specialist skills (2026-10-26)
 
 - Add independent GIS UI Command Audit, Desktop E2E Testing, GIS Data Flow Diagnostics, and UI/UX Design & Testing skills, linked to the intent gateway, GIS Router, native Desktop Development, Security Guardian and shared evidence journal.
 - Add responsibility/command/trace handoff contract and upstream source references; keep Windows UI Automation optional and disclose unverified upstream licenses.
@@ -120,7 +130,7 @@
 - Integrate bilingual GIS Explorer, homepage and Project Wizard quality-focus option with machine-readable draft plan; increase installable skill inventory from 23 to 27, preserve developer identity and user approval boundaries.
 - Native Windows/QGIS/ArcGIS T2–T4 checks remain NOT RUN unless a real suitable application environment is observed.
 
-# Unreleased — cross-PR integration and real workflow handoffs (2026-10-26)
+### Included in 0.4.0 — cross-PR integration and real workflow handoffs (2026-10-26)
 
 - Integrate proposed Desktop GIS engineering (#25), repository-wide intent orchestration (#26), and the 188-source GIS catalog (#27) into one compatible PR, with combined CI regression tests.
 - Fix 39 broken local Markdown links previously present in `docs/ENGINEERING_UPDATES_2026-10.md`, and add repository-wide link verification.
@@ -128,14 +138,14 @@
 - Upgrade GitHub Actions checkout and setup-python to verified SHA-pinned Node.js 24 releases; eliminate the deprecated Node.js 20 actions warning.
 - No native GIS runtime or authenticated hosting-agent approval has been tested; keep those acceptance tiers NOT RUN.
 
-# Unreleased — GIS Software & Source Code Registry (2026-10-26)
+### Included in 0.4.0 — GIS Software & Source Code Registry (2026-10-26)
 
 - Extend the existing canonical project catalog from 148 to 188 **unique public repository links** (40 new, none copied) covering desktop, web, mobile, engines, spatial servers, .NET and remote sensing.
 - Add a developer-facing decision guide and bilingual website entrypoint, plus router/Desktop/Web specialist links; preserve the author section and existing catalog rather than creating a second data store.
 - Record preliminary GitHub availability/license metadata as **unverified for reuse**; no native builds, source imports or implied GIS engine/runtime compatibility.
 - Add catalog field validation and regression tests for repository source categories, primary-skill routing, unique URLs, synchronized counters and disclaimers.
 
-# Unreleased — Goal-first GIS skill workflow and Project Wizard integration (2026-10-26)
+### Included in 0.4.0 — Goal-first GIS skill workflow and Project Wizard integration (2026-10-26)
 
 - Compile a user/AI-reviewed goal, desired outcomes, success criteria, owners and dependency graph into a read-only ordered workflow using `scripts/intent_router.py --workflow`; no autonomous execution or authenticated permissions claimed.
 - Require explicit goal/outcome information for workflow compilation, reject unknown owners, cycles, missing dependencies, stale approval declarations, destructive operations without additional approval fields.
@@ -143,14 +153,14 @@
 - Synchronize the cross-skill contract, Intent Orchestrator, core router, agent rules, EN/AR user guides, sample plans and regression tests.
 - Keep source inspection read-only by default and distinguish host-level approval, T0/T1 offline checks and GIS-native T2/T4 verification.
 
-# Unreleased — QGIS engine cross-skill compatibility and HTML routing (2026-10-25)
+### Included in 0.4.0 — QGIS engine cross-skill compatibility and HTML routing (2026-10-25)
 
 - Remove accidental single-application assumptions from generic QGIS Engine skill, references and agent prompts; retain existing project renderers and route to other specialists only when relevant.
 - Separate QGIS Plugin and QGIS Engine pathways on bilingual homepage and Explorer. Add engine-aware Project Wizard selection, synchronized source-driven pathway counters and keyboard-accessible pathway cards.
 - Extend offline regression tests for wizard English/Arabic generation, platform selection and QGIS engine link/compatibility contracts. Native QGIS execution remains an explicit separate acceptance level.
 - Preserve every previous skill, catalog, author/footer contact, CSS brand and installer/host boundary.
 
-# Unreleased — QGIS Engine Integration specialist (2026-10-25)
+### Included in 0.4.0 — QGIS Engine Integration specialist (2026-10-25)
 
 - Add a QGIS Core/GUI/Processing/Server standalone-engine skill, upstream source/license guide and native-only PyQGIS GeoPackage readback sample.
 - Integrate new QGIS engine option with bilingual README, index, Explorer, desktop/plugin routing and decision tree; synchronize 23-skill inventory and offline tests.
@@ -158,7 +168,7 @@
 
 # Changelog
 
-## Unreleased — Project Wizard bilingual behavior and stale-export repair (2026-10-25)
+### Included in 0.4.0 — Project Wizard bilingual behavior and stale-export repair (2026-10-25)
 
 - Fix Arabic translations for project types and generated Markdown plans; retain requirements when switching languages.
 - Prevent stale plan downloads following input edits, and use project-specific specialist references in generated plans.
@@ -166,14 +176,14 @@
 - Link the wizard from the existing Explorer without altering developer profile/footer design.
 
 
-## Unreleased — recover Project Wizard PR #12 on current main (2026-10-25)
+### Included in 0.4.0 — recover Project Wizard PR #12 on current main (2026-10-25)
 
 - Resolved PR #12's stale main divergence without reverting the current bilingual homepage/footer, its GitHub Actions setup, security guardian, core router or KML author-style preservation.
 - Published client-side bilingual GIS Project Wizard; Arabic and multilingual GIS specialist (22 skills), source review, reliability guides and KMZ fixture unit tests.
 - Fixed invalid literal escaped newlines in the Wizard JS, synchronized manifest, README, homepage count, Explorer and free-first policy. Kept commercial host and native test limitations explicit.
 
 
-## Unreleased — complete homepage redesign with in-page GIS How to Use (2026-10-25)
+### Included in 0.4.0 — complete homepage redesign with in-page GIS How to Use (2026-10-25)
 
 - Rebuild the homepage hero as a typographic 2-column studio layout with the original approved vector logo, workflow illustration and source-driven metrics.
 - Move all essential install, platform selection, prompt-writing, permission/review, verification and journal guidance into the homepage; selectable eight-topic specialist command and bilingual sample request, clipboard controls, offline/manual route and FAQ.
@@ -181,7 +191,7 @@
 - Keep complete Explorer and existing GIS catalog/skills/QA functionality, add regression test for page functionality and author section stability.
 
 
-## Unreleased — bilingual How to Use onboarding (2026-10-25)
+### Included in 0.4.0 — bilingual How to Use onboarding (2026-10-25)
 
 - Expand index.html with an accessible English/Arabic onboarding walkthrough, four steps, real sample request with working copy button, coding-agent CLI and manual/self-study paths, FAQ and navigation link.
 - Enhance Explorer's existing Quick Start rather than duplicating core functionality; add detailed English and Arabic usage guides, source/lifecycle caveats and regression tests.
@@ -189,27 +199,27 @@
 
 # Changelog
 
-## Unreleased — Agent Development Journal & Project Memory (2026-10-25)
+### Included in 0.4.0 — Agent Development Journal & Project Memory (2026-10-25)
 
 - Add numbered append-only project-local request/action/revision/cancellation/rollback-intent/verification/handoff records with resumed context, hash-chain integrity and safe derived Markdown repair.
 - Add standard-library offline CLI and tests, reference guide and a review of Planning with Files, Superpowers and Spec Kit (design inspiration only; no third-party tools installed).
 - Update agent router integration, bilingual README/site, free-first matrix, manifest, security and CI. No automatic process monitoring, GIS host execution or Git rollback is claimed.
 
 
-## Unreleased — Prompt Intent & Execution Orchestrator (2026-10-25)
+### Included in 0.4.0 — Prompt Intent & Execution Orchestrator (2026-10-25)
 
 - Add a review-first Arabic/English natural-language intent skill, dependency-aware plan format, skill routing and cross-cutting security requirements.
 - Add offline standard-library keyword hints (not LLM inference), structured JSON validation, revision and risk approval assertions, ZEarth draft example and unit tests. The helper does not authenticate approval or execute GIS.
 - Integrate router, decision tree, bilingual READMEs, bilingual website and derived inventory without replacing existing resources.
 
 
-## Unreleased — Esri official references and Python environment audit (2026-10-25)
+### Included in 0.4.0 — Esri official references and Python environment audit (2026-10-25)
 
 - Review original Apache-2.0 root license files of ten additional Esri official repositories. Record evidence and host/service caveats, with no new native-runtime validation claims (138 → 148 curated project links).
 - Add offline, read-only ArcGIS Pro Python package version checker using a locally downloaded official Esri release matrix, synthetic unit tests, and a profile-aware Arcade authoring guide.
 - Expand Esri integration, ArcGIS/desktop/cartography/catalog routing, and synchronize the English/Arabic README, index homepage and derived reference manifest. No proprietary Esri runtime, imagery or credentials included.
 
-## Unreleased — Unified Icon Manager for GIS + protected KMZ adapter (2026-10-25)
+### Included in 0.4.0 — Unified Icon Manager for GIS + protected KMZ adapter (2026-10-25)
 
 - Treat icons as a general GIS library used across ArcGIS/QGIS/Cesium/web and desktop hosts, with a specialized new-KML/KMZ authoring/export adapter rather than a duplicated KMZ icon library.
 - Extend catalog from 19 to 21 sources with user-provided Streamline (mixed-license discovery only by default) and Mapular (generator workflow inspiration only), and update CC BY-SA Map Icons Collection with 2026 SVG/PNG/custom colors and no-hotlink guidance.
@@ -218,7 +228,7 @@
 - Add deterministic Python unit tests for PNG validation, new KMZ packaging, KML colors, source permissions and docs/feature links. Demo is not native ZEarth/Google Earth integration.
 
 
-## Unreleased — Map icon library and imported KMZ style protection (2026-10-25)
+### Included in 0.4.0 — Map icon library and imported KMZ style protection (2026-10-25)
 
 - Add eight independently licensed free/open map icon sources plus CesiumJS PinBuilder to the catalog (10 → 19), with KMZ export roles and font/plugin license distinctions.
 - Preserve imported KML/KMZ icons, colors, opacity, label, line/polygon styles, StyleMaps, remote references and local asset bytes by default. Keep temporary rendering fallback distinct from explicit user-driven edits.
@@ -226,7 +236,7 @@
 - Add offline synthetic KMZ style/asset regression fixtures; update cartography and KML specialist skills, bilingual README and website without touching security work.
 
 
-## Unreleased — Cartography styling and privacy-aware device context (2026-10-25)
+### Included in 0.4.0 — Cartography styling and privacy-aware device context (2026-10-25)
 
 - Add dedicated vector/raster cartography skill, 10-source license-aware style catalog, native format matrix, offline MapLibre point/line/polygon fixture and tests.
 - Add device-context skill for system time/date/IANA timezone and explicit consent-based geolocation; distinguish device vs map scene location and simulated vs live Sunlight.
@@ -234,34 +244,34 @@
 - Update router, decision tree, manifest, bilingual READMEs and searchable website style source tab; preserve existing project/API/data catalogs and footer.
 
 
-## Unreleased — License evidence and free executable GIS examples (2026-10-25)
+### Included in 0.4.0 — License evidence and free executable GIS examples (2026-10-25)
 
 - Inspect source license files for 8 core GitHub projects, recording exact original license evidence and separating licensed product/service access from source rights. 130 projects remain unverified; no automatic false verification.
 - Add a deterministic, network-free catalog license coverage reporter and guard rails for verified evidence metadata.
 - Add fully local Horn slope ASCII raster and STAC ItemCollection metadata-filtering reference workflows with synthetic fixtures, unit/NoData/datetime tests and explicit T2-only evidence boundaries.
 - Connect audited license progress, examples, skills, bilingual README/index, source intake process and CI validation.
 
-## Unreleased — Blue Marble Geographics / Global Mapper specialist (2026-10-25)
+### Included in 0.4.0 — Blue Marble Geographics / Global Mapper specialist (2026-10-25)
 
 - Add dedicated Global Mapper GMS, Python and licensed SDK engineering skill with version-specific runtime/redistribution controls.
 - Add seven public third-party forks under Blue Marble's official GitHub organization and one independent, older GMS community scripting tutorial (138 curated code references).
 - Document OpenMVG/OpenMVS photogrammetry, 3D Tiles, Cesium terrain tiling, glTF/Assimp/CGAL license caveats; no proprietary engine binaries or source copied.
 - Synchronize English/Arabic README, index skill card and source count, router, desktop/web/terrain references, manifest and new offline regression tests. No native licensed runtime tested.
 
-## Unreleased — Earth View and synchronized source intake (2026-10-25)
+### Included in 0.4.0 — Earth View and synchronized source intake (2026-10-25)
 
 - Review Earth View's Three.js globe, NASA GIBS/Sentinel imagery, time-lapse, Electron and optional AI architecture, documenting upstream missing license and T0-only evidence.
 - Add as 130th project; update web/desktop/remote-sensing/API skills and the bilingual index/READMEs without duplicating existing NASA/Copernicus APIs.
 - Introduce atomic catalog/skill/README/index/manifest update checklist and additional count-drift regression validation.
 
-## Unreleased — OpenGeoS agents and standalone GIS data source directory (2026-10-25)
+### Included in 0.4.0 — OpenGeoS agents and standalone GIS data source directory (2026-10-25)
 
 - Add three installable specialists for dataset catalogs, typed geospatial agents and terrain/hydrology/LiDAR workflows.
 - Add 25 distinct OpenGeoS software candidates to the project catalog (129 references) and a separate 24-entry geographic data source directory linking the owner-maintained larger database without mirroring it.
 - Add a searchable bilingual data repository tab on the website, synchronize four source counts and document upstream licenses/access distinctions.
 - Provide a deterministic offline search example, catalog validator and unit regression checks. Native GIS and upstream data endpoints remain unverified.
 
-## Unreleased — agent routing, evidence and operational validation (2026-10-24)
+### Included in 0.4.0 — agent routing, evidence and operational validation (2026-10-24)
 
 - Preserve the entire former core instruction text verbatim in `skills/gis-development/LEGACY_FULL_SKILL.md` and an archived reference with corrected links; shorten the active Core Skill to a task router and specialist decision tree.
 - Add auditable T0–T4 GIS Acceptance Report, machine-readable evidence validator, synthetic polygon/distance and binary fixture generator, native ArcGIS Pro/QGIS runtime harnesses.
@@ -271,7 +281,7 @@
 - Refresh bilingual website, English/Arabic READMEs, agent/contribution/publishing rules and existing CI without removing prior assets or historical entries.
 
 
-## Unreleased — production-oriented GIS skills and examples (2026-10-24)
+### Included in 0.4.0 — production-oriented GIS skills and examples (2026-10-24)
 
 - Non-destructively retain all earlier installable skills, curated sources, API records, templates, tests, bilingual UI and approved branding.
 - Add three independent skills for spatial databases, geospatial vector/raster processing and remote-sensing pipelines (11 total).
@@ -279,7 +289,7 @@
 - Publish an evidence-based GIS Skill Quality Benchmark and production workflow reference; route from core skill, contribution rules, bilingual READMEs and homepage.
 - Add six bilingual homepage cards, a reproducible example section, site navigation, updated skill count and example source syntax checks.
 
-## Unreleased — site and repository experience (2026-10-24)
+### Included in 0.4.0 — site and repository experience (2026-10-24)
 
 - Add two GEBCO_2026 access methods: no-key WMS visualization and CEDA OPeNDAP numeric global bathymetry/topography, increasing API catalog from 37 to 39 entries. Document source TID, 15 arc-second spacing, vertical datum caveats, public-domain credits, polar ice variants and no navigation use.
 - Update English/Arabic site and README, discovery/integration/general/Desktop agent guidance and API validation regression tests.
