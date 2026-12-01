@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "050d3674047a74a007785444ee8a1e7df8053713cbc5d701666a5637d9235533",
+  "content_sha256": "0a25cfb0330f9b0673894d34b5baf8c41a3afac1a6ae37becb46f48d4b58da51",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,12 +16,12 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 6400955,
+  "expanded_bytes": 6402229,
   "file_count": 826,
   "files": [
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "dec9750344c711538530dc99a39c4d5b836c1874d30d765f50b5b0db4c85099a",
+      "sha256": "3123e6545d02dd05bbcc732ee3ca3ff3a001ead1b96cb93d7783cac0598336e2",
       "size": 403
     },
     {
@@ -2251,8 +2251,8 @@
     },
     {
       "path": "plugin.json",
-      "sha256": "be9be7b992417913412699323165a8dcdb393ce45c9ba793f2c228ecc6f8d5f7",
-      "size": 1082
+      "sha256": "f89d0239d8fa39e4c63b5cb4b88491f4de64107b5bcd25e24020a3289f1c00b0",
+      "size": 1115
     },
     {
       "path": "project-wizard.html",
@@ -3121,8 +3121,8 @@
     },
     {
       "path": "scripts/development_journal.py",
-      "sha256": "998f6d1ef63f0ce172385d7873e118798b419c3fc1f6d6a214bae30e34719d07",
-      "size": 26690
+      "sha256": "083d210608563e0cc234c5efa0e6c06f4e9bee9e42b497b686aea5dd0152c8fe",
+      "size": 27275
     },
     {
       "path": "scripts/discover_engines.py",
@@ -3736,8 +3736,8 @@
     },
     {
       "path": "tests/test_development_journal.py",
-      "sha256": "cdd8f1d05e30eb832d43a574fd9141bf65762217fce4a4ba825d9d2ceb442f12",
-      "size": 4571
+      "sha256": "95067fc9e71338aed1179b4a691a08c13fa7c5a9cd72ae0c27de00d6fbe5b09f",
+      "size": 5227
     },
     {
       "path": "tests/test_discoverability.py",
@@ -4202,7 +4202,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "unknown",
+  "source_commit": "fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da",
   "source_roots": [
     ".github",
     "assets",

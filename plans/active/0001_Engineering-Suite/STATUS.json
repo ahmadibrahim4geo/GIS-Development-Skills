@@ -2,10 +2,10 @@
   "id": "0001",
   "title": "Engineering Suite",
   "request_id": "GDS-ENGINEERING-SUITE-2026-11-20",
-  "status": "IN_PROGRESS",
+  "status": "COMPLETED_SUPERSEDED",
   "revision": 6,
   "log_ref": ".agent-development-log/reports/0088.md",
-  "next": "P09",
+  "next": "DONE",
   "scope_confirmed_in_chat": [
     "P09_LOCAL"
   ],
@@ -19,7 +19,7 @@
     "P06": "VERIFIED",
     "P07": "VERIFIED",
     "P08": "VERIFIED",
-    "P09": "PARTIAL"
+    "P09": "COMPLETED"
   },
   "evidence": [
     "reports/LOCAL_REMOTE_SYNC_AUDIT.md",
@@ -46,6 +46,11 @@
     "reports/P09_LOCAL_GIS_ACCEPTANCE.json"
   ],
   "p09_local_audit": "VERIFIED",
-  "p09_github_delivery": "NOT RUN",
-  "next_action": "GitHub delivery when authorized, with explicit review of remaining release gaps."
+  "p09_github_delivery": "COMPLETED_VIA_0010",
+  "superseded_by": [
+    "plans/active/0007_Master-Integration",
+    "plans/active/0009_Unified-Master-Expansion",
+    "plans/active/0010_P14-Verification-and-Release"
+  ],
+  "next_action": "Completed and superseded on main through Plans 0007, 0009, and 0010 (v0.4.0)."
 }

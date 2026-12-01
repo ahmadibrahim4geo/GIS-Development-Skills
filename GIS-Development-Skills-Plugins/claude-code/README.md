@@ -1,7 +1,7 @@
 # Claude Code (`claude-code`)
 
 - **Plugin ID:** `ahmadibrahim4geo.gis-development-skills`
-- **Version:** `0.4.0` (`unknown`)
+- **Version:** `0.4.0` (`fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da`)
 - **Phase Status:** `ACTIVE_P09`
 - **Manifest:** [plugin/.claude-plugin/plugin.json](plugin/.claude-plugin/plugin.json)
 - **Parity Report:** [parity-report.json](parity-report.json)

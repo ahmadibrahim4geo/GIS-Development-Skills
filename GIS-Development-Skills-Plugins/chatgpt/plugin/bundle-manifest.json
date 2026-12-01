@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "ea3e9b0425ab574272eb1bbab7d9ab0e8051abeb660d4b1fcc85282fffec4557",
+  "content_sha256": "a2e60a3830fcdb3bf6c8db30fcbe08234294092376136c666cc84ab9d3c5a73e",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,7 +16,7 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 6400538,
+  "expanded_bytes": 6401812,
   "file_count": 825,
   "files": [
     {
@@ -2246,8 +2246,8 @@
     },
     {
       "path": "plugin.json",
-      "sha256": "a14e7212321b4531b22c5dcc39862df9c3be8c2a2bddee54631c9b98a2622d0d",
-      "size": 1068
+      "sha256": "bacad95399c9071126f76a0668db08b5e717403cfc4845759de38056f1a26838",
+      "size": 1101
     },
     {
       "path": "project-wizard.html",
@@ -3116,8 +3116,8 @@
     },
     {
       "path": "scripts/development_journal.py",
-      "sha256": "998f6d1ef63f0ce172385d7873e118798b419c3fc1f6d6a214bae30e34719d07",
-      "size": 26690
+      "sha256": "083d210608563e0cc234c5efa0e6c06f4e9bee9e42b497b686aea5dd0152c8fe",
+      "size": 27275
     },
     {
       "path": "scripts/discover_engines.py",
@@ -3731,8 +3731,8 @@
     },
     {
       "path": "tests/test_development_journal.py",
-      "sha256": "cdd8f1d05e30eb832d43a574fd9141bf65762217fce4a4ba825d9d2ceb442f12",
-      "size": 4571
+      "sha256": "95067fc9e71338aed1179b4a691a08c13fa7c5a9cd72ae0c27de00d6fbe5b09f",
+      "size": 5227
     },
     {
       "path": "tests/test_discoverability.py",
@@ -4197,7 +4197,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "unknown",
+  "source_commit": "fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da",
   "source_roots": [
     ".github",
     "assets",

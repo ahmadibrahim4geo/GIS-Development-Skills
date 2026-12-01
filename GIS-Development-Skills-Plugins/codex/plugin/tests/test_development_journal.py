@@ -100,6 +100,16 @@ class DevelopmentJournalTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.record()
 
+    def test_resolved_ancestors_cleared_from_open_state(self):
+        self.record(summary="Open step")
+        self.record(summary="Standalone unresolved")
+        self.record(kind="implementation", status="completed", summary="Close open step",
+                    details="Closed cleanly", references=[1],
+                    changed_files=["src/closed.py"], tests=["unittest"], test_result="passed")
+        state = (self.root / journal.FOLDER / "STATE.md").read_text(encoding="utf-8")
+        self.assertNotIn("Open step", state.split("## Open/blocked records")[1])
+        self.assertIn("#0002: proposed", state.split("## Open/blocked records")[1])
+
 
 if __name__ == "__main__":
     unittest.main()

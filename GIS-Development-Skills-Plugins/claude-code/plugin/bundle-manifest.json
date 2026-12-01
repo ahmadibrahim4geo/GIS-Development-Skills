@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "3fb724dfc39034c5b0459618d1a4105a881610fe8e06d585a0c8adc5a0ad7e6a",
+  "content_sha256": "5a1d68b004f655664b11e22017ce48ef308d967621fe436bde7e4a950ce9ddbb",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,7 +16,7 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 6401943,
+  "expanded_bytes": 6403250,
   "file_count": 827,
   "files": [
     {
@@ -26,13 +26,13 @@
     },
     {
       "path": ".claude-plugin/marketplace.json",
-      "sha256": "bb6824253ed8dbee57e75d6b862b9af54eafa70420325819b4e807fb036d05ff",
-      "size": 1136
+      "sha256": "71d55c9034c13fbbb6ddf3e0eb46317461ae7f603120685813abfabaedd1656f",
+      "size": 1169
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "9153d3cd2451b271a1d2635e0f9a9ace0025a95aa7ec7b4643a6b60989280ef0",
-      "size": 1081
+      "sha256": "c53d96b58e81b9751e088ad9dbbe903b8c52e2c81fb1b14bfc2227355e5ff81f",
+      "size": 1114
     },
     {
       "path": ".github/ISSUE_TEMPLATE/bug-report.yml",
@@ -3126,8 +3126,8 @@
     },
     {
       "path": "scripts/development_journal.py",
-      "sha256": "998f6d1ef63f0ce172385d7873e118798b419c3fc1f6d6a214bae30e34719d07",
-      "size": 26690
+      "sha256": "083d210608563e0cc234c5efa0e6c06f4e9bee9e42b497b686aea5dd0152c8fe",
+      "size": 27275
     },
     {
       "path": "scripts/discover_engines.py",
@@ -3741,8 +3741,8 @@
     },
     {
       "path": "tests/test_development_journal.py",
-      "sha256": "cdd8f1d05e30eb832d43a574fd9141bf65762217fce4a4ba825d9d2ceb442f12",
-      "size": 4571
+      "sha256": "95067fc9e71338aed1179b4a691a08c13fa7c5a9cd72ae0c27de00d6fbe5b09f",
+      "size": 5227
     },
     {
       "path": "tests/test_discoverability.py",
@@ -4207,7 +4207,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "unknown",
+  "source_commit": "fa15f97a3d94e805ddd79ec2c7b3fae63d9ab6da",
   "source_roots": [
     ".github",
     "assets",

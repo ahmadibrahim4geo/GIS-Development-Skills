@@ -199,6 +199,21 @@ def _report(row):
             '> This is a recorded claim, not independent verification of the actual project.\n')
 
 
+def _resolved_sequences(rows):
+    by_seq = {r["sequence"]: r for r in rows}
+    resolved = set()
+    stack = [r["sequence"] for r in rows if r["status"] in ("completed", "cancelled", "reverted")]
+    while stack:
+        seq = stack.pop()
+        if seq in resolved:
+            continue
+        resolved.add(seq)
+        for ref in by_seq.get(seq, {}).get("references", ()):
+            if ref in by_seq and ref not in resolved:
+                stack.append(ref)
+    return resolved
+
+
 def _outputs(rows):
     lines = ["# Development Journal — numbered append-only records", "",
              "Authoritative records are in records/*.json. Do not rewrite older records;",
@@ -220,8 +235,10 @@ def _outputs(rows):
             state.append(f'- #{row["sequence"]:04d} [{row["status"]}] {row["summary"]}' +
                          (f" (related: {refs})" if refs else ""))
         state += ["", "## Open/blocked records (confirm whether still applicable)", ""]
+        resolved = _resolved_sequences(rows)
         pending = [x for x in rows if x["status"] in
-                   ("proposed", "in_progress", "blocked", "failed")]
+                   ("proposed", "in_progress", "blocked", "failed")
+                   and x["sequence"] not in resolved]
         state += [f'- #{x["sequence"]:04d}: {x["status"]} — {x["summary"]}'
                   for x in pending[-20:]] or ["- None recorded"]
     return "\n".join(lines) + "\n", "\n".join(state) + "\n"

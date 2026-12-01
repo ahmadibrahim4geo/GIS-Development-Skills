@@ -150,3 +150,4 @@ create a linked revision or cancellation. This local hash chain is not a signatu
 | [#0143](reports/0143.md) | 2026-12-01T18:27:13+00:00 | implementation | completed | #0142 | Bump v0.4.0, fix build_manifest LF CI parity, and pass clean-clone + dual-Python tests |
 | [#0144](reports/0144.md) | 2026-12-01T18:27:14+00:00 | verification | completed | #0143 | Merge to main (763fb74), pass all 5 GitHub Actions workflows, and verify live GitHub Pages |
 | [#0145](reports/0145.md) | 2026-12-01T18:33:38+00:00 | verification | completed | #0144 | Resolve Plan 0010 independent review notes, finalize DoneProof, and close journal |
+| [#0146](reports/0146.md) | 2026-12-01T18:43:15+00:00 | handoff | completed | #0145 | Update INDEX/STATE, close superseded plan 0001, and sync plugin index.json with v0.4.0 commit fa15f97 |
