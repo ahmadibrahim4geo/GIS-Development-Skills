@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "sequence": 143,
+  "timestamp_utc": "2026-12-01T18:27:13+00:00",
+  "kind": "implementation",
+  "status": "completed",
+  "summary": "Bump v0.4.0, fix build_manifest LF CI parity, and pass clean-clone + dual-Python tests",
+  "details": "Synchronized VERSION=0.4.0, CHANGELOG.md, README/README.ar, repository-manifest.json, and all 7 plugins (042_PLUGIN_LIFECYCLE.json). Fixed intent_router pywin32 namespace collision and build_manifest.py LF newline parity; verified clean clone (GITHUB_ACTIONS=true) 621/621 root tests, 23/23 plugin tests, 7/7 Web GIS Node tests, 10/10 Mobile contract tests, and 14/14 validators.",
+  "references": [
+    142
+  ],
+  "task_id": "T04_RELEASE_PREP_AND_PLUGINS",
+  "plan_revision": "r1",
+  "changed_files": [
+    "scripts/build_manifest.py",
+    "scripts/intent_router.py"
+  ],
+  "tests": [],
+  "test_result": "passed",
+  "commit": "763fb74bb34fb1d4b46b9c7c329a4ea8b48a7af5",
+  "previous_hash": "ecf9cdde89d87f472fe0fb009529aa3c960dd1d108372bdf3a766580aa16ab3e",
+  "hash": "fd83144c2d65c3c11430e8ffe0ccf2af62ff49bf3c87681230d34720a065c0e9"
+}

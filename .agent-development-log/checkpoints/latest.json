@@ -1,47 +1,45 @@
 {
   "schema_version": "1.0",
-  "working_tree_summary": "Plans 01-04 unified into 41 canonical skills, 34 AAREF rules, 464 catalog/profile entries, 80 external candidates, bilingual docs/site pages, and 7 UP_TO_DATE plugin bundles.",
-  "plan_ref": "plans/active/0009_Unified-Master-Expansion/01_Reviewed_Plan.json",
+  "working_tree_summary": "Plan 0010 verified & published to main (763fb74) + GitHub Pages Chrome 158 + 5/5 green GitHub Actions + 7/7 UP_TO_DATE plugins (0.4.0) + DoneProof + INDEPENDENT_AGENT review.",
+  "plan_ref": "plans/active/0010_P14-Verification-and-Release/01_Reviewed_Plan.json",
   "completed_ids": [
-    "T0_BASELINE_AUDIT",
-    "T1_ORCH_ACTIVATION",
-    "T2_SECURITY_PROVIDERS",
-    "T3_UDIES_IMPECCABLE_WEB",
-    "T4_SWE_PERF_PAY_COM",
-    "T5_GIT_AREAGIS",
-    "T7_SYNC_BILINGUAL_DOCS",
-    "T6_SYNC_PLUGINS",
-    "T10_FINAL_ACCEPTANCE"
+    "T01_ISOLATED_ENV_AND_TOOLS",
+    "T02_NATIVE_GIS_AND_DESKTOP",
+    "T03_BROWSER_SANDBOX_SEC_PERF",
+    "T04_RELEASE_PREP_AND_PLUGINS",
+    "T05_MERGE_PUSH_PAGES_RELEASE"
   ],
   "pending_ids": [
-    "P14_REMOTE_HOLD"
+    "GH_RELEASE_CREATE_AUTH_REQUIRED"
   ],
   "evidence_refs": [
-    "reports/INDEPENDENT_REVIEW_0009.md",
-    "reports/gaib/0009_ACT_EVAL_OBSERVED.json",
-    "reports/plugin-lifecycle/037_PLUGIN_LIFECYCLE.json",
-    "reports/0009_FINAL_DONEPROOF.json",
-    "reports/0009_FINAL_ACCEPTANCE.ar.md"
+    "reports/0010_P14_RUNTIME_AND_SECURITY.md",
+    "reports/plugin-lifecycle/042_PLUGIN_LIFECYCLE.json",
+    "reports/INDEPENDENT_REVIEW_0010.md",
+    "reports/0010_FINAL_DONEPROOF.json",
+    "reports/0010_FINAL_ACCEPTANCE.ar.md"
   ],
   "critical_decisions": [
-    "DEC-0009-UNIFIED-EXPANSION"
+    "DEC-0010-BUILD-MANIFEST-LF-PARITY",
+    "DEC-0010-HONEST-AUTH-BOUNDARY-GH-RELEASE"
   ],
   "known_failures": [
-    "Update-All-Plugins.ps1 blocked by Restricted PowerShell policy; built directly via canonical pipeline.py",
-    "Optional native GIS/SAST/Playwright/Pillow runtimes NOT_RUN on host; P14 remote push/Pages/global installs BLOCKED awaiting user approval"
+    "gh release create v0.4.0 blocked by unauthenticated gh CLI session (gh auth status exit 1)",
+    "Semgrep/k6/ClamAV/physical mobile/ArcMap 10.x/external standalone impeccable folder NOT_RUN or NOT_INSTALLED (substituted via Bandit 1.9.4, Locust 2.47.0, aiosmtpd 1.4.6, Mobile/Web contract tests, and canonical UDIES integration); Update-All-Plugins.ps1 blocked by Windows Restricted execution policy"
   ],
   "protected_inputs": [
     "D:\\My Software\\Skills\\New folder",
     "testing data/",
     "plans/active/0001_Engineering-Suite/",
-    "plans/active/0007_Master-Integration/"
+    "plans/active/0007_Master-Integration/",
+    "plans/active/0009_Unified-Master-Expansion/"
   ],
-  "environment_status": "unknown",
-  "task_id": "T10_FINAL_ACCEPTANCE",
+  "environment_status": "verified_with_documented_auth_and_env_bounds",
+  "task_id": "T05_MERGE_PUSH_PAGES_RELEASE",
   "root": "d:\\My Software\\Skills\\GIS Development Skills",
-  "head": "ff570b724e353f78eb324d93c8454b06f4f49a21",
+  "head": "763fb74bb34fb1d4b46b9c7c329a4ea8b48a7af5",
   "intent_revision": "r1",
-  "next_authorized_action": "Await user review before any git commit/push, GitHub Release, GitHub Pages verification, or external Update-My-Platforms.ps1 sync.",
-  "timestamp": "2026-12-01T11:58:57+00:00",
-  "timestamp_utc": "2026-12-01T11:58:57+00:00"
+  "next_authorized_action": "Owner may optionally run gh auth login && gh release create v0.4.0 --notes-from-tag to publish the GitHub Release UI entry for tag v0.4.0.",
+  "timestamp": "2026-12-01T18:33:39+00:00",
+  "timestamp_utc": "2026-12-01T18:33:39+00:00"
 }

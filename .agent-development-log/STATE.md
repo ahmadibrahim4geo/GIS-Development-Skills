@@ -1,20 +1,20 @@
 # Project development state — agent handoff
 
 Read with INDEX.md and the linked reports. Independently inspect code and tests.
-Recorded steps: 141
+Recorded steps: 145
 
 ## Latest records
 
-- #0132 [completed] Completed P00 baseline and P01 pinned-SHA source/license audit and registries (related: #0131)
-- #0133 [completed] Implemented orchestration, Grill Me / Karpathy AAREF upgrades, ACT-01..09 lifecycle, and Impeccable #1 contextual routing (related: #0132)
-- #0134 [completed] Hardened Security Guardian (SEC-SECRET/SEC-W28/RATE-AUTH-DATA/FILE/Impeccable gate) and verified E04 local CLIs (related: #0133)
-- #0135 [completed] Integrated Impeccable Priority #1, UDIES (M3/Elaya/Vida/0-2x8), web-design-development skill, SEO-01..38, and ANIM §5.9 (related: #0134)
 - #0136 [completed] Implemented SWE architecture/fitness, performance CACHE/JOB/LOAD, PAY-01..24, COM-01..18, and offline demos (related: #0135)
 - #0137 [completed] Implemented Git/GitHub engineering (#40), AreaGIS scientific research (#41), and synchronized 34 AAREF rules (related: #0136)
 - #0138 [completed] Sync bilingual docs, site pages, project-wizard, sitemap, and repository-manifest
 - #0139 [completed] Rebuild and verify all 7 plugin packages
 - #0140 [completed] Complete Independent Review (INDEPENDENT_AGENT), DoneProof verification, and 0009 closure
 - #0141 [approved] Approve Plan 0010: P14 isolated tests, native GIS/WPF/Chrome, 7-plugin v0.4.0, main merge, push, Pages & Release
+- #0142 [completed] Verify isolated .venv/native GIS/WPF/Chrome/Sandbox/Security suites for Plan 0010 (related: #0141)
+- #0143 [completed] Bump v0.4.0, fix build_manifest LF CI parity, and pass clean-clone + dual-Python tests (related: #0142)
+- #0144 [completed] Merge to main (763fb74), pass all 5 GitHub Actions workflows, and verify live GitHub Pages (related: #0143)
+- #0145 [completed] Resolve Plan 0010 independent review notes, finalize DoneProof, and close journal (related: #0144)
 
 ## Open/blocked records (confirm whether still applicable)
 

@@ -146,3 +146,7 @@ create a linked revision or cancellation. This local hash chain is not a signatu
 | [#0139](reports/0139.md) | 2026-12-01T11:24:37+00:00 | implementation | completed | — | Rebuild and verify all 7 plugin packages |
 | [#0140](reports/0140.md) | 2026-12-01T11:58:57+00:00 | verification | completed | — | Complete Independent Review (INDEPENDENT_AGENT), DoneProof verification, and 0009 closure |
 | [#0141](reports/0141.md) | 2026-12-01T12:11:08+00:00 | request | approved | — | Approve Plan 0010: P14 isolated tests, native GIS/WPF/Chrome, 7-plugin v0.4.0, main merge, push, Pages & Release |
+| [#0142](reports/0142.md) | 2026-12-01T18:27:13+00:00 | verification | completed | #0141 | Verify isolated .venv/native GIS/WPF/Chrome/Sandbox/Security suites for Plan 0010 |
+| [#0143](reports/0143.md) | 2026-12-01T18:27:13+00:00 | implementation | completed | #0142 | Bump v0.4.0, fix build_manifest LF CI parity, and pass clean-clone + dual-Python tests |
+| [#0144](reports/0144.md) | 2026-12-01T18:27:14+00:00 | verification | completed | #0143 | Merge to main (763fb74), pass all 5 GitHub Actions workflows, and verify live GitHub Pages |
+| [#0145](reports/0145.md) | 2026-12-01T18:33:38+00:00 | verification | completed | #0144 | Resolve Plan 0010 independent review notes, finalize DoneProof, and close journal |

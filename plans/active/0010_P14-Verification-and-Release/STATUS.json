@@ -4,8 +4,33 @@
   "request_id": "GIS-P14-RELEASE-0010",
   "title": "P14 Isolated Runtime Verification, Safe Main Merge, Push, Pages, and v0.4.0 Release",
   "predecessor_plan": "plans/active/0009_Unified-Master-Expansion",
-  "status": "IN_PROGRESS",
-  "completed_phases": [],
-  "current_phase": "T01_ISOLATED_ENV_AND_TOOLS",
-  "revision": 1
+  "status": "COMPLETED_WITH_AUTH_BLOCKED_RELEASE_UI",
+  "completed_phases": [
+    "T01_ISOLATED_ENV_AND_TOOLS",
+    "T02_NATIVE_GIS_AND_DESKTOP",
+    "T03_BROWSER_SANDBOX_SEC_PERF",
+    "T04_RELEASE_PREP_AND_PLUGINS",
+    "T05_MERGE_PUSH_PAGES_RELEASE"
+  ],
+  "current_phase": "CLOSED",
+  "revision": 2,
+  "version": "0.4.0",
+  "target_tag": "v0.4.0",
+  "verified_commit_main": "763fb74bb34fb1d4b46b9c7c329a4ea8b48a7af5",
+  "github_ci_runs_763fb74": {
+    "Plugin Packages Build & Integrity Audit": "https://github.com/ahmadibrahim4geo/GIS-Development-Skills/actions/runs/46712762525",
+    "Plugin Lifecycle Validation": "https://github.com/ahmadibrahim4geo/GIS-Development-Skills/actions/runs/46712761920",
+    "pages build and deployment": "https://github.com/ahmadibrahim4geo/GIS-Development-Skills/actions/runs/46712759708",
+    "GIS Security Guardian": "https://github.com/ahmadibrahim4geo/GIS-Development-Skills/actions/runs/46712761916",
+    "Validate GIS Skill": "https://github.com/ahmadibrahim4geo/GIS-Development-Skills/actions/runs/46712761924"
+  },
+  "live_pages_url": "https://ahmadibrahim4geo.github.io/GIS-Development-Skills/",
+  "honest_not_run_or_blocked": [
+    "gh release create v0.4.0: BLOCKED_AUTH_REQUIRED (gh 2.106.0 installed, gh auth status exit 1)",
+    "Semgrep: NOT_RUN (CDN 59 MB wheel stall; offline Bandit 1.9.4 + security_audit.py executed)",
+    "Grafana k6: NOT_RUN (winget timeout >90s; substituted with live Locust 2.47.0 4,988 POSTs / 1,245.67 RPS)",
+    "ClamAV: NOT_RUN (deliberately omitted to avoid AV daemon conflict with Windows Defender)",
+    "Update-All-Plugins.ps1: BLOCKED by Windows PowerShell Restricted execution policy (direct pipeline.py executed)",
+    "Real mobile devices, ArcMap 10.x Python 2.7, live Stripe/PayPal/Resend keys, and remote client portals: NOT_RUN / MANUAL_ACTION_REQUIRED"
+  ]
 }

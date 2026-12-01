@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "sequence": 142,
+  "timestamp_utc": "2026-12-01T18:27:13+00:00",
+  "kind": "verification",
+  "status": "completed",
+  "summary": "Verify isolated .venv/native GIS/WPF/Chrome/Sandbox/Security suites for Plan 0010",
+  "details": "Installed .venv (bandit, pip-audit, playwright, locust, pillow, aiosmtpd) and user winget tools (gitleaks, osv-scanner, zizmor, gh). Passed ArcGIS Pro 3.6, QGIS 4.2.3/GDAL 3.13.3 (fixed Windows .gpkg release), .NET 10 WPF UIA, Chrome 158 Playwright E2E, Visual 6/6, Locust 4,988 POSTs (1,245.67 RPS), aiosmtpd, zizmor 0 findings, pip-audit 0, osv-scanner 0, gitleaks 0 secrets, and bandit 0 HIGH (reports/0010_P14_RUNTIME_AND_SECURITY.md).",
+  "references": [
+    141
+  ],
+  "task_id": "T03_BROWSER_SANDBOX_SEC_PERF",
+  "plan_revision": "r1",
+  "changed_files": [
+    "native_tests/qgis_acceptance.py",
+    "project-wizard.html",
+    ".github/workflows/validate.yml",
+    ".github/workflows/monitor-services.yml"
+  ],
+  "tests": [],
+  "test_result": "passed",
+  "commit": "",
+  "previous_hash": "7260528d45bb09c17b82c07d711ccdbce4633cd4ee77bded38e432ef11e287a0",
+  "hash": "ecf9cdde89d87f472fe0fb009529aa3c960dd1d108372bdf3a766580aa16ab3e"
+}
