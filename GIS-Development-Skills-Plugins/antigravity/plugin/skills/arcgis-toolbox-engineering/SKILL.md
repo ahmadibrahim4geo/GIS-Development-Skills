@@ -17,7 +17,7 @@ Read `../../references/ahmad-ibrahim-gis-case-studies.md` and the real code in:
 - [MIRSAD](https://github.com/ahmadibrahim4geo/MIRSAD): `Toolboxes/*.pyt`, `mirsad_core/`, `tests/`, `MIRSAD Desktop/`, `Documents/TESTING.md`.
 - [CreateFlowArrow](https://github.com/ahmadibrahim4geo/Create-FlowArrow-Tool): `CreateFlowArrow.pyt`, `CreateFlowArrow.py`, `data/`.
 - [GeologicalCrossSectionToolbox](https://github.com/ahmadibrahim4geo/GeologicalCrossSectionToolbox): `GeologicalCrossSectionToolbox.pyt`, `geo_cross_section_engine.py`, `Data_Test/`.
-- For CRS accuracy, load `../coordinate-reference-systems/SKILL.md`; for free imagery/climate/DEM and the current 39-service API catalog read `../geospatial-data-discovery/SKILL.md` and `../geospatial-api-integration/SKILL.md`.
+- For CRS accuracy, load `../coordinate-reference-systems/SKILL.md`; for free imagery/climate/DEM and the curated public API catalog read `../geospatial-data-discovery/SKILL.md` and `../geospatial-api-integration/SKILL.md`.
 
 ## Official Esri examples, loaded selectively
 
@@ -71,3 +71,8 @@ When converting a toolbox into a standalone app (as with MIRSAD Desktop):
 ## Additional production-grade batch-export example
 
 Read the [ArcGIS Pro batch PDF exporter](../../examples/batch-export/README.md). Verify actual export API compatibility and resulting PDFs inside the intended ArcGIS Pro version; passing generic Python syntax checks is not native GIS acceptance.
+
+## What You May Build vs What You May Claim (`F-11`)
+
+- **What you may build and test now:** Author `.pyt` toolboxes, legacy Python 2.7 ArcMap scripts, schema validation, parameter filters, and OSS `PyQGIS`/`GDAL` fallbacks (`scripts/skill_gap_check.py`) at `T0/T1` without blocking when ArcGIS is absent locally.
+- **What you may claim afterwards:** Mark ArcGIS Pro / ArcMap runtime execution, geodatabase locking, and `.pyt` parameter UI dialogs (`T2–T4`) **`PASS`** only after running against a real licensed `ArcGIS` workstation (`native_tests/arcgis_pro_acceptance.py`); otherwise record **`NOT RUN`**.

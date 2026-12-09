@@ -1,20 +1,20 @@
 # Project development state — agent handoff
 
 Read with INDEX.md and the linked reports. Independently inspect code and tests.
-Recorded steps: 147
+Recorded steps: 164
 
 ## Latest records
 
-- #0138 [completed] Sync bilingual docs, site pages, project-wizard, sitemap, and repository-manifest
-- #0139 [completed] Rebuild and verify all 7 plugin packages
-- #0140 [completed] Complete Independent Review (INDEPENDENT_AGENT), DoneProof verification, and 0009 closure
-- #0141 [approved] Approve Plan 0010: P14 isolated tests, native GIS/WPF/Chrome, 7-plugin v0.4.0, main merge, push, Pages & Release
-- #0142 [completed] Verify isolated .venv/native GIS/WPF/Chrome/Sandbox/Security suites for Plan 0010 (related: #0141)
-- #0143 [completed] Bump v0.4.0, fix build_manifest LF CI parity, and pass clean-clone + dual-Python tests (related: #0142)
-- #0144 [completed] Merge to main (763fb74), pass all 5 GitHub Actions workflows, and verify live GitHub Pages (related: #0143)
-- #0145 [completed] Resolve Plan 0010 independent review notes, finalize DoneProof, and close journal (related: #0144)
-- #0146 [completed] Update INDEX/STATE, close superseded plan 0001, and sync plugin index.json with v0.4.0 commit fa15f97 (related: #0145)
-- #0147 [completed] Polish index.html and assets/home-redesign.css UI/UX with Brand Kit 3.1, Impeccable, UDIES, and WCAG 2.2 AA
+- #0155 [completed] Closed P06: added fork-extend playbook, FORK_CHARTER & REBRAND_CHECKLIST templates, and clean-room OSS precondition
+- #0156 [completed] Closed P07: added capability-map.json, scripts/skill_gap_check.py, SKILL_GAP templates, GAP_BACKLOG.md, and tests
+- #0157 [completed] Closed P08: consolidated approval/trigger policies, slimmed desktop SKILL.md to 35 lines, added F-11 sections & native QGIS 4.2.3 T2 tests
+- #0158 [completed] Closed P09: eliminated all Bandit B314/B608 alerts with safe_xml.py, added non-bypassable check_phase_gate.py and tests
+- #0159 [completed] P10 PASSED: 3000/3000 scenario suite green + CI hardened
+- #0160 [completed] P11 PASSED: compressed bilingual READMEs and single-source counts synced
+- #0161 [completed] P12 PASSED: desktop pilot verified + native QGIS/ArcGIS/.NET UIA/Chrome E2E pass
+- #0162 [completed] P13 PASSED: 21/21 clean-bundle behavioral evals + 3 calibration fixes
+- #0163 [completed] P14 PASSED: all 7 plugin platform packages rebuilt to v0.5.0 with SHA-256 parity
+- #0164 [completed] P15 PASSED: independent audit cleared, 679 tests + 3000 scenarios green, 94/100
 
 ## Open/blocked records (confirm whether still applicable)
 

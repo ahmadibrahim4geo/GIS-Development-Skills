@@ -80,3 +80,8 @@ Use the [repository-wide skill orchestration contract](../../references/reposito
 ## Completion evidence handoff
 
 After specialist execution, apply [DoneProof](../completion-evidence/SKILL.md) to each reviewed acceptance criterion. Draft plans, unexecuted tools, and T0/T1 static checks do not prove external/native completion. Report unknown outcomes explicitly.
+
+## P08 Approval Re-Ask & Scope-Revision Contract
+
+- Apply [`docs/APPROVAL_POLICY.md`](../../docs/APPROVAL_POLICY.md) strictly across all tasks: ask approval **once** before consequential edits (`I2+`), never interrupt routine internal refactors/tests within approved scope, and re-ask only on strategy pivots, scope changes, permission escalation, or destructive/publishing actions (`I3+`).
+- For `L3+` new applications, forks, or desktop builds, verify `scripts/check_engine_decision.py` (`Strategy Gate G1`) before approving implementation tasks.

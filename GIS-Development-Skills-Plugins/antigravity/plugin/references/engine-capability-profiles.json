@@ -654,7 +654,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "arcpy-sample-gp-tools",
@@ -702,7 +706,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-arcgis-python-api",
@@ -750,7 +758,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "gee-community-arcgis-earthengine-toolbox",
@@ -796,7 +808,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "qgis-qgis",
@@ -805,19 +821,23 @@
       "entity_type": "Engine",
       "primary_role": "engine",
       "secondary_roles": [
-        "qgis"
+        "qgis",
+        "base_application"
       ],
       "platforms": [
         "qgis",
         "desktop"
       ],
       "languages": [
-        "verify-upstream"
+        "C++"
       ],
       "build_models": [
         "embedded-engine",
         "multi-engine-composition",
-        "worker-service"
+        "worker-service",
+        "source-fork",
+        "configure-host",
+        "extend-host"
       ],
       "integration_patterns": [
         "cli-ipc",
@@ -949,6 +969,13 @@
           "evidence_refs": [
             "https://github.com/qgis/QGIS"
           ]
+        },
+        "crs.transform": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/qgis/QGIS"
+          ]
         }
       },
       "relationships": [
@@ -988,10 +1015,10 @@
         "supported_os": [
           "cross-platform"
         ],
-        "primary_language": "verify-upstream",
+        "primary_language": "C++",
         "license_status": "verified-upstream",
-        "license_spdx_hint": "GPL-2.0",
-        "license_reviewed_on": "2026-10-25",
+        "license_spdx_hint": "GPL-2.0-or-later",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -1002,7 +1029,13 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application",
+        "engine_library",
+        "plugin_host"
+      ]
     },
     {
       "profile_id": "qgis-qgis-documentation",
@@ -1048,7 +1081,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "osgeo-gdal",
@@ -1220,7 +1257,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "osgeo-proj",
@@ -1336,7 +1377,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "libgeos-geos",
@@ -1430,7 +1475,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "osgeo-grass",
@@ -1439,7 +1488,8 @@
       "entity_type": "Engine",
       "primary_role": "engine",
       "secondary_roles": [
-        "spatial-core"
+        "spatial-core",
+        "base_application"
       ],
       "platforms": [
         "qgis",
@@ -1447,12 +1497,13 @@
         "desktop"
       ],
       "languages": [
-        "verify-upstream"
+        "C"
       ],
       "build_models": [
         "embedded-engine",
         "multi-engine-composition",
-        "worker-service"
+        "worker-service",
+        "source-fork"
       ],
       "integration_patterns": [
         "cli-ipc",
@@ -1531,10 +1582,10 @@
         "supported_os": [
           "cross-platform"
         ],
-        "primary_language": "verify-upstream",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "verify-upstream",
-        "license_reviewed_on": "2026-10-24",
+        "primary_language": "C",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "GPL-2.0-or-later",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -1542,10 +1593,16 @@
         "security_status": "reviewed-metadata-only",
         "security_notes": "Static metadata & boundary classification only; SAST & native execution NOT RUN.",
         "last_checked": null,
-        "cost_classification": "unknown",
+        "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application",
+        "engine_library",
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "rasterio-rasterio",
@@ -1658,7 +1715,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "georust-geo",
@@ -1708,7 +1769,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "georust-gdal",
@@ -1758,7 +1823,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "georust-geozero",
@@ -1808,7 +1877,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "georust-proj",
@@ -1858,7 +1931,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "georust-rstar",
@@ -1908,7 +1985,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-geolibre",
@@ -1985,7 +2066,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "alialkazraji-earthmapper",
@@ -2033,7 +2118,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-geolibre-plugin-template",
@@ -2080,7 +2169,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "maplibre-maplibre-gl-js",
@@ -2179,7 +2272,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "cesiumgs-cesium",
@@ -2299,7 +2396,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "rmkemker-earthmapper",
@@ -2347,7 +2448,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "hit-sirs-earthmapper",
@@ -2394,7 +2499,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "pka-awesome-georust",
@@ -2442,7 +2551,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "elasticlabs-awesome-gis",
@@ -2492,7 +2605,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "terralabai-geoai-skills",
@@ -2540,7 +2657,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "nettopologysuite-nettopologysuite",
@@ -2625,7 +2746,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "nettopologysuite-projnet4geoapi",
@@ -2674,7 +2799,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "microsoftedge-webview2samples",
@@ -2721,7 +2850,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "bitmiracle-libtiff-net",
@@ -2770,7 +2903,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "haplokuon-netdxf",
@@ -2819,7 +2956,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "duckdb-duckdb",
@@ -2870,7 +3011,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-arcgis-pro-sdk",
@@ -2916,7 +3061,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-whitebox-next-gen-arcgis",
@@ -2962,7 +3111,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "stac-utils-pystac-client",
@@ -3012,7 +3165,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "developmentseed-titiler",
@@ -3103,7 +3260,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "opengeos-leafmap",
@@ -3152,7 +3313,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-geoai",
@@ -3201,7 +3366,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "geopandas-geopandas",
@@ -3330,7 +3499,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "pyproj4-pyproj",
@@ -3436,7 +3609,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "microsoft-onnxruntime",
@@ -3483,7 +3660,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "facebookresearch-sam2",
@@ -3530,7 +3711,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-geolibre-r",
@@ -3580,7 +3765,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-rustgis",
@@ -3652,7 +3841,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "opengeos-geolibre-rust",
@@ -3733,7 +3926,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-whitebox-wasm",
@@ -3784,7 +3981,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-anymap",
@@ -3834,7 +4035,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "gee-community-geemap",
@@ -3884,7 +4089,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-geoagent",
@@ -3932,7 +4141,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "opengeos-geospatial",
@@ -3980,7 +4193,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "opengeos-geospatial-ml",
@@ -4027,7 +4244,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "opengeos-hypercoast",
@@ -4077,7 +4298,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-lidar",
@@ -4126,7 +4351,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-mapwidget",
@@ -4176,7 +4405,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-open-buildings",
@@ -4225,7 +4458,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-pygis",
@@ -4274,7 +4511,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-segment-geospatial",
@@ -4324,7 +4565,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-whitebox-python",
@@ -4372,7 +4617,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-whiteboxgui",
@@ -4421,7 +4670,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-geospatial-data-catalogs",
@@ -4470,7 +4723,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-earth-engine-catalog",
@@ -4518,7 +4775,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-nasa-cmr-stac",
@@ -4567,7 +4828,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-nasa-earth-data",
@@ -4615,7 +4880,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-stac-index-catalogs",
@@ -4663,7 +4932,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-basemaps",
@@ -4709,7 +4982,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-cdse-plugin",
@@ -4756,7 +5033,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-nasa-opera-plugin",
@@ -4803,7 +5084,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-plugin-template",
@@ -4850,7 +5135,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-stac-plugin",
@@ -4898,7 +5187,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-timelapse-plugin",
@@ -4946,7 +5239,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-components",
@@ -4996,7 +5293,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-geo-editor",
@@ -5044,7 +5345,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-layer-manager",
@@ -5092,7 +5397,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-plugin-template",
@@ -5140,7 +5449,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-swipe",
@@ -5188,7 +5501,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-time-slider",
@@ -5236,7 +5553,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-storymaps",
@@ -5284,7 +5605,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-lidar",
@@ -5332,7 +5657,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-planetary-computer",
@@ -5380,7 +5709,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-whiteboxtools-arcgis",
@@ -5427,7 +5760,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-streamlit-geospatial",
@@ -5475,7 +5812,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-streamlit-map-template",
@@ -5523,7 +5864,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-awesome-gee",
@@ -5572,7 +5917,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-python-geospatial",
@@ -5621,7 +5970,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "esri-projection-engine-db-doc",
@@ -5672,7 +6025,11 @@
         "cost_classification": "source-available",
         "host_dependency": "Reference specification or standalone Apache-2.0 codec (Esri ecosystem; never free-first GIS host replacement)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "osgeo-spatialreference-org",
@@ -5723,7 +6080,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-arcgis-pro-sdk-community-samples",
@@ -5771,7 +6132,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-raster-functions",
@@ -5819,7 +6184,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-geometry-api-java",
@@ -5868,7 +6237,11 @@
         "cost_classification": "source-available",
         "host_dependency": "Reference specification or standalone Apache-2.0 codec (Esri ecosystem; never free-first GIS host replacement)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-lerc",
@@ -5919,7 +6292,11 @@
         "cost_classification": "source-available",
         "host_dependency": "Reference specification or standalone Apache-2.0 codec (Esri ecosystem; never free-first GIS host replacement)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-arcgis-maps-sdk-dotnet-samples",
@@ -5967,7 +6344,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-arcgis-maps-sdk-dotnet-toolkit",
@@ -6016,7 +6397,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-esri-leaflet",
@@ -6065,7 +6450,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-maplibre-arcgis",
@@ -6114,7 +6503,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-arcgis-rest-js",
@@ -6163,7 +6556,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-cim-spec",
@@ -6211,7 +6608,11 @@
         "cost_classification": "source-available",
         "host_dependency": "Reference specification or standalone Apache-2.0 codec (Esri ecosystem; never free-first GIS host replacement)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "esri-i3s-spec",
@@ -6259,7 +6660,11 @@
         "cost_classification": "source-available",
         "host_dependency": "Reference specification or standalone Apache-2.0 codec (Esri ecosystem; never free-first GIS host replacement)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "esri-awesome-arcgis-developers",
@@ -6308,7 +6713,11 @@
         "cost_classification": "source-available",
         "host_dependency": "Reference specification or standalone Apache-2.0 codec (Esri ecosystem; never free-first GIS host replacement)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "osgeo-proj-crs-explorer",
@@ -6357,7 +6766,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "ahmadibrahim4geo-mirsad",
@@ -6407,7 +6820,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "ahmadibrahim4geo-create-flowarrow-tool",
@@ -6456,7 +6873,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "ahmadibrahim4geo-geologicalcrosssectiontoolbox",
@@ -6506,7 +6927,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "ahmadibrahim4geo-arcmap-style-collection",
@@ -6554,7 +6979,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "ahmadibrahim4geo-gis-data-repositories-professional-2026",
@@ -6603,7 +7032,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-geoai-skills",
@@ -6650,7 +7083,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-cli-anything-qgis",
@@ -6697,7 +7134,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "opengeos-agentic-stac",
@@ -6744,7 +7185,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-whitebox-agent",
@@ -6791,7 +7236,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-gee-agents",
@@ -6838,7 +7287,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-raster",
@@ -6887,7 +7340,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-geoagent",
@@ -6934,7 +7391,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-layer-control",
@@ -6981,7 +7442,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-3d-tiles",
@@ -7030,7 +7495,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-esri-wayback",
@@ -7077,7 +7546,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-duckdb",
@@ -7124,7 +7597,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-geoparquet",
@@ -7173,7 +7650,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-geolibre-stac-browser",
@@ -7223,7 +7704,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-geolibre-language-packs",
@@ -7272,7 +7757,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeos-geolibre-elevation-profile",
@@ -7321,7 +7810,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-terrio",
@@ -7372,7 +7865,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-splat",
@@ -7421,7 +7918,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-nasa-earthdata-plugin",
@@ -7468,7 +7969,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-samgeo-plugin",
@@ -7515,7 +8020,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-gee-data-catalogs-plugin",
@@ -7562,7 +8071,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-cog-tiler-wasm",
@@ -7611,7 +8124,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-overture-maps",
@@ -7658,7 +8175,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "opengeos-maplibre-gl-tileserver",
@@ -7707,7 +8228,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-notebook-plugin",
@@ -7754,7 +8279,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "opengeos-qgis-leafmap-plugin",
@@ -7801,7 +8330,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "colincode0-earth-view",
@@ -7853,7 +8386,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "blue-marble-geographics-3d-tiles-tools",
@@ -7903,7 +8440,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Verify upstream fork license & runtime before standalone use",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "blue-marble-geographics-cesium-terrain-builder",
@@ -7954,7 +8495,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "blue-marble-geographics-openmvg-bmg",
@@ -8007,7 +8552,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "blue-marble-geographics-openmvs-bmg",
@@ -8060,7 +8609,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "blue-marble-geographics-cgal",
@@ -8109,7 +8662,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "blue-marble-geographics-tinygltf",
@@ -8159,7 +8716,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "blue-marble-geographics-assimp-bmg",
@@ -8208,7 +8769,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "petersanctus-gm-scripting",
@@ -8258,7 +8823,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (Global Mapper commercial runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-arcgis-pro-sdk-snippets",
@@ -8306,7 +8875,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-arcade-expressions",
@@ -8354,7 +8927,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-developer-support",
@@ -8404,7 +8981,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-cad-bim-scripts",
@@ -8454,7 +9035,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "esri-large-network-analysis-tools",
@@ -8504,7 +9089,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-geoportal-server-catalog",
@@ -8554,7 +9143,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone open-source Java metadata portal (Apache-2.0; optional Esri ecosystem integration)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "esri-jsapi-resources",
@@ -8601,7 +9194,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-esri-leaflet-geocoder",
@@ -8651,7 +9248,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "esri-elevation-gp-python",
@@ -8701,7 +9302,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "esri-raster-deep-learning",
@@ -8750,7 +9355,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS Pro / ArcGIS Runtime or service account)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "openjump-gis-openjump",
@@ -8759,7 +9368,8 @@
       "entity_type": "Application",
       "primary_role": "application",
       "secondary_roles": [
-        "desktop-web"
+        "desktop-web",
+        "base_application"
       ],
       "platforms": [
         "desktop",
@@ -8776,7 +9386,43 @@
       "integration_patterns": [
         "reference-only"
       ],
-      "capabilities": {},
+      "capabilities": {
+        "io.vector.read": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/openjump-gis/openjump"
+          ]
+        },
+        "vector.buffer": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/openjump-gis/openjump"
+          ]
+        },
+        "vector.overlay": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/openjump-gis/openjump"
+          ]
+        },
+        "render.2d.projected": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/openjump-gis/openjump"
+          ]
+        },
+        "offline.no-key": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/openjump-gis/openjump"
+          ]
+        }
+      },
       "relationships": [],
       "verification_metadata": {
         "trust_level": "V1",
@@ -8786,9 +9432,9 @@
           "cross-platform"
         ],
         "primary_language": "Java",
-        "license_status": "verify-upstream",
+        "license_status": "verified-upstream",
         "license_spdx_hint": "GPL-2.0",
-        "license_reviewed_on": "2026-10-26",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -8799,7 +9445,12 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application",
+        "plugin_host"
+      ]
     },
     {
       "profile_id": "kde-marble",
@@ -8808,7 +9459,8 @@
       "entity_type": "Application",
       "primary_role": "application",
       "secondary_roles": [
-        "desktop-web"
+        "desktop-web",
+        "base_application"
       ],
       "platforms": [
         "desktop",
@@ -8825,7 +9477,29 @@
       "integration_patterns": [
         "reference-only"
       ],
-      "capabilities": {},
+      "capabilities": {
+        "render.globe.ellipsoid": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/KDE/marble"
+          ]
+        },
+        "render.camera": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/KDE/marble"
+          ]
+        },
+        "offline.no-key": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/KDE/marble"
+          ]
+        }
+      },
       "relationships": [],
       "verification_metadata": {
         "trust_level": "V1",
@@ -8835,9 +9509,9 @@
           "cross-platform"
         ],
         "primary_language": "C++",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "NOASSERTION",
-        "license_reviewed_on": "2026-10-26",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "LGPL-2.1-or-later",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -8845,10 +9519,16 @@
         "security_status": "reviewed-metadata-only",
         "security_notes": "Static metadata & boundary classification only; SAST & native execution NOT RUN.",
         "last_checked": null,
-        "cost_classification": "unknown",
+        "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application",
+        "ui_renderer",
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengisch-qfield",
@@ -8933,7 +9613,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "merginmaps-mobile",
@@ -8982,7 +9666,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "geosolutions-it-mapstore2",
@@ -9030,7 +9718,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "3liz-lizmap-web-client",
@@ -9079,7 +9771,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "geonode-geonode",
@@ -9128,7 +9824,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "terriajs-terriajs",
@@ -9175,7 +9875,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "terriajs-terriamap",
@@ -9223,7 +9927,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "keplergl-kepler-gl",
@@ -9271,7 +9979,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "visgl-deck-gl",
@@ -9318,7 +10030,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "maplibre-maplibre-native",
@@ -9420,7 +10136,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "openlayers-openlayers",
@@ -9534,7 +10254,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "leaflet-leaflet",
@@ -9613,7 +10337,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "geotools-geotools",
@@ -9662,7 +10390,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "geoserver-geoserver",
@@ -9711,7 +10443,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "mapserver-mapserver",
@@ -9760,7 +10496,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "postgis-postgis",
@@ -9897,7 +10637,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "pdal-pdal",
@@ -9954,6 +10698,20 @@
           "evidence_refs": [
             "https://github.com/PDAL/PDAL"
           ]
+        },
+        "crs.transform": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/PDAL/PDAL"
+          ]
+        },
+        "runtime.offline": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/PDAL/PDAL"
+          ]
         }
       },
       "relationships": [
@@ -9976,9 +10734,9 @@
           "cross-platform"
         ],
         "primary_language": "C++",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "NOASSERTION",
-        "license_reviewed_on": "2026-10-26",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "BSD-3-Clause",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -9986,10 +10744,15 @@
         "security_status": "reviewed-metadata-only",
         "security_notes": "Static metadata & boundary classification only; SAST & native execution NOT RUN.",
         "last_checked": null,
-        "cost_classification": "unknown",
+        "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library",
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "jblindsay-whitebox-tools",
@@ -10090,7 +10853,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "maplibre-martin",
@@ -10161,7 +10928,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "protomaps-pmtiles",
@@ -10234,7 +11005,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "stac-utils-pystac",
@@ -10298,7 +11073,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mapsui-mapsui",
@@ -10376,7 +11155,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "openorienteering-mapper",
@@ -10425,7 +11208,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "geodacenter-geoda",
@@ -10474,7 +11261,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "senbox-org-snap-desktop",
@@ -10523,7 +11314,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "senbox-org-snap-engine",
@@ -10602,7 +11397,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "shapely-shapely",
@@ -10695,7 +11494,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "google-earthengine-api",
@@ -10746,7 +11549,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "umap-project-umap",
@@ -10794,7 +11601,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "openstreetmap-id",
@@ -10842,7 +11653,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "openmaptiles-openmaptiles",
@@ -10892,7 +11707,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "visgl-loaders-gl",
@@ -10942,7 +11761,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mapbox-geojson-io",
@@ -10990,7 +11813,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "osm-search-nominatim",
@@ -11039,7 +11866,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "radiantearth-stac-browser",
@@ -11087,7 +11918,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "developmentseed-eoapi",
@@ -11136,7 +11971,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "opendatacube-datacube-core",
@@ -11186,7 +12025,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "sentinel-hub-eo-learn",
@@ -11235,7 +12078,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "openlandmap-scikit-map",
@@ -11283,7 +12130,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "openlandmap-soildb",
@@ -11331,7 +12182,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "openlandmap-gedtm30",
@@ -11379,7 +12234,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "opengeohub-spatial-prediction-eml",
@@ -11427,7 +12286,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "openlandmap-spatial-layers",
@@ -11475,7 +12338,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "osgeo-proj-data",
@@ -11552,7 +12419,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "geographiclib-geographiclib",
@@ -11632,7 +12503,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "saga-gis-saga-gis",
@@ -11641,7 +12516,8 @@
       "entity_type": "Engine",
       "primary_role": "engine",
       "secondary_roles": [
-        "terrain"
+        "terrain",
+        "base_application"
       ],
       "platforms": [
         "desktop",
@@ -11654,7 +12530,8 @@
       "build_models": [
         "embedded-engine",
         "multi-engine-composition",
-        "worker-service"
+        "worker-service",
+        "source-fork"
       ],
       "integration_patterns": [
         "static-lib",
@@ -11715,9 +12592,9 @@
           "cross-platform"
         ],
         "primary_language": "C++",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "GPL-2.0 / LGPL-2.1 (verify modules)",
-        "license_reviewed_on": "2026-11-25",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "LGPL-2.1-or-later",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -11728,7 +12605,13 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application",
+        "engine_library",
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "locationtech-jts",
@@ -11778,7 +12661,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "geopandas-pyogrio",
@@ -11874,7 +12761,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "turfjs-turf",
@@ -11976,7 +12867,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "proj4js-proj4js",
@@ -12043,7 +12938,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "google-s2geometry",
@@ -12095,7 +12994,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "uber-h3",
@@ -12147,7 +13050,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "libspatialindex-libspatialindex",
@@ -12198,7 +13105,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "boostorg-geometry",
@@ -12249,7 +13160,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "cgal-cgal",
@@ -12300,7 +13215,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "memononen-libtess2",
@@ -12351,7 +13270,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mapbox-earcut-hpp",
@@ -12425,7 +13348,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mourner-robust-predicates",
@@ -12477,7 +13404,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mourner-rbush",
@@ -12529,7 +13460,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mourner-flatbush",
@@ -12581,7 +13516,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mourner-kdbush",
@@ -12633,7 +13572,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mapbox-supercluster",
@@ -12684,7 +13627,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "geoarrow-geoarrow",
@@ -12757,7 +13704,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "duckdb-duckdb-spatial",
@@ -12871,7 +13822,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "duckdb-duckdb-wasm",
@@ -12948,7 +13903,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "cesiumgs-cesium-native",
@@ -13043,7 +14002,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "cesiumgs-cesium-unreal",
@@ -13090,7 +14053,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "cesiumgs-cesium-unity",
@@ -13138,7 +14105,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "gwaldron-osgearth",
@@ -13244,7 +14215,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "nasaworldwind-worldwindjava",
@@ -13295,7 +14270,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "itowns-itowns",
@@ -13343,7 +14322,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "giro3d-giro3d",
@@ -13391,7 +14374,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "maplibre-maplibre-native-qt",
@@ -13443,7 +14430,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "maptalks-maptalks-js",
@@ -13494,7 +14485,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mapnik-mapnik",
@@ -13547,7 +14542,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "geostyler-geostyler",
@@ -13599,7 +14598,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "cesiumgs-3d-tiles",
@@ -13647,7 +14650,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "cesiumgs-3d-tiles-validator",
@@ -13695,7 +14702,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "cesiumgs-quantized-mesh",
@@ -13743,7 +14754,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "nasa-ammos-3dtilesrendererjs",
@@ -13794,7 +14809,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "go-spatial-tegola",
@@ -13843,7 +14862,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "crunchydata-pg-tileserv",
@@ -13892,7 +14915,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "crunchydata-pg-featureserv",
@@ -13941,7 +14968,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "felt-tippecanoe",
@@ -13989,7 +15020,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "onthegomap-planetiler",
@@ -14037,7 +15072,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "systemed-tilemaker",
@@ -14084,7 +15123,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "mapbox-mbtiles-spec",
@@ -14132,7 +15175,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "mapproxy-mapproxy",
@@ -14181,7 +15228,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "mrdoob-three-js",
@@ -14233,7 +15284,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "babylonjs-babylon-js",
@@ -14286,7 +15341,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "godotengine-godot",
@@ -14339,7 +15398,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "bevyengine-bevy",
@@ -14392,7 +15455,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "o3de-o3de",
@@ -14444,7 +15511,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "ogrecave-ogre-next",
@@ -14495,7 +15566,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "openscenegraph-openscenegraph",
@@ -14546,7 +15621,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "google-filament",
@@ -14599,7 +15678,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "kitware-vtk",
@@ -14651,7 +15734,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "isl-org-open3d",
@@ -14704,7 +15791,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "blender-blender",
@@ -14756,7 +15847,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "assimp-assimp",
@@ -14807,7 +15902,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "zeux-meshoptimizer",
@@ -14858,7 +15957,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "google-draco",
@@ -14910,7 +16013,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "syoyo-tinygltf",
@@ -14961,7 +16068,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "google-skia",
@@ -15013,7 +16124,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "khronosgroup-vulkan-headers",
@@ -15060,7 +16175,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "gfx-rs-wgpu",
@@ -15108,7 +16227,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "libeigen-eigen",
@@ -15159,7 +16282,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "khronosgroup-gltf",
@@ -15207,7 +16334,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "khronosgroup-gltf-validator",
@@ -15254,7 +16385,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "binomialllc-basis-universal",
@@ -15306,7 +16441,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "academysoftwarefoundation-openimageio",
@@ -15357,7 +16496,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "academysoftwarefoundation-materialx",
@@ -15404,7 +16547,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "pixaranimationstudios-openusd",
@@ -15453,7 +16600,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "harfbuzz-harfbuzz",
@@ -15527,7 +16678,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "fribidi-fribidi",
@@ -15600,7 +16755,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "freetype-freetype",
@@ -15652,7 +16811,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "ocornut-imgui",
@@ -15703,7 +16866,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "emilk-egui",
@@ -15755,7 +16922,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "renderkit-ospray",
@@ -15806,7 +16977,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "bkaradzic-bgfx",
@@ -15857,7 +17032,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "google-angle",
@@ -15907,7 +17086,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "baldurk-renderdoc",
@@ -15957,7 +17140,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "wolfpld-tracy",
@@ -16004,7 +17191,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "google-benchmark",
@@ -16051,7 +17242,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "open-cascade-sas-occt",
@@ -16132,7 +17327,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "freecad-freecad",
@@ -16182,7 +17381,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "cadquery-cadquery",
@@ -16231,7 +17434,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "gumyr-build123d",
@@ -16280,7 +17487,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "openscad-openscad",
@@ -16329,7 +17540,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "jscad-openjscad-org",
@@ -16380,7 +17595,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "angusjohnson-clipper2",
@@ -16461,7 +17680,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "libigl-libigl",
@@ -16512,7 +17735,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "elalish-manifold",
@@ -16566,7 +17793,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "ifcopenshell-ifcopenshell",
@@ -16648,7 +17879,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "buildingsmart-ifc4-3-x-development",
@@ -16695,7 +17930,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "mozman-ezdxf",
@@ -16744,7 +17983,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "cityjson-cjio",
@@ -16813,7 +18056,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "3dcitydb-3dcitydb",
@@ -16886,7 +18133,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "tudelft3d-val3dity",
@@ -16933,7 +18184,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "tudelft3d-city4cfd",
@@ -16980,7 +18235,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "tudelft3d-3dfier",
@@ -17027,7 +18286,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "3dbag-roofer",
@@ -17074,7 +18337,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "pyvista-pyvista",
@@ -17123,7 +18390,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mikedh-trimesh",
@@ -17172,7 +18443,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "meshinspector-meshlib",
@@ -17224,7 +18499,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "tordanik-osm2world",
@@ -17271,7 +18550,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "udst-urbansim",
@@ -17341,7 +18624,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "streetmix-streetmix",
@@ -17411,7 +18698,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "gboeing-osmnx",
@@ -17489,7 +18780,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "eclipse-sumo-sumo",
@@ -17592,7 +18887,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "openrailassociation-osrd",
@@ -17642,7 +18941,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "vida-nyu-urban-toolkit",
@@ -17691,7 +18994,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "ladybug-tools-ladybug",
@@ -17762,7 +19069,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-pyprt",
@@ -17825,7 +19136,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (Esri CityEngine / Procedural Runtime SDK; Python bindings Apache-2.0)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "orfeotoolbox-otb",
@@ -17921,7 +19236,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "senbox-org-s1tbx",
@@ -17968,7 +19287,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "senbox-org-s2tbx",
@@ -18015,7 +19338,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "ossimlabs-ossim",
@@ -18067,7 +19394,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opencv-opencv",
@@ -18120,7 +19451,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "insightsoftwareconsortium-itk",
@@ -18171,7 +19506,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "scikit-image-scikit-image",
@@ -18220,7 +19559,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "scikit-learn-scikit-learn",
@@ -18272,7 +19615,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "pydata-xarray",
@@ -18350,7 +19697,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "corteva-rioxarray",
@@ -18410,7 +19761,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "makepath-xarray-spatial",
@@ -18459,7 +19814,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "dask-dask",
@@ -18506,7 +19865,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "numba-numba",
@@ -18553,7 +19916,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "cupy-cupy",
@@ -18605,7 +19972,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "robintw-py6s",
@@ -18654,7 +20025,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "remotesensinginfo-rsgislib",
@@ -18706,7 +20081,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "awesome-spectral-indices-spyndex",
@@ -18777,7 +20156,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "nasa-gibs-worldview",
@@ -18825,7 +20208,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "pangeo-data-pangeo",
@@ -18874,7 +20261,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "pytorch-pytorch",
@@ -18923,7 +20314,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "torchgeo-torchgeo",
@@ -18972,7 +20367,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "servicenow-geo-bench",
@@ -19019,7 +20418,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "pointcloudlibrary-pcl",
@@ -19070,7 +20473,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "potree-potree",
@@ -19098,7 +20505,36 @@
         "c-abi",
         "cli-ipc"
       ],
-      "capabilities": {},
+      "capabilities": {
+        "render.3d.pointcloud": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/potree/potree"
+          ]
+        },
+        "io.pointcloud.copc": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/potree/potree"
+          ]
+        },
+        "render.camera": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/potree/potree"
+          ]
+        },
+        "offline.no-key": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/potree/potree"
+          ]
+        }
+      },
       "relationships": [],
       "verification_metadata": {
         "trust_level": "V1",
@@ -19108,9 +20544,9 @@
           "cross-platform"
         ],
         "primary_language": "JavaScript",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "BSD-2-Clause (preliminary GitHub metadata)",
-        "license_reviewed_on": "2026-11-25",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "BSD-2-Clause",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -19121,7 +20557,12 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer",
+        "base_application"
+      ]
     },
     {
       "profile_id": "potree-potreeconverter",
@@ -19145,7 +20586,22 @@
       "integration_patterns": [
         "reference-only"
       ],
-      "capabilities": {},
+      "capabilities": {
+        "io.pointcloud.laz": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/potree/PotreeConverter"
+          ]
+        },
+        "offline.no-key": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/potree/PotreeConverter"
+          ]
+        }
+      },
       "relationships": [],
       "verification_metadata": {
         "trust_level": "V1",
@@ -19155,9 +20611,9 @@
           "cross-platform"
         ],
         "primary_language": "C++",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "BSD-2-Clause (preliminary GitHub metadata)",
-        "license_reviewed_on": "2026-11-25",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "BSD-2-Clause",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -19168,7 +20624,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "connormanning-entwine",
@@ -19192,7 +20652,29 @@
       "integration_patterns": [
         "reference-only"
       ],
-      "capabilities": {},
+      "capabilities": {
+        "io.pointcloud.laz": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/connormanning/entwine"
+          ]
+        },
+        "io.pointcloud.copc": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/connormanning/entwine"
+          ]
+        },
+        "offline.no-key": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/connormanning/entwine"
+          ]
+        }
+      },
       "relationships": [],
       "verification_metadata": {
         "trust_level": "V1",
@@ -19202,9 +20684,9 @@
           "cross-platform"
         ],
         "primary_language": "C++",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "LGPL-2.1 (preliminary GitHub metadata)",
-        "license_reviewed_on": "2026-11-25",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "LGPL-2.1",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -19215,7 +20697,12 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "cli_tool",
+        "engine_library"
+      ]
     },
     {
       "profile_id": "cloudcompare-cloudcompare",
@@ -19224,7 +20711,8 @@
       "entity_type": "Application",
       "primary_role": "application",
       "secondary_roles": [
-        "terrain"
+        "terrain",
+        "base_application"
       ],
       "platforms": [
         "desktop",
@@ -19241,7 +20729,36 @@
       "integration_patterns": [
         "reference-only"
       ],
-      "capabilities": {},
+      "capabilities": {
+        "io.pointcloud.laz": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/CloudCompare/CloudCompare"
+          ]
+        },
+        "render.3d.pointcloud": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/CloudCompare/CloudCompare"
+          ]
+        },
+        "offline.no-key": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/CloudCompare/CloudCompare"
+          ]
+        },
+        "runtime.offline": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/CloudCompare/CloudCompare"
+          ]
+        }
+      },
       "relationships": [],
       "verification_metadata": {
         "trust_level": "V1",
@@ -19251,9 +20768,9 @@
           "cross-platform"
         ],
         "primary_language": "C++",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "GPL-2.0 (preliminary GitHub metadata)",
-        "license_reviewed_on": "2026-11-25",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "GPL-2.0-or-later",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -19264,7 +20781,12 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application",
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "laspy-laspy",
@@ -19290,7 +20812,29 @@
         "python-binding",
         "cli-ipc"
       ],
-      "capabilities": {},
+      "capabilities": {
+        "io.pointcloud.laz": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/laspy/laspy"
+          ]
+        },
+        "io.pointcloud.copc": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/laspy/laspy"
+          ]
+        },
+        "offline.no-key": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/laspy/laspy"
+          ]
+        }
+      },
       "relationships": [],
       "verification_metadata": {
         "trust_level": "V1",
@@ -19300,9 +20844,9 @@
           "cross-platform"
         ],
         "primary_language": "Python",
-        "license_status": "verify-upstream",
-        "license_spdx_hint": "BSD-2-Clause (preliminary GitHub metadata)",
-        "license_reviewed_on": "2026-11-25",
+        "license_status": "verified-upstream",
+        "license_spdx_hint": "BSD-2-Clause",
+        "license_reviewed_on": "2026-12-07",
         "device_requirements": "Standard host toolchain; runtime verification separate",
         "api_key_or_billing": "None for offline source metadata; external tiles/services separate",
         "offline_rights": "Source review offline; runtime/tile redistribution subject to upstream license",
@@ -19313,7 +20857,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "laszip-laszip",
@@ -19364,7 +20912,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "lutraconsulting-mdal",
@@ -19416,7 +20968,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "openmvg-openmvg",
@@ -19467,7 +21023,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "cdcseacave-openmvs",
@@ -19518,7 +21078,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "colmap-colmap",
@@ -19570,7 +21134,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "alicevision-alicevision",
@@ -19622,7 +21190,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opendronemap-odm",
@@ -19675,7 +21247,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "project-osrm-osrm-backend",
@@ -19749,7 +21325,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "valhalla-valhalla",
@@ -19831,7 +21411,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "graphhopper-graphhopper",
@@ -19881,7 +21465,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "pgrouting-pgrouting",
@@ -19929,7 +21517,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "networkx-networkx",
@@ -19978,7 +21570,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "igraph-igraph",
@@ -20029,7 +21625,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "matsim-org-matsim-libs",
@@ -20079,7 +21679,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opentripplanner-opentripplanner",
@@ -20128,7 +21732,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "dtarb-taudem",
@@ -20181,7 +21789,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mdbartos-pysheds",
@@ -20230,7 +21842,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "r-barnes-richdem",
@@ -20282,7 +21898,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "deltares-pyflwdir",
@@ -20331,7 +21951,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "deltares-hydromt",
@@ -20379,7 +22003,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "pcraster-pcraster",
@@ -20432,7 +22060,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "pyswmm-pyswmm",
@@ -20503,7 +22135,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "openwateranalytics-epanet",
@@ -20555,7 +22191,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "modflow-usgs-modflow6",
@@ -20620,7 +22260,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "modflowpy-flopy",
@@ -20669,7 +22313,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "landlab-landlab",
@@ -20717,7 +22365,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "openfoam-openfoam-dev",
@@ -20769,7 +22421,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "pvlib-pvlib-python",
@@ -20818,7 +22474,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "unidata-metpy",
@@ -20867,7 +22527,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "ncar-wrf-python",
@@ -20917,7 +22581,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "wrf-model-wrf",
@@ -20967,7 +22635,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "ecmwf-cfgrib",
@@ -21016,7 +22688,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "ecmwf-eccodes",
@@ -21067,7 +22743,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "noaa-emc-nceplibs-g2",
@@ -21115,7 +22795,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "unidata-netcdf4-python",
@@ -21167,7 +22851,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "ouranosinc-xclim",
@@ -21216,7 +22904,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "scipy-scipy",
@@ -21268,7 +22960,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "apache-sedona",
@@ -21364,7 +23060,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "apache-arrow",
@@ -21419,7 +23119,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "opengeoparquet-geoparquet",
@@ -21467,7 +23171,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "opengeospatial-geopackage",
@@ -21515,7 +23223,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "flatgeobuf-flatgeobuf",
@@ -21569,7 +23281,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "pola-rs-polars",
@@ -21621,7 +23337,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "tiledb-inc-tiledb",
@@ -21674,7 +23394,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "zarr-developers-zarr-python",
@@ -21739,7 +23463,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "earth-mover-icechunk",
@@ -21792,7 +23520,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "geopython-pygeoapi",
@@ -21870,7 +23602,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "stac-utils-stac-fastapi",
@@ -21941,7 +23677,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "stac-utils-stac-validator",
@@ -21988,7 +23728,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "emscripten-core-emscripten",
@@ -22036,7 +23780,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "rustwasm-wasm-bindgen",
@@ -22083,7 +23831,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "bytecodealliance-wasmtime",
@@ -22131,7 +23883,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "locationtech-geomesa",
@@ -22184,7 +23940,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "komoot-photon",
@@ -22233,7 +23993,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "pelias-pelias",
@@ -22282,7 +24046,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "giscience-openrouteservice",
@@ -22331,7 +24099,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "developmentseed-rio-tiler",
@@ -22386,7 +24158,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "dhi-terracotta",
@@ -22435,7 +24211,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "fastapi-fastapi",
@@ -22483,7 +24263,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "geoalchemy-geoalchemy2",
@@ -22532,7 +24316,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "django-django",
@@ -22580,7 +24368,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "nestjs-nest",
@@ -22628,7 +24420,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "redis-redis",
@@ -22679,7 +24475,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "valkey-io-valkey",
@@ -22736,7 +24536,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "supabase-supabase",
@@ -22786,7 +24590,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "fraunhoferiosb-frost-server",
@@ -22835,7 +24643,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "server_service",
+      "roles": [
+        "server_service"
+      ]
     },
     {
       "profile_id": "qt-qtbase",
@@ -22884,7 +24696,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "dotnet-wpf",
@@ -22934,7 +24750,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "microsoft-microsoft-ui-xaml",
@@ -22984,7 +24804,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "avaloniaui-avalonia",
@@ -23033,7 +24857,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "wxwidgets-wxwidgets",
@@ -23081,7 +24909,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "flutter-flutter",
@@ -23131,7 +24963,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "dotnet-maui",
@@ -23180,7 +25016,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "tauri-apps-tauri",
@@ -23207,7 +25047,29 @@
       "integration_patterns": [
         "reference-only"
       ],
-      "capabilities": {},
+      "capabilities": {
+        "deploy.macos.bundle": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/tauri-apps/tauri"
+          ]
+        },
+        "deploy.linux.package": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/tauri-apps/tauri"
+          ]
+        },
+        "deploy.cross-platform.installer": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/tauri-apps/tauri"
+          ]
+        }
+      },
       "relationships": [],
       "verification_metadata": {
         "trust_level": "V1",
@@ -23230,7 +25092,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "electron-electron",
@@ -23280,7 +25146,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "vuejs-core",
@@ -23328,7 +25198,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "facebook-react",
@@ -23377,7 +25251,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "vercel-next-js",
@@ -23425,7 +25303,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "nuxt-nuxt",
@@ -23473,7 +25355,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "sveltejs-svelte",
@@ -23521,7 +25407,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "angular-angular",
@@ -23569,7 +25459,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "withastro-astro",
@@ -23617,7 +25511,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "lit-lit",
@@ -23668,7 +25566,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "tailwindlabs-tailwindcss",
@@ -23716,7 +25618,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "framework",
+      "roles": [
+        "framework"
+      ]
     },
     {
       "profile_id": "shadcn-ui-ui",
@@ -23767,7 +25673,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "radix-ui-primitives",
@@ -23818,7 +25728,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mui-material-ui",
@@ -23869,7 +25783,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "tanstack-query",
@@ -23920,7 +25838,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "tanstack-table",
@@ -23971,7 +25893,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "tanstack-virtual",
@@ -24022,7 +25948,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "pmndrs-zustand",
@@ -24073,7 +26003,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "reduxjs-redux-toolkit",
@@ -24124,7 +26058,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "colinhacks-zod",
@@ -24175,7 +26113,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "react-hook-form-react-hook-form",
@@ -24226,7 +26168,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "i18next-i18next",
@@ -24278,7 +26224,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "d3-d3",
@@ -24329,7 +26279,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "apache-echarts",
@@ -24380,7 +26334,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "plotly-plotly-js",
@@ -24431,7 +26389,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "storybookjs-storybook",
@@ -24478,7 +26440,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "czyt1988-saribbon",
@@ -24544,7 +26510,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "githubuser0xffff-qt-advanced-docking-system",
@@ -24610,7 +26580,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "fluentribbon-fluent-ribbon",
@@ -24696,7 +26670,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "dirkster99-avalondock",
@@ -24764,7 +26742,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "wieslawsoltes-dock",
@@ -24815,7 +26797,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "materialdesigninxaml-materialdesigninxamltoolkit",
@@ -24868,7 +26854,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "communitytoolkit-dotnet",
@@ -24920,7 +26910,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "golden-layout-golden-layout",
@@ -24971,7 +26965,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "gridstack-gridstack-js",
@@ -25022,7 +27020,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "lucide-icons-lucide",
@@ -25071,7 +27073,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "microsoft-fluentui-system-icons",
@@ -25119,7 +27125,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "catalog_registry",
+      "roles": [
+        "catalog_registry"
+      ]
     },
     {
       "profile_id": "kitware-cmake",
@@ -25166,7 +27176,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "microsoft-vcpkg",
@@ -25214,7 +27228,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "conan-io-conan",
@@ -25261,7 +27279,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "wixtoolset-wix",
@@ -25324,7 +27346,11 @@
         "cost_classification": "unknown",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "jrsoftware-issrc",
@@ -25394,7 +27420,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "pyinstaller-pyinstaller",
@@ -25440,6 +27470,27 @@
           "evidence_refs": [
             "https://github.com/pyinstaller/pyinstaller"
           ]
+        },
+        "deploy.macos.bundle": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/pyinstaller/pyinstaller"
+          ]
+        },
+        "deploy.linux.package": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/pyinstaller/pyinstaller"
+          ]
+        },
+        "deploy.cross-platform.installer": {
+          "support_state": "documented",
+          "confidence_grade": "documented",
+          "evidence_refs": [
+            "https://github.com/pyinstaller/pyinstaller"
+          ]
         }
       },
       "relationships": [],
@@ -25466,7 +27517,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     },
     {
       "profile_id": "maplibre-flutter-maplibre",
@@ -25569,7 +27624,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "fleaflet-flutter-map",
@@ -25618,7 +27677,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "greensopinion-flutter-vector-map-tiles",
@@ -25666,7 +27729,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "maplibre-maplibre-react-native",
@@ -25761,7 +27828,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "osmdroid-osmdroid",
@@ -25811,7 +27882,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mapsforge-mapsforge",
@@ -25863,7 +27938,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "googlemaps-android-maps-compose",
@@ -25912,7 +27991,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mapbox-mapbox-maps-android",
@@ -25959,7 +28042,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (Mapbox account/token & proprietary SDK terms)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "mapbox-mapbox-maps-ios",
@@ -26006,7 +28093,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (Mapbox account/token & proprietary SDK terms)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "engine_library",
+      "roles": [
+        "engine_library"
+      ]
     },
     {
       "profile_id": "esri-arcgis-maps-sdk-kotlin-samples",
@@ -26055,7 +28146,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-arcgis-maps-sdk-swift-samples",
@@ -26104,7 +28199,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "esri-arcgis-maps-sdk-flutter-samples",
@@ -26153,7 +28252,11 @@
         "cost_classification": "commercial",
         "host_dependency": "Required (ArcGIS / vendor runtime)",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "reference_docs",
+      "roles": [
+        "reference_docs"
+      ]
     },
     {
       "profile_id": "getodk-collect",
@@ -26232,7 +28335,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Standalone / open-source runtime",
         "version_or_ref": "HEAD-unpinned-verify-before-use"
-      }
+      },
+      "role": "base_application",
+      "roles": [
+        "base_application"
+      ]
     },
     {
       "profile_id": "praddy-gbyte-areagiskit",
@@ -26315,7 +28422,11 @@
         "cost_classification": "open-source",
         "host_dependency": "QGIS / ArcGIS Pro / Python OSGeo",
         "version_or_ref": "8483508028e3e66c65f77c0a6abdf920cde15695"
-      }
+      },
+      "role": "extension_plugin",
+      "roles": [
+        "extension_plugin"
+      ]
     },
     {
       "profile_id": "vasturiano-globe-gl",
@@ -26379,7 +28490,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Web browser / Three.js",
         "version_or_ref": "6820a9c794bddde8e842bb203eaa698f6ed7adfe"
-      }
+      },
+      "role": "ui_renderer",
+      "roles": [
+        "ui_renderer"
+      ]
     },
     {
       "profile_id": "tt-a1i-archify",
@@ -26437,7 +28552,11 @@
         "cost_classification": "open-source",
         "host_dependency": "Node.js + browser",
         "version_or_ref": "601d044fcdd86d034e8af0f22807d086e10f3b82"
-      }
+      },
+      "role": "cli_tool",
+      "roles": [
+        "cli_tool"
+      ]
     }
   ]
 }

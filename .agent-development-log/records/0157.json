@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "sequence": 157,
+  "timestamp_utc": "2026-12-07T12:04:21+00:00",
+  "kind": "verification",
+  "status": "completed",
+  "summary": "Closed P08: consolidated approval/trigger policies, slimmed desktop SKILL.md to 35 lines, added F-11 sections & native QGIS 4.2.3 T2 tests",
+  "details": "Created docs/APPROVAL_POLICY.md, references/stage-activation-matrix.md, and references/desktop-build-playbook.md; slimmed desktop skill to 35 lines with Step 0 Strategy Gate G1; added What You May Build vs Claim across 8 domain skills; fixed explorer.html card renderer var bug; passed 84/84 tests including live QGIS 4.2.3 acceptance and scientific GeoTIFF/GPKG readback.",
+  "references": [],
+  "task_id": "P08",
+  "plan_revision": "",
+  "changed_files": [
+    "docs/APPROVAL_POLICY.md",
+    "references/stage-activation-matrix.md",
+    "references/desktop-build-playbook.md",
+    "skills/gis-desktop-application-development/SKILL.md",
+    "explorer.html",
+    "tests/test_domain_quality_p08.py"
+  ],
+  "tests": [
+    "test_domain_quality_p08 + 11 domain/contract suites + native QGIS 4.2.3 (84/84 OK)"
+  ],
+  "test_result": "passed",
+  "commit": "",
+  "previous_hash": "25bb953f32d9fa26168d9ce284e24f7b9b45e5bfdfad7400bc5b282230fb055c",
+  "hash": "5de24930d4e029ec13d80893d41fcfeda87271ef8aac4c05fa189216cabda63c"
+}

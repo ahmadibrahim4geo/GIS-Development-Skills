@@ -56,6 +56,7 @@ BILINGUAL_CAPABILITY_MAP: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("terrain.slope", ("انحدار", "ميول", "تضاريس", "slope", "aspect", "dem")),
     ("hydrology.watershed", ("سيول", "هيدرولوجيا", "احواض تصريف", "watershed", "flow accumulation", "hydrology")),
     ("io.pointcloud.laz", ("ليدار", "سحب نقطيه", "lidar", "point cloud", "las", "laz", "pdal")),
+    ("render.3d.pointcloud", ("potree", "webgl point cloud", "3d point cloud", "point cloud", "point-cloud", "سحب نقطيه")),
     ("db.spatial_sql", ("قاعده بيانات مكانيه", "بوست جيس", "دك دي بي", "spatial sql", "postgis", "duckdb", "spatialite")),
     ("service.tiles", ("خادم بلاطات", "tile server", "martin", "tegola")),
     ("service.stac", ("كتالوج ستاك", "ستاك", "stac")),
@@ -77,6 +78,15 @@ def normalize_bilingual_text(text: str) -> str:
     cleaned = cleaned.replace("ة", "ه").replace("ى", "ي")
     cleaned = re.sub(r"[^\w\u0600-\u06ff.+/-]+", " ", cleaned)
     return " ".join(cleaned.split())
+
+
+_CAP_MAP_WORDS: frozenset[str] = frozenset(
+    word
+    for _, phrases in BILINGUAL_CAPABILITY_MAP
+    for phrase in phrases
+    for word in normalize_bilingual_text(phrase).split()
+    if len(word) >= 3
+)
 
 
 def extract_bilingual_capabilities(query: str, taxonomy: dict[str, Any] | None = None) -> list[str]:
@@ -162,7 +172,12 @@ def discover(
             continue
         if language and not _match_list_filter(prof.get("languages", []), language):
             continue
-        if role and prof.get("primary_role", "").casefold() != role.casefold() and not _match_list_filter(prof.get("secondary_roles", []), role):
+        if role and (
+            prof.get("primary_role", "").casefold() != role.casefold()
+            and prof.get("role", "").casefold() != role.casefold()
+            and not _match_list_filter(prof.get("secondary_roles", []), role)
+            and not _match_list_filter(prof.get("roles", []), role)
+        ):
             continue
         if cost_class and vm.get("cost_classification", "").casefold() != cost_class.casefold():
             continue
@@ -175,17 +190,25 @@ def discover(
 
         cap_hits = sorted(c for c in target_caps if c in prof_caps)
         text_hit = pid in catalog_text_hits
+        q_tokens = [
+            tok for tok in normalize_bilingual_text(query).split()
+            if len(tok) >= 3 and tok not in _CAP_MAP_WORDS
+        ]
+        id_parts = {p for p in re.split(r"[^a-z0-9]+", f"{pid} {prof.get('name', '')}".casefold()) if p}
+        id_name_hits = sum(1 for tok in q_tokens if tok in id_parts)
+        desc_text = normalize_bilingual_text(f"{pid} {prof.get('name', '')} {cat.get('description', '')}")
+        desc_hits = sum(1 for tok in q_tokens if tok in desc_text)
 
         if explicit_caps:
-            relevance = len(cap_hits) + (1 if text_hit else 0)
+            relevance = len(cap_hits) + (1 if text_hit else 0) + id_name_hits * 25 + desc_hits * 2
         elif target_caps:
-            if not cap_hits and not text_hit:
+            if not cap_hits and not text_hit and not id_name_hits:
                 continue
-            relevance = len(cap_hits) * 10 + (1 if text_hit else 0)
+            relevance = len(cap_hits) * 10 + (1 if text_hit else 0) + id_name_hits * 25 + desc_hits * 2
         elif query.strip():
-            if not text_hit:
+            if not text_hit and not id_name_hits:
                 continue
-            relevance = 1
+            relevance = (1 if text_hit else 0) + id_name_hits * 25 + desc_hits * 2
         else:
             relevance = len(prof_caps)
 

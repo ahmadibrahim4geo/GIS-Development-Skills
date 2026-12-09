@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "sequence": 149,
+  "timestamp_utc": "2026-12-07T11:32:07+00:00",
+  "kind": "verification",
+  "status": "completed",
+  "summary": "Complete P00 baseline freeze, inventory, install probes, and N=14 evals",
+  "details": "Audited 41/41 skills and 7320 blobs; reproduced Path A/B 0/72 link failure vs Path C 72/72; ran all baseline suites (619/622 + 2 Git PATH errors, 23 plugin, 7 web, 10 mobile) and N=14 isolated evals (Path C read 37-67 files per prompt); logged F-01..F-21.",
+  "references": [
+    148
+  ],
+  "task_id": "P00",
+  "plan_revision": "r1",
+  "changed_files": [
+    "docs/remediation/PHASE_0_EVIDENCE.md",
+    "docs/remediation/BASELINE_INVENTORY.md",
+    "docs/remediation/SKILL_AUDIT.md",
+    "docs/remediation/DISTRIBUTION_BASELINE.md",
+    "docs/remediation/TEST_INVENTORY.md",
+    "docs/remediation/BASELINE_EVALS.md",
+    "docs/remediation/FINDINGS_REGISTER.md"
+  ],
+  "tests": [
+    "scripts/audit_skill_graph.py + validate_skill_pack.py + unittest + N=14 evals"
+  ],
+  "test_result": "passed",
+  "commit": "6ecaecf7d18ed461c9fc81f54e26d05a1b775a02",
+  "previous_hash": "2fd938a95155bcfb62463b950505550d2c6d58362b8160562e5fad5aa35a293b",
+  "hash": "936a714777dcac29fee243da1132ad01b385b0a94adaf06a7937fe52ad9d0f69"
+}

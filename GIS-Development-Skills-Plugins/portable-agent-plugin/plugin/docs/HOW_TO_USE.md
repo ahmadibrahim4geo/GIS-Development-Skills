@@ -11,32 +11,22 @@ For a standalone HTML file or browser interface, use the [Modern Web Guidance an
 ### 1. Choose a task and the real host
 Decide the application and version (ArcGIS Pro/ArcMap, QGIS, desktop/WPF/Cesium, browser GIS, KML/KMZ, geoprocessing or remote sensing), operating system, data format, coordinate reference system (CRS), desired outputs and any licensing constraints. Prepare an existing working project with backup/version control.
 
-### 2. Confirm prerequisites and install the core router
-You need Node.js, permission to run the third-party [Skills CLI](https://github.com/vercel-labs/skills), and a **compatible coding agent** that can discover installed Agent Skills and access the authorized project. Run in a terminal inside your project:
+### 2. Confirm prerequisites and install the complete suite
+You need Node.js (or Git + Python 3.11+ for local bundling), permission to run the third-party [Skills CLI](https://github.com/vercel-labs/skills), and a **compatible coding agent** that can discover installed Agent Skills and access the authorized project. Install the **complete self-contained suite** (recommended):
 
 ```sh
-npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development
+npx skills add https://github.com/ahmadibrahim4geo/GIS-Development-Skills/releases/latest/download/gis-development-suite.zip --skill gis-development-suite
 ```
 
-Check the CLI's version, installation prompts, scope and permissions before approving. Install a specialty only if your task needs it, for example:
-
-```sh
-npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill kml-kmz-engineering
-```
-
-That convenient source command may copy only the selected nested skill in some
-clients. Because the suite also uses shared root-level references and sibling
-skills, the repository's verified complete path is to clone the source and
-build its self-contained archive:
+Check the CLI's version, installation prompts, scope and permissions before approving. Or build the verified self-contained archive locally from a source clone and run `scripts/skill_preflight.py` on the installed root:
 
 ```sh
 python scripts/build_skill_bundle.py --output-dir dist/skill-release
 python scripts/build_skill_bundle.py --check dist/skill-release/gis-development-suite.zip
+python scripts/skill_preflight.py dist/skill-release/gis-development-suite --all-skills
 ```
 
-See the [distribution contract](SKILL_DISTRIBUTION.md). Installing the archive
-in a named client still needs a client-specific smoke test; bundle validation
-alone does not prove that integration.
+> **UNSUPPORTED (partial single-skill install):** Running `npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development` (or copying `skills/<name>/` in isolation) copies only that nested folder and leaves shared root-level `references/`, `scripts/`, and sibling specialists unreachable (`READINESS=UNSUPPORTED_PARTIAL`). Always install `gis-development-suite`, a full clone, or one of the 7 generated platform packages under `GIS-Development-Skills-Plugins/`. See the [distribution contract](SKILL_DISTRIBUTION.md). Installing an archive in a named client still needs a client-specific smoke test; bundle validation alone does not prove that integration.
 
 The source repo is [GIS-Development-Skills](https://github.com/ahmadibrahim4geo/GIS-Development-Skills). The install command points to the **published main** branch; additions in an unmerged Pull Request may not yet be installed. Your AI host may have another installation method; consult its own documentation. Running `npx` does not automatically install ArcGIS, QGIS, a model or licenses.
 

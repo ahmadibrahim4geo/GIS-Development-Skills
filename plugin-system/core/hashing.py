@@ -4,10 +4,34 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
+import shutil
 import subprocess
 from pathlib import Path
 from typing import Any
+
+
+def resolve_git_executable() -> str:
+    found = shutil.which("git")
+    if found:
+        return found
+    if os.name == "nt":
+        local_app = os.environ.get("LOCALAPPDATA") or str(Path.home() / "AppData" / "Local")
+        gh_desktop = Path(local_app) / "GitHubDesktop"
+        candidates = []
+        if gh_desktop.is_dir():
+            candidates.extend(
+                sorted(gh_desktop.glob("app-*/resources/app/git/cmd/git.exe"), reverse=True)
+            )
+        candidates.extend([
+            Path(r"C:\Program Files\Git\cmd\git.exe"),
+            Path(r"C:\Program Files (x86)\Git\cmd\git.exe"),
+        ])
+        for cand in candidates:
+            if cand.is_file():
+                return str(cand)
+    return "git"
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -66,7 +90,7 @@ def compute_digests(inventory_data: dict[str, list[dict[str, Any]]]) -> dict[str
 def resolve_git_commit(repo_root: Path) -> str:
     try:
         proc = subprocess.run(
-            ["git", "rev-parse", "HEAD"],
+            [resolve_git_executable(), "rev-parse", "HEAD"],
             cwd=repo_root,
             capture_output=True,
             text=True,

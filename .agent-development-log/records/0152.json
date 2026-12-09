@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "sequence": 152,
+  "timestamp_utc": "2026-12-07T11:51:29+00:00",
+  "kind": "verification",
+  "status": "completed",
+  "summary": "Closed P03: simplified router SKILL.md to 54 lines / 5234 bytes with 5 core rules, extracted gis-skill-index.md & glossary.md, fixed L2/L4 intent hints",
+  "details": "Rewrote skills/gis-development/SKILL.md to 54 lines (<5500 chars) with Strategy Gate G1 priority before Desktop shells and explicit on-demand triggers; created references/gis-skill-index.md (all 41 skills) and references/glossary.md; added PyQGIS and QGIS fork triggers in intent_router.py; added tests/test_router_lint.py (35/35 + 100% router tests passing).",
+  "references": [],
+  "task_id": "P03",
+  "plan_revision": "",
+  "changed_files": [
+    "skills/gis-development/SKILL.md",
+    "references/gis-skill-index.md",
+    "references/glossary.md",
+    "scripts/intent_router.py",
+    "tests/test_router_lint.py"
+  ],
+  "tests": [
+    "test_router_lint + test_skill_flow_audit + test_intent_orchestrator + test_contextual_routing + test_evidence_contract (35/35 OK)"
+  ],
+  "test_result": "passed",
+  "commit": "",
+  "previous_hash": "65c82b86a78e04495b87ee45d43f0b360632ab17d294f767277a483c1675208c",
+  "hash": "c97963b3efc2fe63df96dba46e4950d8ebc60f99be001addc040c59fbdb3f52e"
+}

@@ -45,3 +45,8 @@ Read the [Blue Marble technical and licensing reference](../../references/blue-m
 - [ ] Output re-opened, correct features/fields/CRS/NoData/Z and metadata
 - [ ] Proprietary DLLs and third-party code not redistributed without permission
 - [ ] Native T3/T4 status explicitly distinguished from documentation-only T0
+
+## What You May Build vs What You May Claim (`F-11`)
+
+- **What you may build and test now:** Author `.gms` scripts, Python wrapper interfaces, input/CRS specifications, and open-source `GDAL`/`PDAL` fallbacks (`scripts/skill_gap_check.py`) cleanly at `T0/T1`.
+- **What you may claim afterwards:** Only report `.gms` automation or Global Mapper SDK builds (`T2–T4`) as verified when executed on an authorized licensed Global Mapper host; keep absent commercial runs **`NOT RUN`**.

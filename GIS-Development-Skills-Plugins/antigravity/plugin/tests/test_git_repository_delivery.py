@@ -6,15 +6,16 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts import contextual_routing, intent_router, project_governance
+from scripts import contextual_routing, intent_router, project_governance, project_structure
 
 ROOT = Path(__file__).resolve().parents[1]
+GIT_EXE = project_structure.resolve_git_executable()
 
 
 class GitRepositoryDeliveryTests(unittest.TestCase):
     def _git(self, repo: Path, *args: str):
         return subprocess.run(
-            ["git", "-C", str(repo), *args],
+            [GIT_EXE, "-C", str(repo), *args],
             check=True, capture_output=True, text=True,
         )
 
@@ -23,7 +24,7 @@ class GitRepositoryDeliveryTests(unittest.TestCase):
             tpath = Path(tmp)
             bare = tpath / "remote.git"
             work = tpath / "work"
-            subprocess.run(["git", "init", "--bare", str(bare)], check=True, capture_output=True)
+            subprocess.run([GIT_EXE, "init", "--bare", str(bare)], check=True, capture_output=True)
             work.mkdir()
             self._git(work, "init")
             self._git(work, "config", "user.email", "dev@example.org")
@@ -52,7 +53,7 @@ class GitRepositoryDeliveryTests(unittest.TestCase):
             self._git(work, "add", "src/app.py")
             self._git(work, "commit", "-m", "feat: add app entrypoint")
             dry = subprocess.run(
-                ["git", "-C", str(work), "push", "--dry-run", "origin", "HEAD"],
+                [GIT_EXE, "-C", str(work), "push", "--dry-run", "origin", "HEAD"],
                 capture_output=True, text=True,
             )
             self.assertEqual(0, dry.returncode, dry.stderr)

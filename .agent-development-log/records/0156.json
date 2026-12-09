@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "sequence": 156,
+  "timestamp_utc": "2026-12-07T12:01:40+00:00",
+  "kind": "verification",
+  "status": "completed",
+  "summary": "Closed P07: added capability-map.json, scripts/skill_gap_check.py, SKILL_GAP templates, GAP_BACKLOG.md, and tests",
+  "details": "Created references/capability-map.json and scripts/skill_gap_check.py (reusing discover_engines + toolchain_discovery) separating non-blocking T0-T1 work from absent-OS/host T2-T4 NOT RUN claims; added SKILL_GAP templates/examples, docs/remediation/GAP_BACKLOG.md, and tests/test_skill_gap_check.py (12/12 OK).",
+  "references": [],
+  "task_id": "P07",
+  "plan_revision": "",
+  "changed_files": [
+    "references/capability-map.json",
+    "scripts/skill_gap_check.py",
+    "templates/SKILL_GAP.template.md",
+    "docs/remediation/GAP_BACKLOG.md",
+    "tests/test_skill_gap_check.py"
+  ],
+  "tests": [
+    "test_skill_gap_check + P04-P06 suite (12/12 OK)"
+  ],
+  "test_result": "passed",
+  "commit": "",
+  "previous_hash": "98d02f29cb4869b7092971e63c87a5921e704e38aedb8824bc7b33f2f547f180",
+  "hash": "25bb953f32d9fa26168d9ce284e24f7b9b45e5bfdfad7400bc5b282230fb055c"
+}

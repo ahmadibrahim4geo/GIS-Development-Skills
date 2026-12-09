@@ -37,8 +37,9 @@ class HowToUseTests(unittest.TestCase):
                     "document.documentElement.lang==='ar'",
                     "id=\"author\"","id=\"capabilities\""):
             self.assertIn(key,self.home)
-        self.assertIn("npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development",self.home)
+        self.assertIn("npx skills add https://github.com/ahmadibrahim4geo/GIS-Development-Skills/releases/latest/download/gis-development-suite.zip --skill gis-development-suite",self.home)
         self.assertIn("It installs instructions, not GIS software or an AI model.",self.home)
+        self.assertIn("UNSUPPORTED",self.home)
 
     def test_explorer_quick_start_preserved_and_enhanced(self):
         for key in ('id="get-started"','id="command"','id="copyBtn"',

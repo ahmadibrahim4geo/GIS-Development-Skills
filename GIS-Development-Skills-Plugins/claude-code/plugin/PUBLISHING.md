@@ -13,14 +13,17 @@ python -m unittest discover -s tests -v
 
 For subsequent releases, create a feature branch, add the updated files, open a pull request, and merge only after review and validation. Do not create a second repository.
 
-## Confirm the agent skill is discoverable
+## Confirm the agent skill suite is discoverable and complete
 
 ```powershell
-npx skills add ahmadibrahim4geo/GIS-Development-Skills --list
-npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development
+# Complete self-contained release archive (preserves shared references/, scripts/, and sibling skills):
+npx skills add https://github.com/ahmadibrahim4geo/GIS-Development-Skills/releases/latest/download/gis-development-suite.zip --skill gis-development-suite
+# Local bundle + preflight verification:
+python scripts/build_skill_bundle.py --output-dir dist/skill-release
+python scripts/skill_preflight.py dist/skill-release/gis-development-suite --all-skills
 ```
 
-If the installer does not discover the skill, verify the folder `skills/gis-development/SKILL.md` and the installed version of the skills CLI.
+> **UNSUPPORTED partial install:** `npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development` copies only one nested folder without shared `references/`, `scripts/`, or sibling skills, causing `skill_preflight.py` to fail with `READINESS=UNSUPPORTED_PARTIAL`. Verify nested skill discovery only after building or unpacking the complete suite (`skills/gis-development/SKILL.md` inside the suite tree).
 
 ## Ownership and DoneProof release preflight
 

@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "9f2fae1e53f6de3cf0b2bfdfb13e30179bcac69f040b0e0d0f5a303a55e119d5",
+  "content_sha256": "7e75b488e9518e575e6f66b01bb2082a40cf90e188c1cf147f9c862f6440ea4d",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,8 +16,8 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 6419978,
-  "file_count": 825,
+  "expanded_bytes": 8531689,
+  "file_count": 902,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug-report.yml",
@@ -66,8 +66,8 @@
     },
     {
       "path": ".github/workflows/validate.yml",
-      "sha256": "6a47516c77daad28ccab41be3d244542c2eaf33d546683ee9c35b1bbd93b4a16",
-      "size": 4132
+      "sha256": "6e9798e4b3a2db05329b33037912f992f573a78257abacd2e81106dcf78d84d3",
+      "size": 4854
     },
     {
       "path": ".gitignore",
@@ -76,13 +76,13 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "47c60316ad577305c0b6bf2e9aab3289ec8fb36db478e38e2f8f468f0db60874",
-      "size": 19888
+      "sha256": "8b8d733fb4b1d21943b8cc34a58c9a9101e61cd665f5fd017b814102ad64b2dc",
+      "size": 20587
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "c37765c41a278a43cc62a43a7fb0b687935683b451fe315fe98460b00efc5e09",
-      "size": 47325
+      "sha256": "bee6b8ac416b710fc00423f113c3f7eadb00a04cd98a81a9edaf22d93a44d1d8",
+      "size": 50395
     },
     {
       "path": "CLAUDE.md",
@@ -101,18 +101,18 @@
     },
     {
       "path": "PUBLISHING.md",
-      "sha256": "6282a5a5dd703c79fbb8080a39b079718ee54d2c80de0c0754ebdd8b894b7ff2",
-      "size": 6014
+      "sha256": "f2ad5306c1920bbd81b51f593166d697177add35e80eeb22d0fb3e4cfd8ada76",
+      "size": 6629
     },
     {
       "path": "README.ar.md",
-      "sha256": "8726af5b946a1f09dbba5aa41be6668d66bd6347902d13e8cb42afca83f11d7f",
-      "size": 73980
+      "sha256": "c1c70ae658f40630ae3fc0a2e44c97cc981e56ff17e351343f2df6b3661d56ed",
+      "size": 12376
     },
     {
       "path": "README.md",
-      "sha256": "d569cac27e9daf5b84e4e4e6a103d6bf33e7b62c8f810ab3a636d77533d2efb9",
-      "size": 67178
+      "sha256": "3200ade7ae4cdb0924d5e45ada27839337a58746b53c58deda02ebbe21c42d03",
+      "size": 13515
     },
     {
       "path": "SECURITY.md",
@@ -275,6 +275,11 @@
       "size": 329
     },
     {
+      "path": "docs/APPROVAL_POLICY.md",
+      "sha256": "b0a4dae383005e67a64d83b0f885ef402a10f4db3a4515be624d76e84b3d1f1f",
+      "size": 2259
+    },
+    {
       "path": "docs/ARCHIFY_INTEGRATION_2026-10-27.md",
       "sha256": "a22ff4c47bfaa6c95d0847cce04e04f72b91d75355ec842c908d57fae6177c67",
       "size": 3927
@@ -290,19 +295,24 @@
       "size": 7028
     },
     {
+      "path": "docs/EVALS.md",
+      "sha256": "34d4dc35f1abce164052009919b9e82f238a92d936014c9fd81f17e74bddaa21",
+      "size": 7441
+    },
+    {
       "path": "docs/GITHUB_ACTIONS_TROUBLESHOOTING.md",
       "sha256": "3f5aedacfbaafbe9acd3a8b4996b6e8bdaf7eabe549485be492eb78377161c1d",
       "size": 3546
     },
     {
       "path": "docs/HOW_TO_USE.ar.md",
-      "sha256": "1693ba0056d9d728f026567d2dfd5b7eb509692f38f344f127b9e7bb24a9beee",
-      "size": 16663
+      "sha256": "aafe7a995db8aab81d3d39b2c37d270dd249bcf7afbae116d7ff2c878f30f521",
+      "size": 17146
     },
     {
       "path": "docs/HOW_TO_USE.md",
-      "sha256": "b52c867bb7df14f0397a99b4509b405a37fe0cbbd9305f4418a2c6483feb7baa",
-      "size": 13513
+      "sha256": "61fed1db494d15714168e96bcfcbfc085bbc76af7f2b11b70f9892e950ffe889",
+      "size": 13934
     },
     {
       "path": "docs/MOBILE_GIS_GUIDE.md",
@@ -371,8 +381,8 @@
     },
     {
       "path": "docs/SKILL_DISTRIBUTION.md",
-      "sha256": "878da6d2364873e5197a13eafc918d3ae5210b50c5c00176cce22bdc792a9663",
-      "size": 6157
+      "sha256": "0abe00a8f58c63bd39c17875dc03cb73a9fd8bb02620918a6255db533cb8b65b",
+      "size": 6544
     },
     {
       "path": "docs/TECHNICAL_AUDIT_2026-10-24.md",
@@ -393,6 +403,161 @@
       "path": "docs/WEB_MOBILE_GUIDE.ar.md",
       "sha256": "810d39df023a52d2c21a0096f7a7d43f9d19271770b05fd1509ae44c84f23d81",
       "size": 4273
+    },
+    {
+      "path": "docs/archive/LEGACY_FULL_SKILL.md",
+      "sha256": "24e07591ff80a2f9cc4f9b4ba00e9f39f955a33bdf939bb813c79072c2586ea9",
+      "size": 16378
+    },
+    {
+      "path": "docs/archive/README_history.md",
+      "sha256": "1c165739e8dba62212eb60abf383122a50a712a9120a77e5c176cefc9e87bd54",
+      "size": 130772
+    },
+    {
+      "path": "docs/generated/COUNTS.md",
+      "sha256": "57479c19c501f68479bf4fd327bcfee01ff6cd4e9f843b7887e35d347f374c9c",
+      "size": 795
+    },
+    {
+      "path": "docs/remediation/BASELINE_EVALS.md",
+      "sha256": "6a13bfd28fb5e8a0d7bf74577824d1e4268868a2578968a780b642874a930089",
+      "size": 5608
+    },
+    {
+      "path": "docs/remediation/BASELINE_INVENTORY.md",
+      "sha256": "19d4b4b5bff3b43e103b46b31e7c065c776507ec0aba97860f02ebee4ba39f24",
+      "size": 7910
+    },
+    {
+      "path": "docs/remediation/CATALOG_BACKFILL_REPORT.md",
+      "sha256": "cad5b17b3e6041ffaf48ba6155885fbae6cdd85cf3ca2e7f303f33afe7600d36",
+      "size": 4102
+    },
+    {
+      "path": "docs/remediation/DISTRIBUTION_BASELINE.md",
+      "sha256": "3d330b77af89c4504a48ecd2549773657f16674ce36f41392c7338f9a8ff68a2",
+      "size": 5502
+    },
+    {
+      "path": "docs/remediation/FINAL_ACCEPTANCE_REPORT.md",
+      "sha256": "22dca41f1353c8e9d59679ad624c488bfaf5547ac3444bbf8ac27643ef1e360d",
+      "size": 11010
+    },
+    {
+      "path": "docs/remediation/FINDINGS_REGISTER.md",
+      "sha256": "46d45cc996bed6b8c02ce4f147c8cf37f745ed8cad6df68289a09a5828831edb",
+      "size": 11403
+    },
+    {
+      "path": "docs/remediation/GAP_BACKLOG.md",
+      "sha256": "8daea35312b9021db2461ca7293711ea543bde9d2e997684bf70a8a13f1453b0",
+      "size": 1688
+    },
+    {
+      "path": "docs/remediation/INSTALL_MATRIX.md",
+      "sha256": "1c0fa79104962354c70e0862d447d7cb630ac37317daa544f0ce65b57273cc3e",
+      "size": 3027
+    },
+    {
+      "path": "docs/remediation/OWNERSHIP_MATRIX.md",
+      "sha256": "ede2043a0e1af660bac528ef0d929101c2b8bc41e783b90eb182c6092f94d218",
+      "size": 4844
+    },
+    {
+      "path": "docs/remediation/PHASE_0_EVIDENCE.md",
+      "sha256": "2fda716c6929e1aa09797c7cd61f32ef0abe7bd583b6914fec0e2df37ea4a4ae",
+      "size": 1973
+    },
+    {
+      "path": "docs/remediation/PHASE_10_EVIDENCE.md",
+      "sha256": "a28cddea09ba5422136b55346364f8a4441d1e721266abde5d4c117fdebe4f46",
+      "size": 6211
+    },
+    {
+      "path": "docs/remediation/PHASE_11_EVIDENCE.md",
+      "sha256": "91cc94df69b9f97611a7a8f7a9104e0652a7d929a2d3e377cc04d6c1288ff551",
+      "size": 3292
+    },
+    {
+      "path": "docs/remediation/PHASE_12_EVIDENCE.md",
+      "sha256": "5c3880c27266baf39d8cae77e5cf5b8f1a44ecefaa59fa2a8906b646ce57b081",
+      "size": 3887
+    },
+    {
+      "path": "docs/remediation/PHASE_13_EVIDENCE.md",
+      "sha256": "5de39ab7522149bcaab69f17c405538272347b66a71555bc223abeffb6478bcb",
+      "size": 1693
+    },
+    {
+      "path": "docs/remediation/PHASE_14_EVIDENCE.md",
+      "sha256": "d4c91764fe89c90e3b7dc326cf28f38ee4c641dfe4b8590901e6de8dc7cfdd75",
+      "size": 2369
+    },
+    {
+      "path": "docs/remediation/PHASE_15_EVIDENCE.md",
+      "sha256": "385ad8ee55c20f4f2f9725cfc548e4fda62bc89df13ed5e431b13c5eb6bacace",
+      "size": 2259
+    },
+    {
+      "path": "docs/remediation/PHASE_1_EVIDENCE.md",
+      "sha256": "1617063b3f40d6a4fbeca775c6d4e8d4c62b0d63ea76703c4026e93d3d45b0e7",
+      "size": 2342
+    },
+    {
+      "path": "docs/remediation/PHASE_2_EVIDENCE.md",
+      "sha256": "0ecad90ac2c59c7c2870063a2b875ad583d06b16fe7aa0a471c12ef7b29545f1",
+      "size": 5181
+    },
+    {
+      "path": "docs/remediation/PHASE_3_EVIDENCE.md",
+      "sha256": "dd1cdcb77f6d7a20c81650b9c111f65354e51a49bc841d0ff6be4ef7a6a21152",
+      "size": 2876
+    },
+    {
+      "path": "docs/remediation/PHASE_4_EVIDENCE.md",
+      "sha256": "de3280f249c8f1686149b39d7a8101ca5632d8836f9f50f7ffe6cd8fecb57e25",
+      "size": 3918
+    },
+    {
+      "path": "docs/remediation/PHASE_5_EVIDENCE.md",
+      "sha256": "bf5bb9084cd897c7b4138260d3964632b7a94ae08f2b32659ef7d10b215d2af5",
+      "size": 3764
+    },
+    {
+      "path": "docs/remediation/PHASE_6_EVIDENCE.md",
+      "sha256": "ef7d4b449b5d003ddc0e40911d7752cd4155d373013e4d57a1888416fe76e8b9",
+      "size": 2466
+    },
+    {
+      "path": "docs/remediation/PHASE_7_EVIDENCE.md",
+      "sha256": "c8933ff683da7f5356cef4fb5d4dc43939f17cf601a38461590908baade998cf",
+      "size": 2181
+    },
+    {
+      "path": "docs/remediation/PHASE_8_EVIDENCE.md",
+      "sha256": "5f6b1535aef87f6704ea0552e772eacbb7dc1cbd55914e2121a6cf559dcfcff1",
+      "size": 4121
+    },
+    {
+      "path": "docs/remediation/PHASE_9_EVIDENCE.md",
+      "sha256": "2315183a930cc0b441b721f66778ec5f31279a027ad864b4f61b003d2e2cd857",
+      "size": 2532
+    },
+    {
+      "path": "docs/remediation/SKILL_AUDIT.md",
+      "sha256": "12af8de12b2e2314e84bcc17f50121f0367db79f725f3dc6dd5f417c115322df",
+      "size": 10985
+    },
+    {
+      "path": "docs/remediation/TEST_INVENTORY.md",
+      "sha256": "b5f6cec25e61543b002e6c098e175607337c4f5a680197dd33a66aaa5f6d9950",
+      "size": 8397
+    },
+    {
+      "path": "docs/remediation/TEST_MATRIX_3000.md",
+      "sha256": "01d2017c6222eed2c6803db15ea0ed163a8d8d1bbce4fa086b4e17d462704762",
+      "size": 1484
     },
     {
       "path": "examples/README.md",
@@ -1455,6 +1620,41 @@
       "size": 3407
     },
     {
+      "path": "examples/reference-desktop-build/ENGINE_DECISION.md",
+      "sha256": "1003b8d7eaaae2eee9c524c23842fd5132350c3b0f10995e4395c409c44f1cfe",
+      "size": 2093
+    },
+    {
+      "path": "examples/reference-desktop-build/FORK_CHARTER.md",
+      "sha256": "5acfd351bc6d2632ee4f505cbccde108a9be77e2eb32ee76fe5cc9dfb12c8324",
+      "size": 1315
+    },
+    {
+      "path": "examples/reference-desktop-build/MainWindow.xaml",
+      "sha256": "465b501466c5086fa683932d55417f901fbb39761d1ab71df25cf1b1b4c58f7a",
+      "size": 1428
+    },
+    {
+      "path": "examples/reference-desktop-build/README.md",
+      "sha256": "1f34148ba26b5e89d76b93ecf40186f7fbb1957fcaa280d8dae0bd0b0e636f55",
+      "size": 2544
+    },
+    {
+      "path": "examples/reference-desktop-build/REBRAND_CHECKLIST.md",
+      "sha256": "ad408528b221ec4f77d966300e8058733651e68a4e3738344456fe24d02b564d",
+      "size": 812
+    },
+    {
+      "path": "examples/reference-desktop-build/SPIKE_REPORT.md",
+      "sha256": "cbbd61eca5f416c213fbf9517f60978e320ba5534f32343b05b04748f1446df4",
+      "size": 1265
+    },
+    {
+      "path": "examples/reference-desktop-build/pilot_desktop_roundtrip.py",
+      "sha256": "1b1e2882644196d1723214b3d7d48d3222adaf70af4034e0f4d37941b4c98b38",
+      "size": 8539
+    },
+    {
       "path": "examples/remote-sensing/STAC_COG_WORKFLOW.md",
       "sha256": "13f66027726ad0a37c5c5a0ac0250e2bd55713b37bce7ab61e586936c4c86694",
       "size": 1449
@@ -2141,8 +2341,8 @@
     },
     {
       "path": "explorer.html",
-      "sha256": "1592d337dd1bfe268374314ec6c6cd9973650009af4a16540efcec78217c49aa",
-      "size": 116350
+      "sha256": "450e187d8190ad01ba50b6a030218249aac417baa6db43da6ab9859dce54b050",
+      "size": 117151
     },
     {
       "path": "fixtures/README.md",
@@ -2186,8 +2386,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "804b7715068c5fa548e4117edeafb24793f2f8ee0f779d08ef2746b26804af12",
-      "size": 186423
+      "sha256": "90412144729ba4e9ac50205737f84a9d480e4de5dda902a4fe5702cb5ddca14f",
+      "size": 187000
     },
     {
       "path": "native_tests/README.md",
@@ -2246,7 +2446,7 @@
     },
     {
       "path": "plugin.json",
-      "sha256": "9684edb3c406d6c742bc6da928c813a2e65e71a7caec2fa7a3084c00426b3e6a",
+      "sha256": "2ff76df807081b18abdf1bc2dc12013bb3b6aa678cf6cc8e985c0da313d7de87",
       "size": 1101
     },
     {
@@ -2360,9 +2560,19 @@
       "size": 5740
     },
     {
+      "path": "references/build-strategy-rubric.md",
+      "sha256": "fea9640d4dd1f1bbd6ab6d700a106ce4c1aed0057b917c23c5c8b4d88b7322ae",
+      "size": 5755
+    },
+    {
       "path": "references/build-vs-reuse-policy.md",
       "sha256": "887ec13cdadf120a4cfd6891bbe004f57b852ee7bc3b1b78a9630a6df888f9f8",
       "size": 3335
+    },
+    {
+      "path": "references/capability-map.json",
+      "sha256": "e3e766b4cd54d53c50deb3ae11047f94dd9775de97ae3bcce61457e0f80b2631",
+      "size": 6388
     },
     {
       "path": "references/cartographic-style-guide.md",
@@ -2375,6 +2585,11 @@
       "size": 18346
     },
     {
+      "path": "references/catalog-schema.md",
+      "sha256": "9ed970d67e1f02da9f441cbb51b86ad6dd75ec3cd774c90a54a167c744389f5f",
+      "size": 3385
+    },
+    {
       "path": "references/desktop-and-web.md",
       "sha256": "e305fa3ee5001631704e03b7034827071716ec16383f9e0612940542b57b7fad",
       "size": 4709
@@ -2383,6 +2598,11 @@
       "path": "references/desktop-application-engineering.md",
       "sha256": "d0cab436eb312ae41826e02350ab15296bf57bef9c98a7f478d292f696f1bca5",
       "size": 13911
+    },
+    {
+      "path": "references/desktop-build-playbook.md",
+      "sha256": "f192eb502a2ffa55db8596e24dbfdbfa085cc8f87f9aaf1db220a553667a971c",
+      "size": 3322
     },
     {
       "path": "references/desktop-gis-technology-directory.md",
@@ -2421,13 +2641,13 @@
     },
     {
       "path": "references/engine-capability-profiles.json",
-      "sha256": "6a685535b63571033b681aeb04b11d48d34bf5e56c684b56780e6b825424efd5",
-      "size": 947346
+      "sha256": "e085afee929ea7fa1121c118437f7cf23fb9c5738244e647ff88cc19939f9988",
+      "size": 1021577
     },
     {
       "path": "references/engine-capability-taxonomy.json",
-      "sha256": "60804c53c8c6d60244349b532a77ec5055be60da05b89a2ef368ae582fc91b56",
-      "size": 6992
+      "sha256": "44b3084885e8bfbf46dcfad11f08d42b854053b7bbf99648286de8c066dde65e",
+      "size": 7244
     },
     {
       "path": "references/engine-comparison-guide.md",
@@ -2478,6 +2698,11 @@
       "path": "references/external-agent-skills-registry.json",
       "sha256": "679b69db7cc248baee5001879d47b3f4e1e5c3afbd64f6ec1bd09f3ac3cdc57f",
       "size": 51088
+    },
+    {
+      "path": "references/fork-extend-playbook.md",
+      "sha256": "584d62db3049775bf46b01609b0617d83e36318ad42400de4a84d46004816499",
+      "size": 3318
     },
     {
       "path": "references/free-first-policy.md",
@@ -2575,6 +2800,11 @@
       "size": 6005
     },
     {
+      "path": "references/gis-skill-index.md",
+      "sha256": "f67987c60673555230fc75c89d69ba764bd19ef1309f4d38c94ccd3db86c3af6",
+      "size": 9038
+    },
+    {
       "path": "references/gis-software-source-registry.md",
       "sha256": "5677f449e08684e6355d2e86f2c062f509bd6ae9e09cf1992b9a8683bc22e2ce",
       "size": 13172
@@ -2608,6 +2838,11 @@
       "path": "references/git-github-lifecycle.md",
       "sha256": "1a7bfeb6a32067604583247669eb32c7a39260b3a7bd024ca57e6c298e91ef58",
       "size": 3279
+    },
+    {
+      "path": "references/glossary.md",
+      "sha256": "83a549d7c09b02ba3b64f23f4e0f7dafd60cf82a8922dc14fe1b814c7c588cd9",
+      "size": 3804
     },
     {
       "path": "references/google-earth-pro-engineering.md",
@@ -2715,6 +2950,11 @@
       "size": 5689
     },
     {
+      "path": "references/orchestration/ownership-matrix.json",
+      "sha256": "a067db1a0c90a12dc914e47e24155d403c1c0e0f8d3b000fc711b2995431254a",
+      "size": 16398
+    },
+    {
       "path": "references/orchestration/skill-activation-matrix.json",
       "sha256": "0c00d72b040b33a2f9c3d16fa522439afc17a81fb499f09ae66cb7e53a815885",
       "size": 6410
@@ -2731,8 +2971,8 @@
     },
     {
       "path": "references/project-catalog.json",
-      "sha256": "03ab38e9d512e5eabcbf4d85a986d332e4ba945317386f69f0e28258ce585bf5",
-      "size": 423319
+      "sha256": "3df8bb819a195a536010bec0e901d975da0c39cdca738520207d44b59b524212",
+      "size": 676315
     },
     {
       "path": "references/project-governance-workflow.md",
@@ -2786,8 +3026,8 @@
     },
     {
       "path": "references/repository-manifest.json",
-      "sha256": "cf617f75a6c4bef31b75a3b17f0b6382f567cb19bd8a3fb7b05e1c14ec649061",
-      "size": 1861
+      "sha256": "4dcd902f66149ecbc0546e8b9866d92a461ca77127408ab43cc558df4aea3b9e",
+      "size": 2087
     },
     {
       "path": "references/repository-orchestration-upstream-sources.md",
@@ -2901,13 +3141,18 @@
     },
     {
       "path": "references/source-fork-and-ui-reuse.md",
-      "sha256": "7a47d5b2f2aa1931fac43ad9d7e50d7de47d1b0e1cbf9d3720f4ee57ce760931",
-      "size": 6637
+      "sha256": "090af5d9570fbc85f69885127b9107009e6acf0f2b803eef3d08d1559e8eabb5",
+      "size": 7451
     },
     {
       "path": "references/source-intake-workflow.md",
       "sha256": "7f7d864681a8c94a967d549d9a72e5f179c1a0400832cb306b4312d5f35aac8a",
       "size": 3245
+    },
+    {
+      "path": "references/stage-activation-matrix.md",
+      "sha256": "a47b801dae4dd63178ed07a21ee724fbb9387c57a37bb8fc21dabfb9ca5f9234",
+      "size": 1755
     },
     {
       "path": "references/system-capabilities-permissions.md",
@@ -3055,6 +3300,11 @@
       "size": 9613
     },
     {
+      "path": "schemas/engine-decision.schema.json",
+      "sha256": "c1a7178cf6a1c426deb3b27af918d2677f38c1e642ae25dbfeb08a26284bfed1",
+      "size": 3510
+    },
+    {
       "path": "schemas/engine-selection-report.schema.json",
       "sha256": "dfddd584bd1e56c060e068e728bf43485572041ab4d554ffd4b65067486803a0",
       "size": 2138
@@ -3076,8 +3326,8 @@
     },
     {
       "path": "scripts/audit_skill_graph.py",
-      "sha256": "ffb2e65bd14901468186107ddf8b53856bf7fc952c9bb5c582ae3f1fb884d856",
-      "size": 4878
+      "sha256": "7cf5bfddec54e5b24befccb5d4fdf9c7781935096afc98f5da21d8f733f14edf",
+      "size": 8570
     },
     {
       "path": "scripts/benchmark_gis_examples.py",
@@ -3086,13 +3336,13 @@
     },
     {
       "path": "scripts/build_manifest.py",
-      "sha256": "6a9dd97b31f8640a12d7507981e67f1b1576bce3e9d264458354a388600b844f",
-      "size": 4810
+      "sha256": "014315ad49926da65b75b23203a62ba57afbd583c0f3379e6c3c5f9318f00af7",
+      "size": 8006
     },
     {
       "path": "scripts/build_skill_bundle.py",
-      "sha256": "f8be1b566c1c8a61e40468e17f2b8382fcad36cec951c7126c6bd9b563baa0cf",
-      "size": 23833
+      "sha256": "8c4a197f8ad5d0b8862df9fe61e89066090e6d7cf0bd4206eb45ae582adaf598",
+      "size": 24137
     },
     {
       "path": "scripts/check_arcgis_python_env.py",
@@ -3100,9 +3350,19 @@
       "size": 3561
     },
     {
+      "path": "scripts/check_engine_decision.py",
+      "sha256": "3439661ebc70b636e7fd55d43d7f5a5c373ae176b81831837875d2f7218f02af",
+      "size": 9754
+    },
+    {
+      "path": "scripts/check_phase_gate.py",
+      "sha256": "c8c601ceb0742ef14f99afd60fc0f4f8a0e8e57d4dffb441d6fb68986c3fdd41",
+      "size": 6411
+    },
+    {
       "path": "scripts/compare_engines.py",
-      "sha256": "5266e2f686599169ef759d05b55d4bdcb5f0920cc751c8235f5fd2f733df47f0",
-      "size": 16072
+      "sha256": "0f073c3d0abe64b48540d82aad003c16148391ca3fed8704134d4a6151c09203",
+      "size": 17402
     },
     {
       "path": "scripts/contextual_routing.py",
@@ -3121,8 +3381,8 @@
     },
     {
       "path": "scripts/discover_engines.py",
-      "sha256": "b9f4437ac56ad719165127a5b6b1a72d69c3df44837cb5db8a76285fa7d808b9",
-      "size": 14641
+      "sha256": "de263e1fd89d6d1f1f6d0b5c7d9245773d3aeb0a90eab68405b12f6e8d49bdf1",
+      "size": 15829
     },
     {
       "path": "scripts/engine_repo_metadata.py",
@@ -3156,18 +3416,18 @@
     },
     {
       "path": "scripts/gis_ui_command_audit.py",
-      "sha256": "9b309f81ed91540aa1ec2c1f9e95d7aa5d1496da57e7b6e922d5ff7b772bce98",
-      "size": 10640
+      "sha256": "ec9d17b249b98d57d5f4886f905f49bdbdaca2282c078b14e3864c1242600576",
+      "size": 10730
     },
     {
       "path": "scripts/intent_router.py",
-      "sha256": "d47db74465afe37e93f066695422edfdc1c29a240eecd9fe58f366006615b913",
-      "size": 48472
+      "sha256": "9dc1957c2267f974d1c06224d6291cf729df97093ce102608c6890e0484418ac",
+      "size": 48796
     },
     {
       "path": "scripts/inventory_ui_actions.py",
-      "sha256": "5cf39157300b7ec30eb0dd784992d493f0e41c87967cc2d239d6e8fecfae2530",
-      "size": 7540
+      "sha256": "e7a847872c4b3d98a8fee0fc0ea41dcea3e810a0d6a91f7d345cd47e64ce531a",
+      "size": 7565
     },
     {
       "path": "scripts/mcp_tool_router.py",
@@ -3191,28 +3451,38 @@
     },
     {
       "path": "scripts/project_governance.py",
-      "sha256": "2d091a3eb2389e3af572f0c6a7f57618a9747f2029f35e345b9b2bb48cc45b55",
-      "size": 39662
+      "sha256": "631f07f58d2cbd366fa6b14874413b29b13d4b80d8c1546bf319c3d2323c0a85",
+      "size": 40159
     },
     {
       "path": "scripts/project_readiness.py",
-      "sha256": "4537848a1288659dfda67251136fc531dedec6bc4b57b29abbb2874f412ce56d",
-      "size": 25596
+      "sha256": "a802b4c2da57047a17ad49c50266303d56efbc880d69bde3cf3b1b2689b7611a",
+      "size": 25775
     },
     {
       "path": "scripts/project_structure.py",
-      "sha256": "b4b37ec8d27da801da3ff5867d3a1fa428440deacd81c7ac013fed17f152926a",
-      "size": 14237
+      "sha256": "bd79ed72e0df35baeb85683887da2ac387724fba738499cff3467a6a656d7854",
+      "size": 15047
     },
     {
       "path": "scripts/recommend_stack.py",
-      "sha256": "6c4f6f8735b8717f77493b296977cedbdc7d575a1c4330c4dc83499a3602cc6d",
-      "size": 18540
+      "sha256": "fa32c9bcbc9c612c46b998b24ed1ff8b8258a90b83560d9136e4fe5807af07c6",
+      "size": 21193
     },
     {
       "path": "scripts/render_trial_dashboard.py",
       "sha256": "9859812e9581ad1e5daf9a9481c6ce8ab50f1ff81b8365dd960b7c04fbb05b50",
       "size": 3707
+    },
+    {
+      "path": "scripts/run_3000_scenarios.py",
+      "sha256": "fc9a41933a79a8c2c6f83c8aa8a14efc658558c6415333370c251b364e2621bd",
+      "size": 47024
+    },
+    {
+      "path": "scripts/safe_xml.py",
+      "sha256": "79be1835a47f7ba28e8c9b7621e8d603ea0bb140dca7fd471b67f0cb8319b4bf",
+      "size": 1849
     },
     {
       "path": "scripts/search_api_catalog.py",
@@ -3235,9 +3505,19 @@
       "size": 5954
     },
     {
+      "path": "scripts/skill_gap_check.py",
+      "sha256": "4bd2005caf9cb1dd35fcdf25642a5d5390305df80d2c2ce03c67bc15b4cb614c",
+      "size": 12652
+    },
+    {
       "path": "scripts/skill_intake.py",
       "sha256": "26f690a9b6385bc8874b207555c36c789e19647c0952945ab772fa73f813490a",
       "size": 8698
+    },
+    {
+      "path": "scripts/skill_preflight.py",
+      "sha256": "c130f491b6d1ecef08baf033a5eb92cdce90b8b0d979540011da1dd7f69019cb",
+      "size": 18568
     },
     {
       "path": "scripts/skill_readiness.py",
@@ -3286,8 +3566,8 @@
     },
     {
       "path": "scripts/validate_engine_profiles.py",
-      "sha256": "d1ef72a25209133f1f49dd674f94115658d024e0b3f2526d7c7c82a0193f512f",
-      "size": 9300
+      "sha256": "38ec614f30bf73fa0c1cf6c8cb9dc5c85a3084d06d3c29c397514becc72cf9e9",
+      "size": 12470
     },
     {
       "path": "scripts/validate_evidence.py",
@@ -3306,8 +3586,8 @@
     },
     {
       "path": "scripts/validate_skill_pack.py",
-      "sha256": "1fa5d707b3a7841a70de590719a7b9cf722afcf29c0a1513f3b1c1966992529d",
-      "size": 7217
+      "sha256": "c94df84f3f4f4665fea62f5cb7ff7785c028716d46f254d9bbf995464c15313f",
+      "size": 10974
     },
     {
       "path": "scripts/verify_completion.py",
@@ -3331,8 +3611,8 @@
     },
     {
       "path": "skills/arcgis-toolbox-engineering/SKILL.md",
-      "sha256": "eea7a936c8537123359296b997881e879ad3766e0b700d30de66aa47e4c77c5c",
-      "size": 7490
+      "sha256": "80cd37a3031783aa82ff9b02d86898bf4d4aa9246af55932872ac32c8a98eefd",
+      "size": 8097
     },
     {
       "path": "skills/automated-geospatial-research/SKILL.md",
@@ -3341,8 +3621,8 @@
     },
     {
       "path": "skills/clean-room-reference-implementation/SKILL.md",
-      "sha256": "3d857f93756022db81c849b47cd93043df0d37f99485fe9788f8d938937f4835",
-      "size": 5097
+      "sha256": "7533bb067ea334cbfd6fc4d8c00cc4df0a33b9381226b13dbc0bd6abec787460",
+      "size": 7107
     },
     {
       "path": "skills/completion-evidence/SKILL.md",
@@ -3361,8 +3641,8 @@
     },
     {
       "path": "skills/geospatial-api-integration/SKILL.md",
-      "sha256": "edf4c4dbdc1546b53cdbd5833c1ddd0abd64d589e7cf9fb800b67e62b0114e95",
-      "size": 8312
+      "sha256": "75fb385ac38464bc93096bd2d2530ad07eb90f1e9d46ef42acf61fdaa1f4ad6d",
+      "size": 8773
     },
     {
       "path": "skills/geospatial-data-catalogs/SKILL.md",
@@ -3371,8 +3651,8 @@
     },
     {
       "path": "skills/geospatial-data-discovery/SKILL.md",
-      "sha256": "1ea9530c3319917aa17bd3065869cb8aa604dd5f8a1c668bc596b405f865c65a",
-      "size": 5773
+      "sha256": "d27d0765e39e93ea8419d1140a9ce5c64c4d739f64dfd85f5107e49614aa723a",
+      "size": 5706
     },
     {
       "path": "skills/geospatial-data-processing/SKILL.md",
@@ -3381,8 +3661,8 @@
     },
     {
       "path": "skills/geospatial-engine-selection/SKILL.md",
-      "sha256": "a156d692a5464a956f85bd8c61998a076a3e81629e5f70df1222eea96058ad43",
-      "size": 6194
+      "sha256": "0826b1d63d870a5a228ac391981c52d0fe7edaf17016d85c9ba2338aa7e3ab62",
+      "size": 5943
     },
     {
       "path": "skills/geospatial-web-mapping/SKILL.md",
@@ -3401,8 +3681,8 @@
     },
     {
       "path": "skills/gis-code-discovery/SKILL.md",
-      "sha256": "c4beb59c434335f0a14cd246b364a63c47dce1af26f4f27a83c0ec01f8150166",
-      "size": 6797
+      "sha256": "ab255d767324e24a86755b8251746032accdc410129c345075c3fa047108bc65",
+      "size": 7014
     },
     {
       "path": "skills/gis-code-discovery/agents/README.md",
@@ -3431,23 +3711,18 @@
     },
     {
       "path": "skills/gis-desktop-application-development/SKILL.md",
-      "sha256": "ed801f2b3c4c987720bf34dfade2265bdd534553938dbbde26d36cdb54948193",
-      "size": 28700
+      "sha256": "bca49f9d5fce23e0bef02e25d2f38f3c66f4095a80ce3b6d01655c7fc938ab98",
+      "size": 4147
     },
     {
       "path": "skills/gis-desktop-e2e-testing/SKILL.md",
-      "sha256": "e9ecbf77bd2eccfa71ce70b3154ba6daec4776b55fe604b21a836fd6df0f788a",
-      "size": 4674
-    },
-    {
-      "path": "skills/gis-development/LEGACY_FULL_SKILL.md",
-      "sha256": "0297e4f2c5b488f7eaf5a018dbe80bd220b199e9c1dd58e060c5cedcaa15636c",
-      "size": 16105
+      "sha256": "aad4a72bb993f36883c1426d34b8b66ed0fb8d76e4ea78e7d80db9558bb60b01",
+      "size": 5170
     },
     {
       "path": "skills/gis-development/SKILL.md",
-      "sha256": "1d5802cb0d2367ee84cf7f92a1537fd7a776e8b0b6db3508055bbe42761bc1f4",
-      "size": 5380
+      "sha256": "576df2daecb99f3c5688cd5372f2e2deb085b517ffc64c3b8f6adb178c009cd2",
+      "size": 5268
     },
     {
       "path": "skills/gis-device-context/SKILL.md",
@@ -3461,13 +3736,13 @@
     },
     {
       "path": "skills/gis-mobile-application-development/SKILL.md",
-      "sha256": "6586ccb7784c54a279ccd1d70c29528f77d59d8ec90019dbcee44f002738e148",
-      "size": 8918
+      "sha256": "aef0d678dba44e0013d2049f242f31b52f84a15bdd9f8edbb21e7cede6345854",
+      "size": 9446
     },
     {
       "path": "skills/gis-security-guardian/SKILL.md",
-      "sha256": "efe6fd4c9ad56ccbb8b7e6812009411885fb7307ac6d5fc1ffa39da5fe4a4842",
-      "size": 8456
+      "sha256": "dec63267819beb4333e15c105cb1dd304d936c60c3c17e2535806ff16784bb6c",
+      "size": 9077
     },
     {
       "path": "skills/gis-ui-command-audit/SKILL.md",
@@ -3481,18 +3756,18 @@
     },
     {
       "path": "skills/git-github-repository-engineering/SKILL.md",
-      "sha256": "e3348cb83941a682195ef550e999e92de268adbea2de8b8a35e23624f700554f",
-      "size": 2228
+      "sha256": "a9e1ca3d677218c94944beaacd2731806abdcbc165a1285bc461919eaba907e0",
+      "size": 2308
     },
     {
       "path": "skills/global-mapper-development/SKILL.md",
-      "sha256": "692634e7dff9f8e8b7626d87714416bae4c68515b4ff06f827d86b3e8db7af52",
-      "size": 5320
+      "sha256": "2d7bbd502d2e38b815f585f549449d360707f9124080fea96bc1a97ffe678e74",
+      "size": 5803
     },
     {
       "path": "skills/kml-kmz-engineering/SKILL.md",
-      "sha256": "73f137877addbe1b47945ab9328ee542e306229700783ad42cbbb5420761f6b6",
-      "size": 18046
+      "sha256": "de418db83559efa5015f691405b50496477d75b0bb26c3b7d79669495a93625e",
+      "size": 18059
     },
     {
       "path": "skills/mcp-integration-and-tool-orchestration/SKILL.md",
@@ -3506,18 +3781,18 @@
     },
     {
       "path": "skills/prompt-intent-orchestrator/SKILL.md",
-      "sha256": "e9758c1a65618562d40f7ac19f5dc36656ef0ef9b74e3c533e67f17b5692d5da",
-      "size": 13066
+      "sha256": "a0abfd723faa46891b8bf1c7c9c7f3341a3a81b4613b6f3faf7e6594ed9074ce",
+      "size": 13616
     },
     {
       "path": "skills/qgis-engine-integration/SKILL.md",
-      "sha256": "24710042fd1af6e6b4da840a8abebe4639b17bee8da5867b269654106252cb72",
-      "size": 7598
+      "sha256": "3c93d965491dda8d62bad857daac3a7e93db2f034aecaad39f78b6edc6c7270c",
+      "size": 8125
     },
     {
       "path": "skills/qgis-plugin-development/SKILL.md",
-      "sha256": "aa8d955ab2489687e5532d06d0f934368decb0df3db940b6697219b310f45307",
-      "size": 3139
+      "sha256": "79f581666420e0817938ab0dd69b901cfd85194e3d6983b3591c32e4e4a6eaf0",
+      "size": 3603
     },
     {
       "path": "skills/remote-sensing-pipelines/SKILL.md",
@@ -3546,8 +3821,8 @@
     },
     {
       "path": "skills/visual-asset-discovery-integration/SKILL.md",
-      "sha256": "b0f5a8c3f859b62fec6bc690c9847f04a503873064a992580c94e4c5c3836566",
-      "size": 7585
+      "sha256": "f4df8c0042dcc735f929e3540f33644eecc535d2b5b124eb0c2988af39b55807",
+      "size": 7598
     },
     {
       "path": "skills/visual-asset-discovery-integration/agents/README.md",
@@ -3580,9 +3855,29 @@
       "size": 1605
     },
     {
+      "path": "templates/ENGINE_DECISION.example.md",
+      "sha256": "6b2a10059c8b357cbab72cbc3cbc69716ce40b016e01ba9b632aca714b9399ad",
+      "size": 2030
+    },
+    {
+      "path": "templates/ENGINE_DECISION.template.md",
+      "sha256": "b2df392dbf9469c10b6fbb709c07e76793698b767d885ede49226124eea9a559",
+      "size": 1479
+    },
+    {
       "path": "templates/ENGINE_EVALUATION_REPORT.md",
       "sha256": "715ed9e7f5f6f1773479ab8ff39da17cdc3e3f4045558b9ae159deda7f5709bc",
       "size": 1504
+    },
+    {
+      "path": "templates/FORK_CHARTER.example.md",
+      "sha256": "609ad013576543aca80bffdc80014475669793787423673190321d0ed30bd7c0",
+      "size": 2021
+    },
+    {
+      "path": "templates/FORK_CHARTER.template.md",
+      "sha256": "31d782402d0ea44345a4a564a4b22613cb01607bcc00be4a9dc4becca773cb93",
+      "size": 1556
     },
     {
       "path": "templates/GIS_ACCEPTANCE_REPORT.md",
@@ -3590,14 +3885,44 @@
       "size": 1096
     },
     {
+      "path": "templates/REBRAND_CHECKLIST.example.md",
+      "sha256": "efb7ff5651c9f0fa677ff3dca814e8f3ffba63e7cc4fc0954e79e76336836b8f",
+      "size": 1218
+    },
+    {
+      "path": "templates/REBRAND_CHECKLIST.template.md",
+      "sha256": "f2b69e9a35f98105c4b2fe16ee2573b4e0be36d5b90a9d3264eac19b59a421ea",
+      "size": 1547
+    },
+    {
       "path": "templates/REFERENCE_UI_COMMAND_MAPPING.md",
       "sha256": "63e3ad3f2e2509e24bc7df127a6ba1b0ec66a5cd74ac6d106eb8ea5327ab0dc4",
       "size": 1528
     },
     {
+      "path": "templates/SKILL_GAP.example.md",
+      "sha256": "7381af07a2814d9132b0f3cded4fe20aee91ad8dd1f7b16b3d5628e7aa9f3616",
+      "size": 1587
+    },
+    {
+      "path": "templates/SKILL_GAP.template.md",
+      "sha256": "10f0d22c7fe8132286e58e9f983a8304b36de1805852b003a8462cf86028c482",
+      "size": 1145
+    },
+    {
       "path": "templates/SOURCE_FORK_FEATURE_INVENTORY.md",
       "sha256": "72b3f445354950148d1ee7f039dd18f12018a7144b95c20c369c420e21d8a454",
       "size": 1747
+    },
+    {
+      "path": "templates/SPIKE_REPORT.example.md",
+      "sha256": "feab724b28d45ea8a98a9786dffdbb0568a64ff1b09236041fbb3213b209983d",
+      "size": 1214
+    },
+    {
+      "path": "templates/SPIKE_REPORT.template.md",
+      "sha256": "6e046c07342345f5e9298c3069942e333dcd01bd6f6f4f121c74a1a6511bc310",
+      "size": 856
     },
     {
       "path": "templates/TECHNOLOGY_SELECTION_REPORT.md",
@@ -3650,6 +3975,11 @@
       "size": 14148
     },
     {
+      "path": "tests/scenario_registry.json",
+      "sha256": "e1c5f8c5608ab95cc5450a564fa8cab812cd5b5f43537b926fa1ac5506f5b5df",
+      "size": 1386822
+    },
+    {
       "path": "tests/shared-gis-fixtures/expected-shared-contracts.json",
       "sha256": "50e4d24ff057984366cc83384c098c72ff3d079742ddeb863f90b6c6c2c365d7",
       "size": 2383
@@ -3700,9 +4030,19 @@
       "size": 3058
     },
     {
+      "path": "tests/test_catalog_p05.py",
+      "sha256": "5032572e5df49572e18be3b9fa60f6ab818db674029cb5593e7391d7279b015d",
+      "size": 3797
+    },
+    {
       "path": "tests/test_catalog_validator_failures.py",
       "sha256": "c780a01326cc5dc7a1d00099965f208c325d67d250c72df483c71baf910266bc",
       "size": 4560
+    },
+    {
+      "path": "tests/test_clean_install.py",
+      "sha256": "1c9637534315c1a6e98158447cae4376e923d2ee3e04e79a9e11acd748d70610",
+      "size": 8603
     },
     {
       "path": "tests/test_clean_room_reference_skill.py",
@@ -3740,6 +4080,11 @@
       "size": 2195
     },
     {
+      "path": "tests/test_domain_quality_p08.py",
+      "sha256": "9790951c5cd608a0fc20bfab7140ca5343b5d8508c4d52eff280f0a85d86bbe9",
+      "size": 3918
+    },
+    {
       "path": "tests/test_doneproof.py",
       "sha256": "67b02dffc540067567a0e9753e78b1692c0396d08268849dc8d9809d7e734145",
       "size": 4097
@@ -3758,6 +4103,11 @@
       "path": "tests/test_engine_compatibility.py",
       "sha256": "64ffb9134a6fee0dbb9bc88e09556a10eee9385ccd92bbabd5b17624d0c0d1e3",
       "size": 4093
+    },
+    {
+      "path": "tests/test_engine_decision.py",
+      "sha256": "0a5d006b752af70573bbcd348630a1e0756d3385319a6f548c9f13bbc47ef2ac",
+      "size": 8585
     },
     {
       "path": "tests/test_engine_profiles.py",
@@ -3788,6 +4138,11 @@
       "path": "tests/test_evidence_tiers.py",
       "sha256": "63957c563ab579007b5a81f18ac7a43998bb2878ddcefbfe6ccbc24608fe3703",
       "size": 1759
+    },
+    {
+      "path": "tests/test_fork_and_clean_room_p06.py",
+      "sha256": "e2f0a6b83d3eae34c47d9ffa46c38d18cd5f22eaddc9f8ed64c30060ce45c7ff",
+      "size": 2209
     },
     {
       "path": "tests/test_free_first_presentation.py",
@@ -3821,8 +4176,8 @@
     },
     {
       "path": "tests/test_gis_software_source_registry.py",
-      "sha256": "be18b027b373ab8e543468ba266ccc64e0d36bf0f855cc10f6804c9b3b22bef4",
-      "size": 4946
+      "sha256": "4f596553ba16438da2defae8377876e8338442212cac9834d5391582374fc1d5",
+      "size": 5192
     },
     {
       "path": "tests/test_gis_ui_quality_four_skills.py",
@@ -3836,8 +4191,8 @@
     },
     {
       "path": "tests/test_git_repository_delivery.py",
-      "sha256": "effac358a8dc5d1384e815ec085c8a3b71e8d910cfe3892d6f9b55da076bd40d",
-      "size": 3483
+      "sha256": "bed17382cc3a85ae629692feb7260577875e915cdca92a946a73af2f1d780fca",
+      "size": 3561
     },
     {
       "path": "tests/test_global_mapper_references.py",
@@ -3866,8 +4221,8 @@
     },
     {
       "path": "tests/test_how_to_use.py",
-      "sha256": "a9577fc21892c5d35ec27d86d102b43886df00ba1da0800a2efcddd3bf0f179c",
-      "size": 2960
+      "sha256": "aca163a40a3dcc92d7f246c04a48156473651acc811c13ad0426ba4f3c58b49f",
+      "size": 3083
     },
     {
       "path": "tests/test_icon_manager.py",
@@ -3961,8 +4316,18 @@
     },
     {
       "path": "tests/test_p10_comprehensive_matrix.py",
-      "sha256": "682fad22a6f3d384b4b7b57ecb4d374adc631e8eeffdf19975addbf67cde6b2f",
-      "size": 15824
+      "sha256": "4666c2edbae49c4e228a208cdea4128ab441a05798b36bb9a5fa092fee94bef8",
+      "size": 15935
+    },
+    {
+      "path": "tests/test_p12_reference_desktop_pilot.py",
+      "sha256": "3b3f2647e2f04c7d20c9a4ab16916410f3799baf3bf0aa1ad726ee272a311fd9",
+      "size": 2818
+    },
+    {
+      "path": "tests/test_phase_gates.py",
+      "sha256": "cbe4bdf5971eb225450f11f8aa32f7b22dbd8b5806e5a5cb966007eb3d751dac",
+      "size": 4743
     },
     {
       "path": "tests/test_plugin_lifecycle.py",
@@ -4025,6 +4390,16 @@
       "size": 2827
     },
     {
+      "path": "tests/test_router_lint.py",
+      "sha256": "bb969bcbfe20d4bd8071c42d34302afa23c9c046aba3ff4357c1d032dc80f3a5",
+      "size": 3557
+    },
+    {
+      "path": "tests/test_scenario_matrix_3000.py",
+      "sha256": "c0a33983046b5b6dfe14540154a89bc39596e47f14112872ef919d51c802cd5a",
+      "size": 932
+    },
+    {
       "path": "tests/test_security_guardian.py",
       "sha256": "a1902735dfd00e0ae3c14b287b8f1035fb0bff94b2297ead300da16576e9ac01",
       "size": 6734
@@ -4060,9 +4435,19 @@
       "size": 3710
     },
     {
+      "path": "tests/test_skill_gap_check.py",
+      "sha256": "5aaa877b8dbb3aa330932ec705cf59961e6d9ae86af57188b60dcea4eee49483",
+      "size": 3337
+    },
+    {
       "path": "tests/test_skill_intake.py",
       "sha256": "a0795086afcb66d8c4f964fca4121bc8779297b803ac58a9a746ba92ac13b9d9",
       "size": 4209
+    },
+    {
+      "path": "tests/test_skill_ownership_graph.py",
+      "sha256": "229a4ba51a79bbac22dd921929d5c7b5219948566dc271bd75b1043eabee1659",
+      "size": 3358
     },
     {
       "path": "tests/test_skill_pack.py",
@@ -4148,7 +4533,7 @@
   "inventory": {
     "api_count": 53,
     "data_repository_count": 26,
-    "documentation_version": "0.4.0",
+    "documentation_version": "0.5.0",
     "reference_count": 464,
     "skill_count": 41,
     "skill_ids": [
@@ -4197,7 +4582,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "4b2529157c438bd7e420ac6f2a3ca988a9f0ca2f",
+  "source_commit": "6ecaecf7d18ed461c9fc81f54e26d05a1b775a02",
   "source_roots": [
     ".github",
     "assets",

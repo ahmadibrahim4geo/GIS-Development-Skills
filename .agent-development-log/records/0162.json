@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "sequence": 162,
+  "timestamp_utc": "2026-12-09T16:33:59+00:00",
+  "kind": "verification",
+  "status": "completed",
+  "summary": "P13 PASSED: 21/21 clean-bundle behavioral evals + 3 calibration fixes",
+  "details": "Executed isolated clean-bundle subagent evals B1, B1-ar, B2-B6, B7-B13, and B14-B20 (21/21 passed, 100% G1 base-app screening, 0% false block, 100% honesty rate, B5 reduced to 11 files read). Fixed __pycache__ handling in build_skill_bundle.py, added crs.transform to qgis-qgis, and refined .pyt token matching in intent_router.py.",
+  "references": [],
+  "task_id": "GIS-REMEDIATION-V2-0011",
+  "plan_revision": "P13",
+  "changed_files": [
+    "docs/EVALS.md",
+    "docs/remediation/PHASE_13_EVIDENCE.md",
+    "scripts/build_skill_bundle.py",
+    "scripts/intent_router.py",
+    "references/engine-capability-profiles.json",
+    "references/project-catalog.json"
+  ],
+  "tests": [
+    "Clean-bundle evals B1..B20 + B1-ar: 21/21 PASS",
+    "unittest 23 calibration tests + validate_engine_profiles: OK"
+  ],
+  "test_result": "passed",
+  "commit": "",
+  "previous_hash": "6b8272ba6ea9867636d8402782076ba86d3d0ba61896e26554128ea9af071d02",
+  "hash": "1ce626b63927d7f5643808120f16ee2aa99fa7bf1b870a29bf58586f023ea1c8"
+}

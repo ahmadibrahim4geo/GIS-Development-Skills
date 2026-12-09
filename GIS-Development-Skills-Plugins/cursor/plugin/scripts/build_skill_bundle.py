@@ -199,8 +199,12 @@ Use [the bilingual How to Use guide](docs/HOW_TO_USE.md) and
 
 def source_commit(root: Path = ROOT) -> str:
     try:
+        from scripts.project_structure import resolve_git_executable
+    except ImportError:
+        from project_structure import resolve_git_executable
+    try:
         result = subprocess.run(
-            ["git", "rev-parse", "HEAD"],
+            [resolve_git_executable(), "rev-parse", "HEAD"],
             cwd=root,
             check=True,
             capture_output=True,
@@ -415,7 +419,10 @@ def audit_directory(bundle_root: Path) -> dict:
     actual = {
         path.relative_to(bundle_root).as_posix(): path
         for path in bundle_root.rglob("*")
-        if path.is_file() and path.name != "bundle-manifest.json"
+        if path.is_file()
+        and path.name != "bundle-manifest.json"
+        and "__pycache__" not in path.relative_to(bundle_root).parts
+        and path.suffix.casefold() != ".pyc"
     }
     missing_files = sorted(set(expected) - set(actual))
     unexpected_files = sorted(set(actual) - set(expected))

@@ -4,57 +4,51 @@ description: Route GIS tasks to ArcGIS, QGIS, raster, remote sensing, KML, deskt
 license: MIT
 ---
 
-# GIS Development — Agent Router
+# GIS Development — Core Router
 
-**Core:** [Free-first](../../references/free-first-policy.md) · [DEM](../../examples/terrain-slope/README.md) · [STAC](../../examples/stac-offline/README.md) · [Contract](../../references/repository-wide-skill-orchestration.md) · [Intent](../prompt-intent-orchestrator/SKILL.md) · [Route tree](../../references/agent-decision-tree.md) · [Effort](../../references/portable-execution-guidance.md) · [UI.js](../../references/ui-engine-architecture-contract.md) (rendering != analysis).
+See [Index](../../references/gis-skill-index.md) and [Glossary](../../references/glossary.md) (`UI.js`, `AAREF`, `DoneProof`, `T0–T4`). Do **not** batch-load unrelated references on simple tasks.
 
-## Choose specialists
+## Core Rules (Max 5)
 
-| Task | Read first |
+1. **Preflight:** Run `python scripts/skill_preflight.py .`; stop loudly on `UNSUPPORTED_PARTIAL`.
+2. **Reuse & Honesty:** Inspect existing repo/project files first; keep inputs intact; mark absent native runs **`NOT RUN`**.
+3. **Depth (`L0–L5`):** Skip plan ceremony on trivial `L0`/`L1` queries; run full pipeline on `L2–L5`.
+4. **Strategy Gate (`G1`):** On `L3+` new apps, forks, or desktop builds, load [Selection](../geospatial-engine-selection/SKILL.md) **before** picking UI shells — weigh OSS Base Apps vs Engine Libraries.
+5. **Single Owner & Triggers:** Pick `1` primary specialist; trigger [Security](../gis-security-guardian/SKILL.md) and [DoneProof](../completion-evidence/SKILL.md) on risk events (untrusted input, installs, packaging, release).
+
+## Pipeline (`P-A..P-H`):
+Preflight (`skill_preflight.py`, `toolchain_discovery.py`) -> Intent ([Intent](../prompt-intent-orchestrator/SKILL.md), `L2+`) -> Existing Reuse -> Strategy Gate `G1` ([Selection](../geospatial-engine-selection/SKILL.md)) -> Approval `G2` (once per scope) -> Execute **1** owner -> Verify `G3` (`T0–T4`, [Security](../gis-security-guardian/SKILL.md), [DoneProof](../completion-evidence/SKILL.md)) -> [Journal](../agent-development-journal/SKILL.md).
+
+## On-Demand Specialists (Load Matched Owner Only)
+
+| Task / Intent | Owner (load only on match) |
 | --- | --- |
-| ArcMap 10.x | [Toolbox](../arcgis-toolbox-engineering/SKILL.md) · [Legacy](../../references/arcmap-legacy.md) |
-| ArcPy / PYT | [Toolbox](../arcgis-toolbox-engineering/SKILL.md) |
-| ArcGIS Pro SDK / C# | [Pro](../../references/arcgis-pro.md) · [Code](../gis-code-discovery/SKILL.md) |
-| Global Mapper | [Global Mapper](../global-mapper-development/SKILL.md) |
-| QGIS plugin / algorithm | [Plugin](../qgis-plugin-development/SKILL.md) |
-| Engines, forks, stacks | [Selection](../geospatial-engine-selection/SKILL.md) |
-| QGIS engine | [Engine](../qgis-engine-integration/SKILL.md) |
-| PostGIS / SpatiaLite | [Spatial DB](../spatial-databases/SKILL.md) |
-| Raster / vector / GDAL | [Data Proc](../geospatial-data-processing/SKILL.md) |
-| Remote sensing | [Pipelines](../remote-sensing-pipelines/SKILL.md) |
-| 6-domain science (AreaGIS) | [Research](../automated-geospatial-research/SKILL.md) |
-| Web 2D/3D, MapLibre, Cesium | [Web GIS](../geospatial-web-mapping/SKILL.md) |
-| Web UI, SEO, ANIM, Impeccable #1 | [Web Design](../web-design-development/SKILL.md) |
-| Git, PRs, SemVer, GitHub | [Git/GitHub](../git-github-repository-engineering/SKILL.md) |
-| HTML / browser UI | [Modern Web](../modern-web-guidance/SKILL.md) + UI/UX Pro Max |
-| Standalone CAD/GIS | [Desktop](../gis-desktop-application-development/SKILL.md) |
-| Clean-room reference parity | [Clean-Room](../clean-room-reference-implementation/SKILL.md) |
-| Android/iOS, GNSS, offline | [Mobile](../gis-mobile-application-development/SKILL.md) |
-| Commands / dead controls | [Cmd Audit](../gis-ui-command-audit/SKILL.md) |
-| Windows UI / WebView2 / MSI | [Desktop E2E](../gis-desktop-e2e-testing/SKILL.md) |
-| Provenance / missing layers | [Data Flow](../gis-data-flow-diagnostics/SKILL.md) |
-| Images, logos, icons | [Visual Assets](../visual-asset-discovery-integration/SKILL.md) |
-| SDK snippets / examples | [Code Discovery](../gis-code-discovery/SKILL.md) |
-| Architecture fitness, TDD, Humanizer | [SWE/Arch](../software-engineering-and-architecture/SKILL.md) |
-| UI/UX, keyboard, a11y | [UI/UX](../gis-ui-ux-design-testing/SKILL.md) |
-| External data discovery | [Discovery](../geospatial-data-discovery/SKILL.md) |
-| Directories / STAC | [Catalogs](../geospatial-data-catalogs/SKILL.md) |
-| GIS AI agents | [Agents](../geospatial-ai-agents/SKILL.md) |
-| Architecture diagrams | [Arch Viz](../gis-architecture-visualization/SKILL.md) (cond.) |
-| MCP / native tool fallback | [MCP](../mcp-integration-and-tool-orchestration/SKILL.md) |
-| DEM, hydrology, LiDAR | [Terrain](../terrain-hydrology-lidar/SKILL.md) |
-| Security, untrusted inputs | [Security](../gis-security-guardian/SKILL.md) (all tasks) |
-| GIS HTTP APIs | [API](../geospatial-api-integration/SKILL.md) |
-| Geocoding | [API](../geospatial-api-integration/SKILL.md) · [Providers](../../references/geocoding-place-search.md) |
-| Gazetteer / labels | [Gazetteer](../../references/world-gazetteer-reference-layer.md) |
-| WKID / CRS / vertical datum | [CRS](../coordinate-reference-systems/SKILL.md) |
-| Symbology / map layout | [Cartography](../gis-cartography-symbology/SKILL.md) |
-| OS permissions, sensors | [Permissions](../system-capabilities-and-permissions/SKILL.md) |
-| Device time / GPS / sun | [Device Context](../gis-device-context/SKILL.md) |
+| Engines, forks, stacks (`G1`) | [Selection](../geospatial-engine-selection/SKILL.md) |
+| Desktop CAD/GIS (`G1` first) | [Desktop](../gis-desktop-application-development/SKILL.md) |
+| Clean-room UI parity | [Clean-Room](../clean-room-reference-implementation/SKILL.md) |
+| QGIS engine / source fork | [QGIS Engine](../qgis-engine-integration/SKILL.md) |
+| QGIS plugin / Processing | [Plugin](../qgis-plugin-development/SKILL.md) |
+| ArcGIS Pro `.pyt` / ArcMap | [ArcGIS](../arcgis-toolbox-engineering/SKILL.md) |
+| Global Mapper `.gms` / SDK | [Global Mapper](../global-mapper-development/SKILL.md) |
+| Web 2D/3D (`MapLibre`/`Cesium`) | [Web GIS](../geospatial-web-mapping/SKILL.md) |
+| HTML UI / Websites (`Impeccable #1`) | [Modern Web](../modern-web-guidance/SKILL.md) · [Web Design](../web-design-development/SKILL.md) |
+| Mobile Android/iOS, GNSS | [Mobile](../gis-mobile-application-development/SKILL.md) |
 | KML/KMZ, Earth, Wayback | [KML](../kml-kmz-engineering/SKILL.md) · [Earth](../../references/google-earth-pro-engineering.md) · [Timeline](../../references/historical-imagery-timeline.md) |
+| GDAL/GeoPandas vector/raster | [Data Proc](../geospatial-data-processing/SKILL.md) |
+| WKID / CRS / vertical datum | [CRS](../coordinate-reference-systems/SKILL.md) |
+| STAC, COG, RS / 6-domain sci | [Pipelines](../remote-sensing-pipelines/SKILL.md) · [Research](../automated-geospatial-research/SKILL.md) |
+| DEM, hydrology, LiDAR/PDAL | [Terrain](../terrain-hydrology-lidar/SKILL.md) |
+| PostGIS / SpatiaLite SQL | [Spatial DB](../spatial-databases/SKILL.md) |
+| Symbology & print layout | [Cartography](../gis-cartography-symbology/SKILL.md) |
+| Free APIs / data discovery | [API](../geospatial-api-integration/SKILL.md) · [Discovery](../geospatial-data-discovery/SKILL.md) · [Catalogs](../geospatial-data-catalogs/SKILL.md) |
+| SDK snippets / recipes | [Code](../gis-code-discovery/SKILL.md) |
+| Arabic RTL/BiDi & UTF-8 | [Arabic i18n](../gis-internationalization-arabic/SKILL.md) |
+| UI Cmd / Data Flow / E2E / UX | [Cmd Audit](../gis-ui-command-audit/SKILL.md) · [Data Flow](../gis-data-flow-diagnostics/SKILL.md) · [Desktop E2E](../gis-desktop-e2e-testing/SKILL.md) · [UI/UX](../gis-ui-ux-design-testing/SKILL.md) |
+| Diagrams (HTML/Archify) | [Arch Viz](../gis-architecture-visualization/SKILL.md) (cond.) |
+| Images, icons & attribution | [Visual Assets](../visual-asset-discovery-integration/SKILL.md) |
+| AI agents / MCP / Device / OS | [Agents](../geospatial-ai-agents/SKILL.md) · [MCP](../mcp-integration-and-tool-orchestration/SKILL.md) · [Device Context](../gis-device-context/SKILL.md) · [Permissions](../system-capabilities-and-permissions/SKILL.md) |
+| SWE fitness / Git lifecycle | [SWE/Arch](../software-engineering-and-architecture/SKILL.md) · [Git/GitHub](../git-github-repository-engineering/SKILL.md) |
 
-[Planner](../../project-wizard.html) · [Arabic i18n](../gis-internationalization-arabic/SKILL.md) · [QA](../../docs/PERFORMANCE_RELIABILITY.md).
+## Trigger-Loaded Contracts (Load Only When Triggered)
 
-## Rules (always apply)
-
-[MCP](../../references/mcp-integration-workflow.md) preflight; [contract](../../references/repository-wide-skill-orchestration.md), [matrix](../../references/orchestration/skill-activation-matrix.json), [evidence](../../references/software-engineering/activation-evidence-contract.md), [AAREF](../../references/agent-reasoning/adaptive-controller.md), [science](../../references/agent-reasoning/scientific-gis-reasoning.md), [GIS](../../references/gis-development-full-guidance.md), [security](../gis-security-guardian/SKILL.md); verify via [DoneProof](../completion-evidence/SKILL.md), [T0–T4](../../templates/GIS_ACCEPTANCE_REPORT.md), [validator](../../scripts/validate_evidence.py), [sec](../../references/geospatial-security.md), [perf](../../references/geospatial-performance.md), [sources](../../references/gis-software-source-registry.md), [antipatterns](../../references/gis-antipatterns.md), [preflight](../../references/project-governance-workflow.md).
+[Contract](../../references/repository-wide-skill-orchestration.md) · [Free-First](../../references/free-first-policy.md) · [Tree](../../references/agent-decision-tree.md) · [Full Guide](../../references/gis-development-full-guidance.md) · [Sources](../../references/gis-software-source-registry.md) · [UI/Engine](../../references/ui-engine-architecture-contract.md) · [Sec](../../references/geospatial-security.md) · [Perf](../../references/geospatial-performance.md) · [Anti-Patterns](../../references/gis-antipatterns.md) · [Wizard](../../project-wizard.html).

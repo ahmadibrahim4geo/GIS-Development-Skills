@@ -223,7 +223,9 @@ class P10ComprehensiveMatrixTests(unittest.TestCase):
         self.assertTrue((ROOT / "assets" / "icon.svg").is_file())
 
         # Git ls-files zero leaked secret filenames + gitignore enforcement
-        ls_proc = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, timeout=20, check=False)
+        from scripts import project_structure
+        git_exe = project_structure.resolve_git_executable()
+        ls_proc = subprocess.run([git_exe, "ls-files"], cwd=ROOT, capture_output=True, text=True, timeout=20, check=False)
         if ls_proc.returncode == 0:
             tracked = [line.strip() for line in ls_proc.stdout.splitlines() if line.strip()]
             forbidden_names = {".env", "owner-config.local.json", "credentials.local.json", "credentials.json", "secrets.json"}
@@ -239,7 +241,7 @@ class P10ComprehensiveMatrixTests(unittest.TestCase):
                 ".plugin-lock/update.lock.json",
                 "GIS-Development-Skills-Plugins/codex/artifacts/gis-development-skills-codex.zip",
             ):
-                chk = subprocess.run(["git", "check-ignore", "-q", ignored_probe], cwd=ROOT, check=False)
+                chk = subprocess.run([git_exe, "check-ignore", "-q", ignored_probe], cwd=ROOT, check=False)
                 self.assertEqual(0, chk.returncode, f"Expected .gitignore to exclude {ignored_probe}")
 
         # Built ZIP archives clean under Security Guardian archive audit when present locally;

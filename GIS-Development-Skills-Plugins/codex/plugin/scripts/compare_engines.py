@@ -162,6 +162,33 @@ def hard_gate(profile: dict[str, Any], request: dict[str, Any]) -> dict[str, Any
     }
 
 
+BASE_APPLICATION_PIDS = {
+    "qgis-qgis",
+    "osgeo-grass",
+    "saga-gis-saga-gis",
+    "openjump-gis-openjump",
+    "kde-marble",
+    "cloudcompare-cloudcompare",
+    "senbox-org-snap-desktop",
+    "gvsig-gvsig-desktop",
+    "locationtech-udig",
+}
+
+
+def is_base_application(profile: dict[str, Any]) -> bool:
+    """Identify runnable OSS desktop/client base applications without misclassifying forks."""
+    entity_type = profile.get("entity_type")
+    build_models = profile.get("build_models") or []
+    roles = profile.get("roles") or []
+    return bool(
+        entity_type in {"Application", "Fork"}
+        or "source-fork" in build_models
+        or profile.get("role") == "base_application"
+        or "base_application" in roles
+        or profile.get("project_id") in BASE_APPLICATION_PIDS
+    )
+
+
 def evaluate_candidate(
     profile: dict[str, Any],
     request: dict[str, Any],
@@ -221,14 +248,21 @@ def evaluate_candidate(
     integ_patterns = set(profile.get("integration_patterns", [])) - {"reference-only"}
     integ_raw = min(5.0, 2.0 + 0.8 * len(integ_patterns) - (1.0 if gate["isolation_required"] else 0.0))
 
-    # 6. Deployment footprint & offline readiness (0-5).
+    # 6. Deployment footprint & offline readiness (0-5, strategy-neutral without library bias).
     deploy_raw = 3.0
-    if "offline.no-key" in prof_caps:
+    if "offline.no-key" in prof_caps or "offline-no-key" in prof_caps:
         deploy_raw += 1.0
-    if profile.get("entity_type") in {"Library", "Kernel", "Binding/Wrapper", "CLI"}:
-        deploy_raw += 1.0
-    elif profile.get("entity_type") in {"Application", "Fork"}:
-        deploy_raw -= 0.5
+    intent_modes = set(request.get("intent_modes") or [])
+    entity_type = profile.get("entity_type")
+    preferred_role = request.get("preferred_build_role") or (
+        "base-application"
+        if ({"source-fork", "extend-host", "configure-host"} & intent_modes or request.get("deployment_model") == "plugin-addin")
+        else ("library" if request.get("deployment_model") == "cli" else "neutral")
+    )
+    if preferred_role == "base-application" and is_base_application(profile):
+        deploy_raw += 0.75
+    elif preferred_role == "library" and entity_type in {"Library", "Kernel", "Binding/Wrapper", "CLI"}:
+        deploy_raw += 0.75
     deploy_raw = max(0.0, min(5.0, deploy_raw))
 
     # 7. Maintenance hygiene & trust grade (0-5).

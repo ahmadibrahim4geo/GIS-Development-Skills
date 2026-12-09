@@ -64,16 +64,40 @@ def _infer_request_from_query(query: str, target_os: str = "windows", free_only:
         if "crs.transform" not in caps:
             caps.append("crs.transform")
 
+    is_alt_or_clone = any(
+        k in norm
+        for k in (
+            "alternative", "بديل", "بديل مجاني", "بديل مفتوح المصدر",
+            "زي arcgis", "مثل arcgis", "شبيه arcgis", "like arcgis",
+            "replace", "clone", "open-source", "open source",
+        )
+    )
     intent_modes = []
-    if re.search(r"\barcgis\s+pro\b|\badd-in\b|\barcpy\b|داخل\s+arcgis|اضافه\s+كيو|qgis\s+plugin", lower):
+    if (
+        re.search(r"\badd-in\b|\barcpy\b|داخل\s+arcgis|اضافه\s+كيو|qgis\s+plugin", lower)
+        or (re.search(r"\barcgis\s+pro\b", lower) and not is_alt_or_clone)
+    ):
         intent_modes.append("extend-host")
     if any(k in norm for k in ("نضف", "فورك", "اشتقاق", "source fork", "strip ui")):
+        intent_modes.append("source-fork")
+    is_full_app_or_alt = (
+        any(k in norm for k in (
+            "برنامج gis", "تطبيق gis", "برنامج سطح مكتب", "تطبيق سطح المكتب", "desktop app",
+            "gis application", "desktop gis", "open-source alternative", "open source alternative",
+            "free alternative", "بديل مجاني", "بديل مفتوح المصدر", "بديل لـ",
+        ))
+        and not any(k in norm for k in ("صغير", "أداة صغيرة", "اداه صغيره", "cli", "add-in", "qgis plugin"))
+        and not any(k in lower for k in ("داخل arcgis", "inside arcgis"))
+    )
+    if is_full_app_or_alt and "source-fork" not in intent_modes and "extend-host" not in intent_modes:
         intent_modes.append("source-fork")
     if any(k in norm for k in ("زي arcgis", "مثل arcgis", "مثل google earth", "reference ui", "ribbon")):
         intent_modes.append("reference-inspired-ui")
     if any(k in norm for k in ("ادمج", "multi engine", "multi-engine", "cityengine", "globe")) and len(caps) >= 2:
         intent_modes.append("multi-engine-composition")
     if not intent_modes:
+        intent_modes.append("embedded-engine")
+    if is_full_app_or_alt and "embedded-engine" not in intent_modes:
         intent_modes.append("embedded-engine")
 
     return {
@@ -284,6 +308,28 @@ def recommend(
         gaps.append("No single OSS engine replicates proprietary Esri CityEngine CGA grammar natively; compose OCCT/Clipper2 + Three/Cesium + SUMO.")
 
     status = "recommended" if (recommended_stack and not gaps) else ("partial-with-gaps" if recommended_stack else "blocked-by-gate")
+    base_app_candidates = [
+        {
+            "project_id": p["project_id"],
+            "name": p["name"],
+            "entity_type": p["entity_type"],
+            "license_spdx_hint": p.get("verification_metadata", {}).get("license_spdx_hint", "unknown"),
+        }
+        for p in prof_doc["profiles"]
+        if compare_engines.is_base_application(p)
+        and (not req_caps or any(c in p.get("capabilities", {}) for c in req_caps))
+    ][:6]
+
+    strategy_comparison = {
+        "evaluated_strategies": [
+            {"strategy": "fork-extend", "fit": "recommended-to-evaluate-first" if ("source-fork" in intent_modes or base_app_candidates) else "not-primary", "candidate_base_apps": [b["project_id"] for b in base_app_candidates]},
+            {"strategy": "embed-engine", "fit": "selected" if "embedded-engine" in intent_modes else "alternative", "selected_engines": [item["project_id"] for item in recommended_stack]},
+            {"strategy": "extend-host", "fit": "applicable-with-host" if "extend-host" in intent_modes else "requires-host"},
+            {"strategy": "build-new", "fit": "blocked-without-adr-and-spike"},
+        ],
+        "base_app_considered_before_embed": bool(base_app_candidates) or lightweight_crs_only,
+        "gate_contract_ref": "templates/ENGINE_DECISION.template.md",
+    }
 
     return {
         "schema_version": "1.0",
@@ -297,6 +343,7 @@ def recommend(
         },
         "existing_inventory_gate": existing_gate,
         "recommended_build_models": intent_modes or (["multi-engine-composition"] if len(recommended_stack) > 1 else ["embedded-engine"]),
+        "strategy_comparison": strategy_comparison,
         "candidate_evaluations": all_evaluations,
         "recommended_stack": recommended_stack,
         "component_contracts": contracts,

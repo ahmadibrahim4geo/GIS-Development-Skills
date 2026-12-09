@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "sequence": 148,
+  "timestamp_utc": "2026-12-07T11:32:07+00:00",
+  "kind": "request",
+  "status": "approved",
+  "summary": "Approve Master Plan v2 remediation (P00-P15)",
+  "details": "Execute GIS_SKILLS_REMEDIATION_MASTER_PLAN_v2.md P00-P15 sequentially, reach >=90/100 scorecard, expand to 3000 real tests, rebuild 7 plugins, and push verified changes to main.",
+  "references": [],
+  "task_id": "GIS-REMEDIATION-V2-0011",
+  "plan_revision": "r1",
+  "changed_files": [],
+  "tests": [],
+  "test_result": "not_run",
+  "commit": "6ecaecf7d18ed461c9fc81f54e26d05a1b775a02",
+  "previous_hash": "9a3b03f656d4361496583815e03bef5b25fc6d28036415ad422660a6922638c2",
+  "hash": "2fd938a95155bcfb62463b950505550d2c6d58362b8160562e5fad5aa35a293b"
+}

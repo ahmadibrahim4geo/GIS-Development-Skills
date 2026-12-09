@@ -1,0 +1,26 @@
+<Window x:Class="NileDesk.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="NileDesk GIS Viewer" Height="720" Width="1200">
+  <DockPanel>
+    <Menu DockPanel.Dock="Top">
+      <MenuItem Header="_File">
+        <MenuItem x:Name="OpenGeoJsonMenu" Header="_Open GeoJSON" Command="{Binding OpenGeoJsonCommand}" />
+        <MenuItem x:Name="ExportKmlMenu" Header="_Export KML Roundtrip" Command="{Binding ExportKmlCommand}" />
+      </MenuItem>
+      <MenuItem Header="_Spatial">
+        <MenuItem x:Name="ReprojectGpkgMenu" Header="_Reproject to GPKG" Command="{Binding ReprojectGpkgCommand}" />
+        <MenuItem x:Name="InspectRasterMenu" Header="_Inspect GeoTIFF" Command="{Binding InspectRasterCommand}" />
+      </MenuItem>
+    </Menu>
+    <ToolBarTray DockPanel.Dock="Top">
+      <ToolBar>
+        <Button x:Name="OpenGeoJsonBtn" Content="Open GeoJSON" Command="{Binding OpenGeoJsonCommand}" />
+        <Button x:Name="ReprojectGpkgBtn" Content="Reproject GPKG" Command="{Binding ReprojectGpkgCommand}" />
+        <Button x:Name="ExportKmlBtn" Content="Export KML" Command="{Binding ExportKmlCommand}" />
+        <Button x:Name="InspectRasterBtn" Content="Inspect GeoTIFF" Command="{Binding InspectRasterCommand}" />
+      </ToolBar>
+    </ToolBarTray>
+    <Grid x:Name="MapViewport" />
+  </DockPanel>
+</Window>

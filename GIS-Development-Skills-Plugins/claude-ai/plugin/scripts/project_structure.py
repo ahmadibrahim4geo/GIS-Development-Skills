@@ -9,7 +9,30 @@ import os
 from pathlib import Path, PurePosixPath
 import posixpath
 import re
+import shutil
 import stat
+
+
+def resolve_git_executable() -> str:
+    """Resolve git CLI on PATH or standard Windows Git / GitHub Desktop locations."""
+    found = shutil.which("git")
+    if found:
+        return found
+    if os.name == "nt":
+        candidates = [
+            Path(r"C:\Program Files\Git\cmd\git.exe"),
+            Path(r"C:\Program Files (x86)\Git\cmd\git.exe"),
+        ]
+        local_app = os.environ.get("LOCALAPPDATA") or str(Path.home() / "AppData" / "Local")
+        gh_desktop = Path(local_app) / "GitHubDesktop"
+        if gh_desktop.is_dir():
+            candidates.extend(
+                sorted(gh_desktop.glob("app-*/resources/app/git/cmd/git.exe"), reverse=True)
+            )
+        for cand in candidates:
+            if cand.is_file():
+                return str(cand)
+    return "git"
 
 
 IGNORED_WALK = {".git", ".venv", "venv", "node_modules", "__pycache__",

@@ -1,6 +1,7 @@
 ---
 name: kml-kmz-engineering
 description: Design, diagnose and verify KML and KMZ workflows in Google Earth, ArcGIS, QGIS, desktop and web. Protect styles, icons, hierarchy, assets, time, altitude and extension data during secure import, rendering, editing, conversion and round-trip export.
+license: MIT
 ---
 
 # KML & KMZ Engineering

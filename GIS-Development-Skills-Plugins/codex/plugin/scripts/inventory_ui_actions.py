@@ -15,6 +15,14 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .safe_xml import parse_xml_safe
+else:
+    try:
+        from scripts.safe_xml import parse_xml_safe
+    except ModuleNotFoundError:
+        from safe_xml import parse_xml_safe
+
 
 MAX_UI_FILE_BYTES = 5 * 1024 * 1024
 
@@ -75,11 +83,7 @@ def inspect_qt_ui(ui_path: Path, *, root: Path | None = None) -> dict[str, Any]:
         raise ValueError(f".ui file exceeds {MAX_UI_FILE_BYTES} byte limit ({size} bytes): {resolved.name}")
 
     text = resolved.read_text(encoding="utf-8-sig")
-    upper_head = text.upper()
-    if "<!DOCTYPE" in upper_head or "<!ENTITY" in upper_head:
-        raise ValueError("Refusing XML with DTD or ENTITY declaration (XXE guard)")
-
-    xml_root = ET.fromstring(text)
+    xml_root = parse_xml_safe(text)
     placements: dict[str, list[str]] = {}
     top_widget = xml_root.find("widget")
     if top_widget is not None:

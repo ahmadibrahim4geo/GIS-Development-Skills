@@ -152,3 +152,20 @@ create a linked revision or cancellation. This local hash chain is not a signatu
 | [#0145](reports/0145.md) | 2026-12-01T18:33:38+00:00 | verification | completed | #0144 | Resolve Plan 0010 independent review notes, finalize DoneProof, and close journal |
 | [#0146](reports/0146.md) | 2026-12-01T18:43:15+00:00 | handoff | completed | #0145 | Update INDEX/STATE, close superseded plan 0001, and sync plugin index.json with v0.4.0 commit fa15f97 |
 | [#0147](reports/0147.md) | 2026-12-01T23:44:50+00:00 | implementation | completed | — | Polish index.html and assets/home-redesign.css UI/UX with Brand Kit 3.1, Impeccable, UDIES, and WCAG 2.2 AA |
+| [#0148](reports/0148.md) | 2026-12-07T11:32:07+00:00 | request | approved | — | Approve Master Plan v2 remediation (P00-P15) |
+| [#0149](reports/0149.md) | 2026-12-07T11:32:07+00:00 | verification | completed | #0148 | Complete P00 baseline freeze, inventory, install probes, and N=14 evals |
+| [#0150](reports/0150.md) | 2026-12-07T11:36:01+00:00 | implementation | completed | #0149 | Complete P01 canonical ownership matrix, typed graph, license metadata, and legacy archive |
+| [#0151](reports/0151.md) | 2026-12-07T11:49:59+00:00 | verification | completed | — | Closed P02: unified complete suite installer, built scripts/skill_preflight.py, fixed F-14 Git resolution, hardened validate_skill_pack.py |
+| [#0152](reports/0152.md) | 2026-12-07T11:51:29+00:00 | verification | completed | — | Closed P03: simplified router SKILL.md to 54 lines / 5234 bytes with 5 core rules, extracted gis-skill-index.md & glossary.md, fixed L2/L4 intent hints |
+| [#0153](reports/0153.md) | 2026-12-07T11:54:21+00:00 | verification | completed | — | Closed P04: removed library bias (F-03), added Strategy Gate G1 decision & spike validators, created build-strategy-rubric.md |
+| [#0154](reports/0154.md) | 2026-12-07T11:59:25+00:00 | verification | completed | — | Closed P05: standardized 464 catalog entries, backfilled 11 verified OSS repos (incl. PDAL/CloudCompare/Potree), added F-21 multi-OS taxonomy |
+| [#0155](reports/0155.md) | 2026-12-07T12:00:31+00:00 | verification | completed | — | Closed P06: added fork-extend playbook, FORK_CHARTER & REBRAND_CHECKLIST templates, and clean-room OSS precondition |
+| [#0156](reports/0156.md) | 2026-12-07T12:01:40+00:00 | verification | completed | — | Closed P07: added capability-map.json, scripts/skill_gap_check.py, SKILL_GAP templates, GAP_BACKLOG.md, and tests |
+| [#0157](reports/0157.md) | 2026-12-07T12:04:21+00:00 | verification | completed | — | Closed P08: consolidated approval/trigger policies, slimmed desktop SKILL.md to 35 lines, added F-11 sections & native QGIS 4.2.3 T2 tests |
+| [#0158](reports/0158.md) | 2026-12-07T12:06:18+00:00 | verification | completed | — | Closed P09: eliminated all Bandit B314/B608 alerts with safe_xml.py, added non-bypassable check_phase_gate.py and tests |
+| [#0159](reports/0159.md) | 2026-12-09T15:18:49+00:00 | verification | completed | — | P10 PASSED: 3000/3000 scenario suite green + CI hardened |
+| [#0160](reports/0160.md) | 2026-12-09T15:29:20+00:00 | verification | completed | — | P11 PASSED: compressed bilingual READMEs and single-source counts synced |
+| [#0161](reports/0161.md) | 2026-12-09T15:36:01+00:00 | verification | completed | — | P12 PASSED: desktop pilot verified + native QGIS/ArcGIS/.NET UIA/Chrome E2E pass |
+| [#0162](reports/0162.md) | 2026-12-09T16:33:59+00:00 | verification | completed | — | P13 PASSED: 21/21 clean-bundle behavioral evals + 3 calibration fixes |
+| [#0163](reports/0163.md) | 2026-12-09T16:40:40+00:00 | verification | completed | — | P14 PASSED: all 7 plugin platform packages rebuilt to v0.5.0 with SHA-256 parity |
+| [#0164](reports/0164.md) | 2026-12-09T16:55:34+00:00 | verification | completed | — | P15 PASSED: independent audit cleared, 679 tests + 3000 scenarios green, 94/100 |

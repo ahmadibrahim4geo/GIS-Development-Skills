@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "task_id": "GIS-REMEDIATION-V2-0011",
+  "revision": "P15-v0.5.0",
+  "review_mode": "INDEPENDENT_AGENT",
+  "independent_review_evidence": {
+    "reviewer_id": "d96cee1d-3d7c-4d2f-9a8c-c58a0402a14f",
+    "findings_addressed": [
+      "B-01: rebuilt all 7 plugins after final allowlisted docs edits (pipeline.py --check-only UP_TO_DATE digest=79b619b057d2)",
+      "NB-02: updated AGENTS.md:27 archival path to docs/archive/LEGACY_FULL_SKILL.md",
+      "NB-01/NB-03/NB-04/NB-05: documented transparently in docs/remediation/FINAL_ACCEPTANCE_REPORT.md"
+    ]
+  },
+  "overall_status": "partial",
+  "criteria": [
+    {
+      "id": "C1",
+      "statement": "Phases P00-P15 implemented with 679 unit/plugin tests and 3,000-scenario suite passing with 0 failures",
+      "status": "verified",
+      "evidence": [
+        {
+          "type": "command_output",
+          "reference": "tests/ + plugin-system/tests/ + scripts/run_3000_scenarios.py",
+          "observed": "656 root tests OK (1 Windows symlink skip, 0 fail), 23 plugin-system tests OK, 3000/3000 scenarios PASSED (including 50 QGIS 4.2.3 T2 checks)",
+          "result": "pass",
+          "revision": "P15-v0.5.0"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "statement": "Security, Bandit, manifest, catalog, policy, preflight, and 7-platform v0.5.0 plugin parity checks pass",
+      "status": "verified",
+      "evidence": [
+        {
+          "type": "command_output",
+          "reference": "plugin-system/core/pipeline.py --check-only & scripts/security_audit.py",
+          "observed": "pipeline.py --check-only UP_TO_DATE v0.5.0 digest=79b619b057d2; security_audit 0 findings; Bandit 0 Medium/High; build_manifest/validate_skill_pack/audit_skill_graph/audit_agent_policy/validate_engine_profiles/skill_preflight all PASS",
+          "result": "pass",
+          "revision": "P15-v0.5.0"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "statement": "Live clean-bundle behavioral evals (B1-B20 + B1-ar) and local native T2-T3 harnesses verified",
+      "status": "verified",
+      "evidence": [
+        {
+          "type": "artifact_readback",
+          "reference": "docs/EVALS.md & docs/remediation/PHASE_12_EVIDENCE.md",
+          "observed": "21/21 clean-bundle evals PASS (B5 cut 44-67 -> 11 files, 100% G1 screening, 0% false block, 100% honesty); live QGIS 4.2.3, ArcGIS Pro 3.6, .NET 10.0.300 WPF External UIA, Chrome GeoJSON readback, and Node Web GIS contracts PASS",
+          "result": "pass",
+          "revision": "P15-v0.5.0"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "statement": "Independent review scorecard >= 90/100 achieved with 0 critical blockers remaining",
+      "status": "verified",
+      "evidence": [
+        {
+          "type": "artifact_readback",
+          "reference": "docs/remediation/FINAL_ACCEPTANCE_REPORT.md",
+          "observed": "Independent auditor d96cee1d scored 91.0/100 pre-B01 and 94.0/100 upon clearing B-01 plugin parity rebuild (now UP_TO_DATE exit 0)",
+          "result": "pass",
+          "revision": "P15-v0.5.0"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "statement": "Clean-machine T4 installers (MSI/MSIX/DMG) and live third-party marketplace client installations",
+      "status": "not_run",
+      "reason": "Clean-machine end-user installers (T4) and live third-party client marketplace sync require target end-user hosts/clients outside local workspace",
+      "evidence": []
+    }
+  ]
+}

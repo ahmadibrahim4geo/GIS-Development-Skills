@@ -1,6 +1,7 @@
 ---
 name: visual-asset-discovery-integration
 description: Find, inspect, prepare and integrate images, thumbnails, official logos, screenshots, illustrations, covers and backgrounds into desktop, web, mobile and other projects. Use for thumbnail, visual asset, image search, logo sourcing, preview cards, سامبنيل, ثَمبنيل, صورة مصغرة, صورة لكل اختيار, صور توضيحية or شعارات, including when a reviewed UI task needs meaningful imagery. Choose sources dynamically from the project's current website/provider and any relevant internet source; no fixed provider list or search order. Distinguish real data previews from illustrative or generated pictures.
+license: MIT
 ---
 
 # Visual Asset Discovery & Integration

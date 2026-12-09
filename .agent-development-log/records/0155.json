@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "sequence": 155,
+  "timestamp_utc": "2026-12-07T12:00:31+00:00",
+  "kind": "verification",
+  "status": "completed",
+  "summary": "Closed P06: added fork-extend playbook, FORK_CHARTER & REBRAND_CHECKLIST templates, and clean-room OSS precondition",
+  "details": "Created references/fork-extend-playbook.md, extended source-fork-and-ui-reuse.md and clean-room-reference-implementation/SKILL.md with OSS Base Precondition and Proprietary-vs-OSS decision table; added FORK_CHARTER & REBRAND_CHECKLIST templates/examples; added tests/test_fork_and_clean_room_p06.py (8/8 OK, 672 preflight links valid).",
+  "references": [],
+  "task_id": "P06",
+  "plan_revision": "",
+  "changed_files": [
+    "references/fork-extend-playbook.md",
+    "references/source-fork-and-ui-reuse.md",
+    "skills/clean-room-reference-implementation/SKILL.md",
+    "tests/test_fork_and_clean_room_p06.py"
+  ],
+  "tests": [
+    "test_fork_and_clean_room_p06 + test_clean_room_reference_skill + test_qgis_engine_integration (8/8 OK)"
+  ],
+  "test_result": "passed",
+  "commit": "",
+  "previous_hash": "3d4071d73fb5f8063ce36db717dc2d590175ae2095b6db70bb393b56c8ef20f7",
+  "hash": "98d02f29cb4869b7092971e63c87a5921e704e38aedb8824bc7b33f2f547f180"
+}

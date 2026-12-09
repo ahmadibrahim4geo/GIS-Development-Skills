@@ -1,6 +1,7 @@
 ---
 name: gis-code-discovery
 description: Discover, evaluate, adapt, and reuse verified GIS code snippets, SDK examples, official cookbooks, algorithms, and recipes across ArcGIS Pro SDK, ArcPy, PyQGIS, GDAL, GeoPandas, and WebGIS. Use for code search, snippet discovery, GIS algorithms, API recipes, sample code, كود جغرافي, خوارزمية, مقتطفات برمجية, وصفات برمجية, or أمثلة برمجية. Enforces the discover-first, evaluate-second, adapt-third, test-last lifecycle with strict license, version, and spatial fidelity validation.
+license: MIT
 ---
 
 # GIS Code Discovery & Reuse
@@ -9,7 +10,7 @@ Apply the [free-first policy](../../references/free-first-policy.md). Receive th
 
 ## Establish the technical code brief
 
-When choosing between whole GIS engines, SDK stacks, source forks, or Clean-Room architectures rather than individual snippets, hand off architectural selection to [Geospatial Engine Selection](../geospatial-engine-selection/SKILL.md) (`scripts/discover_engines.py` and `scripts/recommend_stack.py`) and reuse existing libraries before writing custom code.
+When choosing between whole GIS engines, SDK stacks, source forks, or Clean-Room architectures rather than individual snippets, hand off architectural selection to [Geospatial Engine Selection](../geospatial-engine-selection/SKILL.md) ([`discover_engines.py`](../../scripts/discover_engines.py) and [`recommend_stack.py`](../../scripts/recommend_stack.py)) and reuse existing libraries before writing custom code.
 
 For each requested GIS function, extract:
 1. **Functional Intent:** The specific spatial task (e.g., sample raster at points, ribbon command, layer symbology, geodesic buffer).
@@ -30,12 +31,12 @@ Inspect candidate sources dynamically; the curated starting repositories in the 
    - ArcPy: Official [ArcPy Documentation](https://pro.arcgis.com/en/pro-app/latest/arcpy/).
    - PyQGIS: [PyQGIS Developer Cookbook](https://docs.qgis.org/latest/en/docs/pyqgis_developer_cookbook/index.html) and [QGIS Plugins](https://plugins.qgis.org/).
    - GDAL/Rasterio: [GDAL Python Samples](https://gdal.org/en/stable/api/python/python_samples.html) and [opengeos/python-geospatial](https://github.com/opengeos/python-geospatial).
-2. **Function-Level Matching:** Use `scripts/gis_code_discovery.py` to search by spatial concept rather than repository name alone:
+2. **Function-Level Matching:** Use [`gis_code_discovery.py`](../../scripts/gis_code_discovery.py) (`scripts/gis_code_discovery.py`) to search by spatial concept rather than repository name alone:
    ```bash
    python scripts/gis_code_discovery.py --query "Sample raster elevation at points" --platform gdal --format json
    ```
    When a task is version-sensitive, first observe the installed host and SDK or
-   runtime with `toolchain_discovery.py --native`. Pass the resulting JSON as
+   runtime with [`toolchain_discovery.py`](../../scripts/toolchain_discovery.py) (`python scripts/toolchain_discovery.py --native`). Pass the resulting JSON as
    `--native-inventory` for ArcGIS Pro SDK reference matching. Start with the
    installed compatible release and the capabilities the task needs. An example
    from another release can inform the design. Verify each API against the

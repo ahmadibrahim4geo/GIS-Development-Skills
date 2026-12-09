@@ -60,3 +60,8 @@ Use this skill for **QGIS as a reusable GIS engine**, rather than an extension *
 - [ ] Styling and KML/KMZ round-trip parity assessed explicitly where relevant
 - [ ] QGIS GPL and every redistributed library/asset license assessed
 - [ ] Native T2-T4 host runs observed or clearly recorded as not run
+
+## What You May Build vs What You May Claim (`F-11`)
+
+- **What you may build and test now:** Author Qt `.ui` cleanup manifests (`inventory_ui_actions.py`), `FORK_CHARTER.md`, `ENGINE_DECISION.md`, IPC worker contracts, and headless PyQGIS/`qgis_process` scripts (`T0–T2`).
+- **What you may claim afterwards:** Report `T2` (`qgis_process` / `python-qgis`) vs `T3/T4` full desktop GUI fork builds honestly from observed logs (`native_tests/qgis_project_roundtrip.py`); never extrapolate `T1` static checks to `T3` GUI claims.

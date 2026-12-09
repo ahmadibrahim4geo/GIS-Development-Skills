@@ -8,7 +8,12 @@ import xml.etree.ElementTree as ET
 
 if __package__:
     from . import project_structure, toolchain_advice, toolchain_discovery
+    from .safe_xml import parse_xml_safe
 else:
+    try:
+        from scripts.safe_xml import parse_xml_safe
+    except ModuleNotFoundError:
+        from safe_xml import parse_xml_safe
     import project_structure
     import toolchain_advice
     import toolchain_discovery
@@ -95,7 +100,7 @@ def manifest_rows(path, source):
 def xml_project(source):
     if re.search(r"<!\s*(?:DOCTYPE|ENTITY)\b", source, re.I):
         raise ValueError("Unexpected XML declarations")
-    return ET.fromstring(source) if source.strip() else None
+    return parse_xml_safe(source) if source.strip() else None
 
 
 def dotnet_metadata(sources):

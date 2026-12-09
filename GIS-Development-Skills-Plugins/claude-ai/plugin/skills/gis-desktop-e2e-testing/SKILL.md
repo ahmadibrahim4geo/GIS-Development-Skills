@@ -31,3 +31,8 @@ Do not turn on remote debugging on public interfaces or leave DevTools endpoints
 ## Native device and permission acceptance
 
 For features routed through [System Capabilities & Permissions](../system-capabilities-and-permissions/SKILL.md), verify real user gesture, OS/browser prompt, allow/deny, revocation, absent GPS/serial/BLE, timeout, resume and package manifest on the target host. Offline planner output is NOT T3/T4 evidence of any device access. Mark real-platform checks NOT RUN when unavailable.
+
+## What You May Build vs What You May Claim (`F-11`)
+
+- **What you may build and test now:** Author cross-platform UIA/FlaUI/Playwright test harnesses, CMake/MSIX/AppImage/DMG CI specs, and headless smoke suites cleanly at `T0/T1`.
+- **What you may claim afterwards:** Mark `T3/T4` GUI automation, WebView2 interaction, and clean-machine installers (`Windows`/`macOS`/`Linux`) as verified **only** from observed logs/receipts on the actual target OS; report unexecuted OS targets **`NOT RUN`**.

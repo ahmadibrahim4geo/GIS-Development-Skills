@@ -1,7 +1,7 @@
 # Portable Agent Plugin (`portable`)
 
 - **Plugin ID:** `ahmadibrahim4geo.gis-development-skills`
-- **Version:** `0.4.0` (`4b2529157c438bd7e420ac6f2a3ca988a9f0ca2f`)
+- **Version:** `0.5.0` (`6ecaecf7d18ed461c9fc81f54e26d05a1b775a02`)
 - **Phase Status:** `ACTIVE_P02`
 - **Manifest:** [plugin/plugin.json](plugin/plugin.json)
 - **Parity Report:** [parity-report.json](parity-report.json)

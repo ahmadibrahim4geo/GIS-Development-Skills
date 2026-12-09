@@ -36,11 +36,15 @@ class SoftwareRegistryTests(unittest.TestCase):
                 self.assertEqual(entry["integration"], "reference-only")
                 self.assertEqual(entry["status"], "unknown")
                 self.assertIsNone(entry["last_checked"])
-                self.assertFalse(entry["license_verified"])
                 self.assertFalse(entry["tested_by_repository"])
                 self.assertFalse(entry["native_runtime_verified"])
-                self.assertEqual(entry["license"], "verify-upstream")
-                self.assertTrue(entry["license_metadata_unverified"])
+                if entry.get("source_checked"):
+                    self.assertTrue(entry["license_verified"])
+                    self.assertTrue(entry["license_evidence_url"].startswith("https://github.com/"))
+                else:
+                    self.assertFalse(entry["license_verified"])
+                    self.assertEqual(entry["license"], "verify-upstream")
+                    self.assertTrue(entry["license_metadata_unverified"])
                 self.assertTrue((ROOT / "skills" / entry["primary_skill"] / "SKILL.md").is_file())
                 self.assertEqual(entry["source_availability"], "public-repository;build-not-verified")
 

@@ -76,7 +76,7 @@ def _create_mini_repo(base_dir: Path, *, arabic_folder: bool = False) -> Path:
         sdir = repo / "skills" / sk
         sdir.mkdir(parents=True)
         (sdir / "SKILL.md").write_text(
-            f"---\nname: {sk}\ndescription: Test skill {sk} for lifecycle verification.\n---\n\n# {sk}\n\nReady.\n",
+            f"---\nname: {sk}\ndescription: Test skill {sk} for lifecycle verification.\nlicense: MIT\n---\n\n# {sk}\n\nReady.\n",
             encoding="utf-8",
         )
 

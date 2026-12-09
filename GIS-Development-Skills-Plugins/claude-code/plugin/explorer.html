@@ -364,8 +364,8 @@
       <article><strong>04 / TEST</strong><h3 data-i18n="guideStep4">Test and record</h3><p data-i18n="guideStep4Desc">Check actual GIS outputs and log progress.</p></article>
     </div>
     <div class="paths">
-      <div class="path-card"><h3 data-i18n="installTitle">Install the agent skill</h3><p data-i18n="installDesc">Requires Node.js and a compatible skills CLI/agent. Verify your environment before running.</p>
-        <div class="code-bar"><code id="command">npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development</code><button class="copy" id="copyBtn" type="button" data-i18n="copy">Copy</button></div>
+      <div class="path-card"><h3 data-i18n="installTitle">Install the complete agent suite</h3><p data-i18n="installDesc">Requires Node.js (or Python 3.11+ for local bundling) and a compatible agent. Verify with scripts/skill_preflight.py; single nested skill copies are unsupported.</p>
+        <div class="code-bar"><code id="command">npx skills add https://github.com/ahmadibrahim4geo/GIS-Development-Skills/releases/latest/download/gis-development-suite.zip --skill gis-development-suite</code><button class="copy" id="copyBtn" type="button" data-i18n="copy">Copy</button></div>
         <p><a class="fine-link" href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/blob/main/skills/gis-development/SKILL.md" target="_blank" rel="noopener noreferrer" data-i18n="inspectSkill">Inspect SKILL.md ↗</a></p>
         <p class="fine-link"><a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/geospatial-engine-selection">Engine Selection</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/geospatial-data-catalogs">Data Catalogs</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/geospatial-ai-agents">GeoAI Agents</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/terrain-hydrology-lidar">Terrain / LiDAR</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/geospatial-data-discovery">Data Discovery</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/qgis-plugin-development">QGIS Plugins</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/qgis-engine-integration">QGIS Engine</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/geospatial-web-mapping">Web Mapping</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/coordinate-reference-systems">CRS & Projections</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/arcgis-toolbox-engineering">ArcGIS Toolbox QA</a> · <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/tree/main/skills/gis-desktop-application-development">GIS Desktop Apps</a> · <a href="skills/gis-mobile-application-development/SKILL.md">Mobile GIS Android/iOS</a></p>
         <p class="fine-link"><a href="docs/WEB_GIS_GUIDE.md">Web GIS Guide (W01–W12)</a> · <a href="docs/MOBILE_GIS_GUIDE.md">Mobile GIS Guide (M01–M10)</a> · <a href="docs/WEB_MOBILE_GUIDE.ar.md">دليل الويب والموبايل العربي</a></p>
@@ -464,7 +464,7 @@
       apiExpansion:"53 documented GIS APIs including GEBCO_2026 seabed and land elevation, boundaries, population, hazards, water, air quality, routing and Earth observation. Free access is not unlimited or automatically commercial-safe.",
       projectsTab:"Projects & libraries",apisTab:"GIS APIs & data",repositoriesTab:"Data repositories",catalogDisclaimer:"Live directory from versioned repository JSON · upstream terms must be checked.",allRefs:"View all reference files ↗",
       guideStep1:"Choose the GIS task",guideStep1Desc:"Name platform/version, data formats, CRS and intended outputs.",guideStep2:"Connect an agent",guideStep2Desc:"Use Node.js and a supported coding agent; install the core Skill.",guideStep3:"Approve the plan",guideStep3Desc:"Review tasks, constraints and permissions before file changes.",guideStep4:"Test and record",guideStep4Desc:"Ask for real GIS outputs, test evidence and numbered reports.",guideManualTitle:"No agent? You can still use the resources.",guideManualDesc:"Read specialist SKILL.md files, adapt templates manually, inspect licenses and test using your own GIS runtime. This site cannot run an AI agent.",guideHome:"Full How to Use walkthrough",guideEnglish:"English guide",guideArabic:"Arabic guide",guideCaveat:"The CLI installs agent instructions, not ArcGIS/QGIS or AI model access. Skills awaiting merge in a PR are not included in the published main branch.",overlineStart:"HOW TO USE · QUICK START",startTitle:"From reference to real implementation.",startDesc:"Install the skill into a compatible coding agent or inspect the documented templates before building your own tool.",
-      installTitle:"Install the agent skill",installDesc:"Requires Node.js and a compatible skills CLI/agent. Verify your environment before running.",inspectSkill:"Inspect SKILL.md ↗",copy:"Copy",copied:"Copied!",
+      installTitle:"Install the complete agent suite",installDesc:"Requires Node.js (or Python 3.11+ for local bundling) and a compatible agent. Verify with scripts/skill_preflight.py; single nested skill copies are unsupported.",inspectSkill:"Inspect SKILL.md ↗",copy:"Copy",copied:"Copied!",
       templatesTitle:"Starter templates",templatesDesc:"Reference examples to adapt and validate in the target GIS installation.",
       overlineWorkflow:"ENGINEERING PRINCIPLES",workflowTitle:"A practical validation workflow.",
       step1Title:"Specify the target",step1Desc:"Version, operating system, formats, UI, runtime and licenses.",
@@ -496,7 +496,7 @@
       apiExpansion:"53 خدمة GIS API موثقة تشمل GEBCO_2026 لأعماق البحار وتضاريس اليابسة، والحدود والسكان والأخطار والمياه وجودة الهواء والمسارات والاستشعار عن بُعد. المجانية لا تعني استخدامًا غير محدود أو تجاريًا بلا شروط.",
       projectsTab:"المشروعات والمكتبات",apisTab:"مصادر GIS API",repositoriesTab:"مستودعات البيانات",catalogDisclaimer:"الفهرس يُقرأ من ملفات JSON بالمستودع · يُرجى مراجعة شروط الجهات الأصلية.",allRefs:"عرض ملفات المراجع ↗",
       guideStep1:"حدد مهمة GIS",guideStep1Desc:"حدد البرنامج والإصدار والصيغ ونظام الإحداثيات والنواتج.",guideStep2:"اربط الوكيل",guideStep2Desc:"استخدم Node.js ووكيلًا برمجيًا متوافقًا ثم ثبّت المهارة.",guideStep3:"اعتمد الخطة",guideStep3Desc:"راجع المهام والقيود والصلاحيات قبل تغيير الملفات.",guideStep4:"اختبر وسجّل",guideStep4Desc:"اطلب نواتج GIS فعلية وأدلة اختبار وتقارير مرقمة.",guideManualTitle:"بدون وكيل؟ تقدر تستخدم المصادر برضه.",guideManualDesc:"اقرأ ملفات SKILL.md المتخصصة واستخدم القوالب يدويًا وراجع التراخيص واختبر داخل برنامج GIS. الموقع لا يشغّل وكيل ذكاء اصطناعي.",guideHome:"شرح How to Use الكامل",guideEnglish:"الدليل الإنجليزي",guideArabic:"الدليل العربي",guideCaveat:"الأمر يثبت تعليمات الوكيل وليس ArcGIS أو QGIS أو نموذج الذكاء الاصطناعي؛ مهارات PR غير المدموجة ليست ضمن main المنشور.",overlineStart:"طريقة الاستخدام · البداية السريعة",startTitle:"من المراجع إلى تطوير أداة حقيقية.",startDesc:"ثبّت المهارة في وكيل برمجي متوافق، أو راجع القوالب البرمجية قبل البدء.",
-      installTitle:"تثبيت المهارة البرمجية",installDesc:"يتطلب Node.js وواجهة skills ووكيلًا برمجيًا متوافقًا. تحقّق من بيئة التشغيل أولًا.",inspectSkill:"عرض ملف SKILL.md ↗",copy:"نسخ",copied:"تم النسخ",
+      installTitle:"تثبيت الحزمة الكاملة للمهارات",installDesc:"يتطلب Node.js (أو Python 3.11+ للبناء المحلي) ووكيلًا برمجيًا متوافقًا. افحص التثبيت عبر scripts/skill_preflight.py؛ التثبيت الجزئي المنفرد غير مدعوم.",inspectSkill:"عرض ملف SKILL.md ↗",copy:"نسخ",copied:"تم النسخ",
       templatesTitle:"القوالب البرمجية",templatesDesc:"أمثلة مبدئية تُعدَّل وتُختبر داخل بيئة GIS المناسبة.",
       overlineWorkflow:"قواعد التطوير",workflowTitle:"منهجية عملية للتحقق والجودة.",
       step1Title:"تحديد بيئة التشغيل",step1Desc:"الإصدار ونظام التشغيل والصيغ والواجهة والترخيص.",
@@ -550,7 +550,7 @@
     if(els.role){
       const prevRole=state.role;els.role.replaceChildren();
       const allR=build("option","",T("allRoles"));allR.value="all";els.role.appendChild(allR);
-      [...new Set(rows.map(x=>profileMap[x.project_id]?.entity_type||x.role).filter(Boolean))].sort().forEach(rl=>{const opt=build("option","",rl);opt.value=rl;els.role.appendChild(opt);});
+      [...new Set(rows.flatMap(x=>[profileMap[x.project_id]?.entity_type,x.canonical_role,x.role]).filter(Boolean))].sort().forEach(rl=>{const opt=build("option","",rl);opt.value=rl;els.role.appendChild(opt);});
       els.role.value=prevRole;if(els.role.value!==prevRole){state.role="all";els.role.value="all";}
       els.role.hidden=state.tab!=="projects";
     }
@@ -568,13 +568,13 @@
       const prof=profileMap[x.project_id]||{};
       const caps=capKeys(prof.capabilities);
       const bms=Array.isArray(prof.build_models)?prof.build_models:[];
-      const entityRole=prof.entity_type||x.role||"";
+      const entityRoles=[prof.entity_type,x.canonical_role,x.role,...(Array.isArray(x.roles)?x.roles:[])].filter(Boolean);
       const evState=prof.evidence_status||"reference-only";
       return (state.category==="all"||x.category===state.category)&&
-      (state.tab!=="projects"||state.role==="all"||entityRole===state.role)&&
+      (state.tab!=="projects"||state.role==="all"||entityRoles.includes(state.role))&&
       (state.tab!=="projects"||state.evidence==="all"||(state.evidence==="verified-for-target"?evState==="verified-for-target":evState!=="verified-for-target"))&&
       (state.tab!=="apis"||state.cost==="all"||(state.cost==="free-only"?["free-self-hosted","free-conditional"].includes(x.cost_tier):x.cost_tier===state.cost))&&
-      [x.name,x.description,x.notes,x.category,x.type,x.kind,x.role,prof.entity_type,caps.join(" "),bms.join(" "),x.primary_skill,x.programming_language,x.license_status,x.coverage,x.origin,Array.isArray(x.platforms)?x.platforms.join(" "):"",Array.isArray(x.use_cases)?x.use_cases.join(" "):"",(x.access||""),(x.pricing_group||"")].join(" ").toLocaleLowerCase().includes(needle);
+      [x.name,x.description,x.notes,x.category,x.type,x.kind,x.role,x.canonical_role,(x.roles||[]).join(" "),x.license_spdx,x.fork_license_effect,x.build_system,(x.stack||[]).join(" "),(x.capability_tags||[]).join(" "),prof.entity_type,caps.join(" "),bms.join(" "),x.primary_skill,x.programming_language,x.license_status,x.coverage,x.origin,Array.isArray(x.platforms)?x.platforms.join(" "):"",Array.isArray(x.use_cases)?x.use_cases.join(" "):"",(x.access||""),(x.pricing_group||"")].join(" ").toLocaleLowerCase().includes(needle);
     });
      // For a geocoding-only filter, show open-source / free entries before paid services.
      const rank={"self-hosted-open-source":0,"public-fair-use":1,"free-with-quota":2,"trial-only":3,"commercial":4};
@@ -607,7 +607,8 @@
         const prof=profileMap[entry.project_id]||{};
         const evState=prof.evidence_status||"reference-only";
         box.appendChild(build("span","chip",evState==="verified-for-target"?T("verifiedTargetBadge"):T("refOnlyBadge")));
-        if(typeof (prof.entity_type||entry.role)==="string")box.appendChild(build("span","chip",(state.lang==="ar"?"النوع: ":"Role: ")+String(prof.entity_type||entry.role).replace(/-/g," ")));
+        if(typeof (entry.canonical_role||prof.entity_type||entry.role)==="string")box.appendChild(build("span","chip",(state.lang==="ar"?"النوع: ":"Role: ")+String(entry.canonical_role||prof.entity_type||entry.role).replace(/[-_]/g," ")));
+        if(typeof entry.fork_license_effect==="string"&&entry.fork_license_effect!=="unknown")box.appendChild(build("span","chip",entry.fork_license_effect));
         const caps=capKeys(prof.capabilities);
         if(caps.length){
           box.appendChild(build("p","limit-text",(state.lang==="ar"?"القدرات: ":"Capabilities: ")+caps.slice(0,5).join(" · ")));

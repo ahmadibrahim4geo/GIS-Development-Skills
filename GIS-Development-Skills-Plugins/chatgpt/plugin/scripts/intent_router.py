@@ -32,8 +32,9 @@ DOMAINS = (
     ("geospatial-engine-selection", (
         "engine selection", "select engine", "choose engine", "compare engines", "recommend stack",
         "build new application", "use existing program source", "engine replacement", "source fork",
-        "source-fork", "source-component-reuse", "reference ui", "reference-inspired-ui", "multi-engine",
+        "source-fork", "fork qgis", "qgis fork", "source-component-reuse", "reference ui", "reference-inspired-ui", "multi-engine",
         "multi engine", "embedded-engine", "build vs reuse", "build-vs-reuse",
+        "compare open-source", "gis engine", "gis engines", "base app", "base apps", "open-source engine",
         "اختيار محرك", "مقارنة محركات", "بناء برنامج جديد", "بناء تطبيق جديد", "تطبيق مستقل من الصفر",
         "اعمل برنامج gis", "صمملي برنامج", "ابدأ من الصفر", "بدل ما تبدأ من الصفر", "اشتقاق",
         "فورك", "خد البرنامج", "خد qgis", "نضف qgis", "عدل على qgis", "شيل الأدوات", "نضّف qgis",
@@ -52,9 +53,9 @@ DOMAINS = (
     ("terrain-hydrology-lidar", ("terrain", "dem", "elevation", "lidar", "تضاريس", "ارتفاع", "المبالغة", "الترين", "sumo", "ladybug", "gully", "ponding", "runoff coefficient", "سيول", "تصريف أمطار", "شمس وظلال", "مسار الشمس")),
     ("coordinate-reference-systems", ("crs", "epsg", "projection", "grid", "graticule", "خطوط الطول", "دوائر العرض", "الإحداثي", "مسقط")),
     ("gis-cartography-symbology", ("symbol", "style", "icon", "symbology", "أيقون", "الرموز", "ألوان", "ملصق")),
-    ("arcgis-toolbox-engineering", ("arcgis", "arcpy", "arcmap", "pyt", "أرك جي", "بايثون تول")),
-    ("qgis-plugin-development", ("qgis plugin", "processing provider", "qgis extension", "إضافة qgis", "بلجن كيو جي")),
-    ("qgis-engine-integration", ("qgis engine", "qgis core", "qgis libraries", "qgis standalone", "qgis runtime", "محرك qgis", "مكتبات qgis", "محرك كيو جي")),
+    ("arcgis-toolbox-engineering", ("arcgis", "arcpy", "arcmap", ".pyt", "أرك جي", "بايثون تول")),
+    ("qgis-plugin-development", ("qgis plugin", "pyqgis", "processing provider", "processing plugin", "processing algorithm", "qgis extension", "إضافة qgis", "بلجن كيو جي")),
+    ("qgis-engine-integration", ("qgis engine", "qgis core", "qgis libraries", "qgis standalone", "qgis runtime", "fork qgis", "qgis fork", "محرك qgis", "مكتبات qgis", "محرك كيو جي")),
     ("geospatial-web-mapping", ("cesium", "maplibre", "web map", "globe", "ثلاثية الأبعاد", "كرة أرضية")),
     ("remote-sensing-pipelines", ("sentinel", "landsat", "gee", "satellite", "الاستشعار", "مرئيات", "cog", "cloud optimized geotiff", "طبقة cog", "تغطية زمنية", "temporal coverage", "ndvi", "ndwi", "ndmi", "savi", "evi", "nbr", "spectral index", "spectral indices", "مؤشر طيفي", "مؤشرات طيفية", "كلوروفيل", "حريق", "مياه سطحية", "رطوبة النبات")),
     ("geospatial-data-processing", ("gdal", "geopandas", "raster", "vector", "راستر", "فيكتور", "earcut", "clipper2", "opendrive", "streetmix", "dag cascade", "تثليث", "توبولوجيا بارامترية", "ارتدادات")),
@@ -67,7 +68,7 @@ DOMAINS = (
     ("gis-internationalization-arabic", ("i18n", "localization", "arabic ui", "bilingual", "تعريب", "ثنائي اللغة", "تعدد اللغات")),
     ("system-capabilities-and-permissions", ("device permissions", "system permissions", "camera permission", "microphone permission", "bluetooth permission", "صلاحيات الجهاز", "أذونات الجهاز", "إذن الكاميرا")),
     ("gis-device-context", ("sunlight", "device location", "device time", "time zone", "solar position", "ضوء الشمس", "موقع الجهاز", "المنطقة الزمنية")),
-    ("gis-ui-command-audit", ("command audit", "unwired command", "dead button", "ribbon audit", "audit icons", "فحص الأوامر", "جرد الأوامر", "أيقونات غير مربوطة", "الأزرار مش شغالة")),
+    ("gis-ui-command-audit", ("command audit", "unwired command", "dead button", "dead buttons", "dead ribbon", "ribbon audit", "ribbon button", "ribbon buttons", "xaml", "audit icons", "فحص الأوامر", "جرد الأوامر", "أيقونات غير مربوطة", "الأزرار مش شغالة")),
     ("gis-desktop-e2e-testing", ("end-to-end desktop", "desktop e2e", "ui automation", "uiautomation", "flaUI", "webview2 testing", "اختبارات التفاعل", "اختبار تشغيل الواجهة", "اختبار تطبيق ويندوز")),
     ("gis-data-flow-diagnostics", ("data flow", "data lineage", "gis diagnostics", "trace id", "تدفق البيانات", "تتبع البيانات", "رحلة البيانات", "تشخيص تدفق")),
     ("gis-ui-ux-design-testing", ("ui/ux", "ui ux", "ux design", "usability testing", "accessibility audit", "تصميم واجهة", "تصميم الواجهة", "تجربة المستخدم", "اختبار قابلية الاستخدام")),
@@ -84,7 +85,7 @@ DOMAINS = (
         "هندسة البرمجيات", "لياقة معمارية", "مراجعة الكود"
     )),
     ("git-github-repository-engineering", (
-        "git-lfs", "git lfs", "git worktree", "git status", "git audit", "dirty git", "pr release",
+        "git-lfs", "git lfs", "git worktree", "git working tree", "git status", "git audit", "dirty git", "before push", "pr release",
         "atomic commit", "pull request", "semver", "github release",
         "gh skill", "gitignore", "تنظيف git", "مستودع git", "رفع التعديلات", "إصدار github"
     )),

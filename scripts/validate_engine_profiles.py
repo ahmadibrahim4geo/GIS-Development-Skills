@@ -129,6 +129,61 @@ def validate_profiles(
     for pid in sorted(set(cat_ids) - set(prof_by_id)):
         errors.append(f"Missing capability profile for catalog project_id: {pid}")
 
+    # P05 catalog schema enforcement when canonical_role metadata is present.
+    valid_canonical_roles = {
+        "base_application",
+        "engine_library",
+        "ui_renderer",
+        "cli_tool",
+        "plugin_host",
+        "extension_plugin",
+        "server_service",
+        "framework",
+        "catalog_registry",
+        "reference_docs",
+    }
+    valid_fork_effects = {
+        "permissive-keep-notice",
+        "weak-copyleft-dynamic-or-lgpl",
+        "strong-copyleft-derivative-must-be-gpl",
+        "mixed-lgpl-api-gpl-app",
+        "network-copyleft-agpl",
+        "commercial-terms",
+        "unknown",
+    }
+    valid_maint = {"active", "maintained", "archived", "unknown"}
+    if cat_ids and any("canonical_role" in item for item in cat.get("projects", [])):
+        for item in cat.get("projects", []):
+            cpid = item.get("project_id", "<missing>")
+            crole = item.get("canonical_role")
+            if crole not in valid_canonical_roles:
+                errors.append(f"catalog {cpid}: invalid canonical_role {crole!r}")
+            roles_list = item.get("roles")
+            if not isinstance(roles_list, list) or not roles_list or not set(roles_list).issubset(valid_canonical_roles):
+                errors.append(f"catalog {cpid}: invalid roles {roles_list!r}")
+            if not isinstance(item.get("stack"), list) or not item.get("stack"):
+                errors.append(f"catalog {cpid}: stack must be non-empty list")
+            if not isinstance(item.get("license_spdx"), str) or not item["license_spdx"].strip():
+                errors.append(f"catalog {cpid}: missing license_spdx")
+            if item.get("fork_license_effect") not in valid_fork_effects:
+                errors.append(f"catalog {cpid}: invalid fork_license_effect {item.get('fork_license_effect')!r}")
+            if not isinstance(item.get("extension_mechanisms"), list):
+                errors.append(f"catalog {cpid}: extension_mechanisms must be a list")
+            if item.get("ui_replaceable") not in (True, False, None):
+                errors.append(f"catalog {cpid}: ui_replaceable must be bool or null")
+            if not isinstance(item.get("build_system"), str) or not item["build_system"].strip():
+                errors.append(f"catalog {cpid}: missing build_system")
+            if not isinstance(item.get("windows_build_verified"), bool):
+                errors.append(f"catalog {cpid}: windows_build_verified must be bool")
+            if item.get("maintenance") not in valid_maint:
+                errors.append(f"catalog {cpid}: invalid maintenance {item.get('maintenance')!r}")
+            if not isinstance(item.get("capability_tags"), list):
+                errors.append(f"catalog {cpid}: capability_tags must be a list")
+            if not isinstance(item.get("source_present"), bool) or not isinstance(item.get("source_checked"), bool):
+                errors.append(f"catalog {cpid}: source_present and source_checked must be bool")
+            if item.get("source_checked") and not item.get("license_verified"):
+                errors.append(f"catalog {cpid}: source_checked=true requires license_verified=true")
+
     # Directed dependency validation and cycle check.
     adj: dict[str, list[str]] = defaultdict(list)
     for pid, prof in prof_by_id.items():

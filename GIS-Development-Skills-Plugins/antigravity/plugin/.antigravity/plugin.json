@@ -4,8 +4,8 @@
   "name": "gis-development-skills",
   "description": "The Heart of Geospatial Innovation \u2014 By Ahmed Ibrahim",
   "icon": "../assets/icon.svg",
-  "version": "0.4.0",
-  "source_digest": "f356c412548d1efb9453766fd5d037f52183959b0039c4eff4becdab920e62f7",
+  "version": "0.5.0",
+  "source_digest": "79b619b057d28d5712c33f90d95500e156615e720a1c561dca0906610420dd1b",
   "skills": "../skills",
   "entrypoint": "../SKILL.md",
   "rules": "../AGENTS.md"

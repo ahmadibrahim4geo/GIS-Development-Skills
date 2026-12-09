@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "sequence": 153,
+  "timestamp_utc": "2026-12-07T11:54:21+00:00",
+  "kind": "verification",
+  "status": "completed",
+  "summary": "Closed P04: removed library bias (F-03), added Strategy Gate G1 decision & spike validators, created build-strategy-rubric.md",
+  "details": "Removed -0.5 Application/Fork penalty in compare_engines.py; updated recommend_stack.py alternative-app detection and strategy_comparison; added schemas/engine-decision.schema.json, scripts/check_engine_decision.py, references/build-strategy-rubric.md (10 SPDX rows), ENGINE_DECISION & SPIKE_REPORT templates/examples, and tests/test_engine_decision.py (12/12 OK).",
+  "references": [],
+  "task_id": "P04",
+  "plan_revision": "",
+  "changed_files": [
+    "scripts/compare_engines.py",
+    "scripts/recommend_stack.py",
+    "scripts/check_engine_decision.py",
+    "references/build-strategy-rubric.md",
+    "tests/test_engine_decision.py"
+  ],
+  "tests": [
+    "test_engine_selection + test_engine_decision + test_router_lint (12/12 OK)"
+  ],
+  "test_result": "passed",
+  "commit": "",
+  "previous_hash": "c97963b3efc2fe63df96dba46e4950d8ebc60f99be001addc040c59fbdb3f52e",
+  "hash": "67b6753812df2b76d58f0872dddcd89c8528ca0c7bbdd79a838d460475f9c7f3"
+}

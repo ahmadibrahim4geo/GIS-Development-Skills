@@ -28,6 +28,8 @@ jobs:
           python-version: '3.11'
       - name: Validate project catalog
         run: python scripts/validate_catalog.py
+      - name: Validate engine capability profiles and P05 catalog schema
+        run: python scripts/validate_engine_profiles.py
       - name: Audit recorded upstream license evidence
         run: python scripts/audit_license_catalog.py --summary
       - name: Offline GIS Security Guardian preflight
@@ -40,10 +42,16 @@ jobs:
         run: python scripts/validate_data_repositories.py
       - name: Validate skill pack and local links
         run: python scripts/validate_skill_pack.py
+      - name: Run full skill preflight check
+        run: python scripts/skill_preflight.py . --all-skills --format text
       - name: Check generated manifest and counters
         run: python scripts/build_manifest.py --check
       - name: Audit skill routing and ownership coverage
         run: python scripts/audit_skill_graph.py
+      - name: Audit agent policy and reasoning rule registry
+        run: python scripts/audit_agent_policy.py
+      - name: Validate worked Strategy Gate G1 decision example
+        run: python scripts/check_engine_decision.py --decision templates/ENGINE_DECISION.example.md --project-root . --format text
       - name: Validate DoneProof illustrative report structure
         run: python scripts/verify_completion.py templates/doneproof.example.json
       - name: Validate acceptance evidence example
@@ -65,4 +73,4 @@ jobs:
           python -m py_compile examples/network-topology/audit_network.py examples/data-catalogs/search_sources.py examples/stac-offline/inspect_items.py examples/terrain-slope/slope_ascii.py examples/api-ingestion/weather_to_geojson.py examples/batch-export/export_layouts_arcgis_pro.py
       - name: Syntax check helpers and native acceptance scripts
         run: |
-          python -m py_compile scripts/mcp_tool_router.py scripts/intent_router.py scripts/verify_completion.py scripts/audit_skill_graph.py scripts/development_journal.py scripts/build_manifest.py scripts/audit_license_catalog.py scripts/validate_data_repositories.py scripts/validate_evidence.py scripts/validate_evidence_tiers.py scripts/monitor_public_services.py scripts/benchmark_gis_examples.py fixtures/generate_binary_fixtures.py native_tests/arcgis_pro_acceptance.py native_tests/qgis_acceptance.py scripts/gis_code_discovery.py scripts/prepare_visual_asset.py scripts/evaluate_visual_skill.py scripts/build_skill_bundle.py scripts/security_guardian.py
+          python -m py_compile scripts/mcp_tool_router.py scripts/intent_router.py scripts/verify_completion.py scripts/audit_skill_graph.py scripts/development_journal.py scripts/build_manifest.py scripts/audit_license_catalog.py scripts/validate_data_repositories.py scripts/validate_evidence.py scripts/validate_evidence_tiers.py scripts/monitor_public_services.py scripts/benchmark_gis_examples.py fixtures/generate_binary_fixtures.py native_tests/arcgis_pro_acceptance.py native_tests/qgis_acceptance.py scripts/gis_code_discovery.py scripts/prepare_visual_asset.py scripts/evaluate_visual_skill.py scripts/build_skill_bundle.py scripts/security_guardian.py scripts/skill_preflight.py scripts/check_engine_decision.py scripts/skill_gap_check.py scripts/safe_xml.py scripts/check_phase_gate.py scripts/run_3000_scenarios.py

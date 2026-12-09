@@ -56,3 +56,9 @@ Canonical IDs live in [`project-catalog.json`](project-catalog.json) & [`engine-
 | **Maturity & Scope** | Production full desktop/server/PyQGIS ecosystem | Modern cloud-native viewer & web/desktop exploration | Rust native desktop/algorithm architecture under active evolution |
 | **License** | `GPL-2.0-or-later` *(copyleft obligations on forks)* | Inspect upstream LICENSE per target module before linking | Inspect upstream permissive/copyleft license carefully |
 | **GPKG / GeoTIFF / PROJ / RTL PoC Gate** | Native GDAL/OGR, PROJ 9+, Qt BiDi (`QgsVectorLayer`, `QgsRasterLayer`) | Verify exact native GeoTIFF/CRS/RTL capabilities locally — never equate viewer with GDAL workbench (`E14`) | Audit real implemented vector/raster readback vs planned Rust modules before production |
+
+## P06 Operational Extension (`FORK_CHARTER` & OSS Base Precondition)
+
+- Operational fork workflow, baseline-before-edit checks, UI customization tiers (`HIDE` before `REMOVE`), and rebranding verification are detailed in [fork-extend-playbook.md](fork-extend-playbook.md).
+- Every `fork-extend` effort must complete [`FORK_CHARTER.template.md`](../templates/FORK_CHARTER.template.md) and [`REBRAND_CHECKLIST.template.md`](../templates/REBRAND_CHECKLIST.template.md) prior to modifying upstream source files.
+- Never apply clean-room reimplementation where an audited OSS Base Application satisfies critical features under compatible licensing unless an approved `ENGINE_DECISION.md` explicitly documents why `fork-extend` fails constraints (`license_incompatible`, `wrong-ui-stack`, `missing-critical-feature`).

@@ -42,7 +42,7 @@ Route through existing GIS intent router, security and MCP capability authorizat
 
 ## ZEarth twelve-role reference lab example
 
-The [ZEarth reference lab](https://github.com/ahmadibrahim4geo/Z-EARTH/tree/main/docs/google-earth-reference) contains eight **reference-analysis workstreams** R01–R08 and four **implementation audits** Z01–Z04. The manifest, distinct reports and 30-feature comparison are auditable. The `scripts/reference_lab_audit.py` runner checks each role's source-evidence contract; GitHub Actions runs twelve read-only role jobs and retains their reports.
+The [ZEarth reference lab](https://github.com/ahmadibrahim4geo/Z-EARTH/tree/main/docs/google-earth-reference) contains eight **reference-analysis workstreams** R01–R08 and four **implementation audits** Z01–Z04. The manifest, distinct reports and 30-feature comparison are auditable. Upstream Z-EARTH's `reference_lab_audit.py` runner checks each role's source-evidence contract; GitHub Actions runs twelve read-only role jobs and retains their reports.
 
 **Evidence boundary:** these are deterministic auditors and role-specific authored analyses, **not independent LLM agents** or a real Windows comparison. An external agent host may dispatch the roles individually using the manifest, subject to scoped tool access, provenance, review and licensing.
 
@@ -59,3 +59,14 @@ node --test tests/cloud-layer.test.cjs
 - Native UI evidence where required
 - No regression in KML round-trip or project save/open
 - README/index and changelog describe only verified work
+
+## OSS Base Precondition & Proprietary vs OSS Decision Table
+
+**Mandatory Precondition (`P06`):** Before initiating clean-room UI/workflow engineering (`build-new` / `embed-engine` with `reference-inspired-ui`), verify `ENGINE_DECISION.md` (`scripts/check_engine_decision.py`) has explicitly checked audited OSS **Base Applications** (`qgis-qgis`, `openjump-gis-openjump`, `cloudcompare-cloudcompare`, `osgeo-grass`, `saga-gis-saga-gis`, `kde-marble`). Never invent clean-room rewrites solely out of library bias when a compatible OSS Base Application fits cleanly!
+
+| Reference Software Ownership | Can Fork Directly? | Authorized Engineering Route | Forbidden Actions |
+| --- | --- | --- | --- |
+| **Proprietary Closed-Source** (`ArcGIS Pro`, `Google Earth Pro`, `Global Mapper`, `ENVI`) | **No** (closed source / vendor EULA) | Clean-Room behavioral specification -> original OSS UI shell (`Qt6`/`WPF`/`MapLibre`/`Cesium`) OR `fork-extend` on an OSS Base App (`QGIS`) styled to clean workflows | Never decompile proprietary DLLs, copy `.daml`, steal vendor icons, or infringe trademarks |
+| **Permissive OSS Base** (`MIT` / `BSD` / `Apache-2.0`, e.g., `Potree`, `OpenLayers`) | **Yes** | Fork, embed, or compose directly preserving original copyright & license notice (`permissive-keep-notice`) | Never strip attribution notices or claim upstream authorship |
+| **Weak-Copyleft OSS Base** (`LGPL-2.1` / `EPL`, e.g., `Marble`, `SAGA API`, `OCCT`) | **Yes** | Dynamic shared linkage or module-boundary reuse keeping library source obligations intact | Never static-link closed blobs over LGPL without relinking/source provisions |
+| **Strong-Copyleft OSS Base** (`GPL-2.0+` / `GPL-3.0`, e.g., `QGIS`, `CloudCompare`, `OpenJUMP`, `GRASS`) | **Yes (under GPL)** | `fork-extend` desktop app distributed under matching GPL (`FORK_CHARTER.md`), **or** invoke upstream CLI via out-of-process `worker-service` boundary | Never embed GPL source inside proprietary closed-source binaries or relicense to MIT |

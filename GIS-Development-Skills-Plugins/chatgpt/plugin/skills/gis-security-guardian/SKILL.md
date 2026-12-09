@@ -67,3 +67,8 @@ prompt injection and dependency vulnerabilities. Use appropriate available
 independent scanners such as NVIDIA SkillSpector/Cisco Skill Scanner, but do
 not treat a clean scan as a guarantee or approval. Preserve actual scan logs
 and denied permissions, and report scanners not run honestly.
+
+## Stage-Triggered Activation & Build-vs-Claim Rule (`F-07`, `F-11`)
+
+- Follow [`references/stage-activation-matrix.md`](../../references/stage-activation-matrix.md): load full Security Guardian reviews on explicit risk triggers (untrusted GIS/archive inputs, external repos/`New Skill/`, installs/network calls/credentials, packaging, Git staging/push) without adding blanket always-load bloat to benign `L0` math/docs queries.
+- Never soften blocked security gates; concurrently, when authoring offline stubs for absent native hosts (`F-11`), allow clean `T0/T1` creation while keeping `T2–T4` marked **`NOT RUN`**.

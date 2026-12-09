@@ -197,6 +197,9 @@
         "runtime.worker",
         "packaging.portable",
         "deploy.windows.clean-machine",
+        "deploy.macos.bundle",
+        "deploy.linux.package",
+        "deploy.cross-platform.installer",
         "sdk.bindings",
         "plugin.lifecycle"
       ]
@@ -205,6 +208,7 @@
   "bilingual_synonyms": {
     "crs": ["مساقط", "اسقاط", "إحداثيات", "تحويل إحداثيات", "projection", "reprojection", "crs", "datum", "epsg"],
     "globe_3d": ["كرة ارضية", "ثلاثي الابعاد", "تضاريس ثلاثية", "globe", "3d terrain", "3d tiles", "cesium", "ecef"],
+    "lidar_pointcloud": ["lidar", "las", "laz", "copc", "point cloud", "pointcloud", "سحب نقطية", "ليدار", "سحابة نقطية"],
     "fork": ["اشتقاق", "فورك", "تنظيف", "خد البرنامج", "fork", "cleanup", "strip ui"],
     "ribbon_ui": ["ريبون", "واجهة مشابهة", "شريط ادوات", "ribbon", "docking", "reference ui"],
     "offline_mobile": ["اوفلاين", "بدون نت", "ميداني", "موبايل", "gnss", "rtk", "offline", "geopackage", "sync"],

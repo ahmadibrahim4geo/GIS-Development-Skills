@@ -55,19 +55,16 @@ builds from the same source bytes and Git commit have the same SHA-256.
 
 ## Source checkout versus installable archive
 
-The repository source remains the contributor/development surface. The bundle
-is the release-candidate consumption surface for users who need the core router
-and its shared dependencies together. Do not point users to a single nested
-skill install as a verified complete route until an isolated installation test
-shows that its external references are present.
+The repository source remains the contributor/development surface. The bundle (`gis-development-suite`) and generated 7-platform packages (`GIS-Development-Skills-Plugins/`) are the supported consumption surfaces for users who need the core router and all shared dependencies together. Single nested skill installs (`npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development` or copying `skills/<name>/` alone) are **UNSUPPORTED (partial install)** because they drop root `references/`, `scripts/`, and sibling skills (`READINESS=UNSUPPORTED_PARTIAL` in `python scripts/skill_preflight.py`).
 
 For HTML and browser frontends, the bundle includes the [Modern Web Guidance skill](../skills/modern-web-guidance/SKILL.md) and its readiness helper. The [paired workflow](../references/modern-web-guidance-workflow.md) specifies the reviewed npm archive, Node.js, Python and a compatible UI/UX Pro Max installation.
 
-The archive has a root skill named `gis-development-suite`. A compatible
-Agent Skills installer may accept a local or release-asset archive, for example:
+The complete archive exposes a root skill named `gis-development-suite`:
 
 ```powershell
-npx skills add path/to/gis-development-suite.zip --skill gis-development-suite
+npx skills add https://github.com/ahmadibrahim4geo/GIS-Development-Skills/releases/latest/download/gis-development-suite.zip --skill gis-development-suite
+# Local archive / directory preflight verification:
+python scripts/skill_preflight.py dist/skill-release/gis-development-suite --all-skills
 ```
 
 That command is a **candidate integration command**, not evidence in this

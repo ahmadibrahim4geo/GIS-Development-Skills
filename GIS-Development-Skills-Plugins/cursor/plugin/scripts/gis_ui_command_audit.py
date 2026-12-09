@@ -8,11 +8,19 @@ declared command handler exists or works. Native UI testing is separate.
 import argparse
 import json
 import sys
-import xml.etree.ElementTree as ET
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+from xml.etree.ElementTree import ParseError as XMLParseError
+
+if __package__:
+    from .safe_xml import parse_xml_safe
+else:
+    try:
+        from scripts.safe_xml import parse_xml_safe
+    except ModuleNotFoundError:
+        from safe_xml import parse_xml_safe
 
 XAML_TAGS = {
     "Button", "ToggleButton", "RadioButton", "MenuItem", "RibbonButton",
@@ -107,9 +115,7 @@ def scan_html(text, path):
 
 
 def scan_xaml(text, path):
-    if "<!DOCTYPE" in text.upper() or "<!ENTITY" in text.upper():
-        raise ValueError("DTD and entity declarations are not accepted")
-    root = ET.fromstring(text)
+    root = parse_xml_safe(text)
     entries = []
     for element in root.iter():
         tag = local_name(element.tag)
@@ -175,7 +181,7 @@ def audit_tree(directory, include_qt_ui=False):
             source = file.read_text(encoding="utf-8-sig")
             entries = scan_xaml(source, rel) if file.suffix.lower() == ".xaml" else scan_html(source, rel)
             results.extend(entries)
-        except (UnicodeError, OSError, ET.ParseError, ValueError) as exc:
+        except (UnicodeError, OSError, XMLParseError, ValueError) as exc:
             errors.append({"source_file": rel, "error": str(exc)})
     missing_icons = []
     for item in results:

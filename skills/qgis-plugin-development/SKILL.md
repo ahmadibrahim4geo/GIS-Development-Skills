@@ -40,3 +40,8 @@ Choose this when building QGIS Processing providers or installable interface plu
 ## Agent-aware QGIS patterns
 
 Study [cli-anything-qgis](https://github.com/opengeos/cli-anything-qgis) for machine-readable QGIS operations, [qgis-whitebox-agent](https://github.com/opengeos/qgis-whitebox-agent) for Processing schema discovery and [qgis-nasa-earthdata-plugin](https://github.com/opengeos/qgis-nasa-earthdata-plugin) for collection search/download queues. Route tool-safety policy to [Geospatial AI Agents](../geospatial-ai-agents/SKILL.md). Require exact QGIS/Python/Qt version, optional plugins, manual project open/save, data validation and observable output: no command is 'working' merely because its toolbar button is drawn.
+
+## What You May Build vs What You May Claim (`F-11`)
+
+- **What you may build and test now:** Author complete PyQGIS plugins (`metadata.txt`, Processing algorithms, Qt5/Qt6 compatibility adapters, static AST/unit tests) at `T0/T1`.
+- **What you may claim afterwards:** Verify Processing execution against real `qgis_process` (`T2`) and live desktop canvas/dock testing (`T3`) on an installed QGIS environment (`QGIS 4.2.3`); report absent GUI steps **`NOT RUN`**.

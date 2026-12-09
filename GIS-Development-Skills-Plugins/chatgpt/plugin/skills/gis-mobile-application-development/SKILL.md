@@ -59,3 +59,8 @@ An [offline contract example + `MOB-01..20`](../../examples/mobile-gis/README.md
 ## Visual assets (conditional)
 
 When the reviewed project needs thumbnails, official logos, photographs, illustrations or screenshots, compose [Visual Asset Discovery & Integration](../visual-asset-discovery-integration/SKILL.md). It owns internet/source discovery, asset suitability, source credits and prepared local variants; keep layout, target resource binding, packaging and actual UI acceptance with this platform/UX owner. Do not silently replace requested images with generic icons or claim a source URL proves local integration.
+
+## What You May Build vs What You May Claim (`F-11`)
+
+- **What you may build and test now:** Author Kotlin/Swift/Flutter offline sync queues, SQLite/GeoPackage schemas, auth state machines, and deterministic unit/widget tests (`T0/T1`) without freezing Android or shared code if iOS Xcode is absent.
+- **What you may claim afterwards:** Only report GNSS permission prompts, background sync, and store packages (`T3/T4`) as passed when executed on real Android/iOS hardware/emulators; mark unavailable OS runners **`NOT RUN`**.

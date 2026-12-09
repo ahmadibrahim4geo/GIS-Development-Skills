@@ -3,9 +3,9 @@
   "platform": "antigravity",
   "display_name": "Google Antigravity",
   "phase_status": "ACTIVE_P09",
-  "version": "0.4.0",
-  "source_commit": "4b2529157c438bd7e420ac6f2a3ca988a9f0ca2f",
-  "source_digest": "f356c412548d1efb9453766fd5d037f52183959b0039c4eff4becdab920e62f7",
+  "version": "0.5.0",
+  "source_commit": "6ecaecf7d18ed461c9fc81f54e26d05a1b775a02",
+  "source_digest": "79b619b057d28d5712c33f90d95500e156615e720a1c561dca0906610420dd1b",
   "carried_components": [
     "skills (41)",
     "references",
@@ -37,5 +37,5 @@
       "alternative": "Canonical repository governance surface"
     }
   ],
-  "notes": "Google Antigravity package built cleanly (826 files)."
+  "notes": "Google Antigravity package built cleanly (903 files)."
 }

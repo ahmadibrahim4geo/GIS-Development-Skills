@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "description": "Maps geospatial capabilities, OS packaging targets, and licensed hosts to suite skill owners, offline authoring scope (T0-T1), runtime preconditions (T2-T4), and non-blocking fallbacks (F-11, P07).",
+  "capabilities": {
+    "crs.transform": {
+      "owner_skill": "coordinate-reference-systems",
+      "support_status": "FULL",
+      "offline_authoring_tier": "T1",
+      "native_precondition": null,
+      "fallback_alternatives": ["osgeo-proj", "osgeo-gdal"],
+      "non_blocking_work": "Author CRS transformations, EPSG validation, and roundtrip T1 tests."
+    },
+    "io.kml.style_roundtrip": {
+      "owner_skill": "kml-kmz-engineering",
+      "support_status": "FULL",
+      "offline_authoring_tier": "T1",
+      "native_precondition": null,
+      "fallback_alternatives": ["lxml/xml roundtrip fixtures", "qgis-qgis"],
+      "non_blocking_work": "Build StyleMap/gx preservation tests, fixture validation, and roundtrip serialization."
+    },
+    "io.vector.gpkg.read": {
+      "owner_skill": "geospatial-data-processing",
+      "support_status": "FULL",
+      "offline_authoring_tier": "T1",
+      "native_precondition": null,
+      "fallback_alternatives": ["osgeo-gdal", "geopandas-pyogrio"],
+      "non_blocking_work": "Author GeoPackage read/write pipelines and T1 output verification."
+    },
+    "io.pointcloud.laz": {
+      "owner_skill": "terrain-hydrology-lidar",
+      "support_status": "PARTIAL",
+      "offline_authoring_tier": "T1",
+      "native_precondition": "pdal-or-laspy-installed",
+      "fallback_alternatives": ["pdal-pdal", "laspy-laspy", "potree-potreeconverter", "cloudcompare-cloudcompare"],
+      "non_blocking_work": "Author LAS/LAZ/COPC ingestion specs, CRS bounds verification, and Potree/PDAL pipeline configs."
+    },
+    "render.3d.pointcloud": {
+      "owner_skill": "geospatial-web-mapping",
+      "support_status": "PARTIAL",
+      "offline_authoring_tier": "T1",
+      "native_precondition": "browser-webgl-or-qt-opengl",
+      "fallback_alternatives": ["potree-potree", "cloudcompare-cloudcompare", "cesiumgs-cesium"],
+      "non_blocking_work": "Build Potree WebGL viewer / Electron or Qt container shell and test JS/HTML syntax offline."
+    },
+    "deploy.windows.clean-machine": {
+      "owner_skill": "gis-desktop-e2e-testing",
+      "support_status": "PARTIAL",
+      "offline_authoring_tier": "T0",
+      "native_precondition": "windows-msbuild-or-installer-toolchain",
+      "fallback_alternatives": ["MSIX/WiX/Inno Setup script", "portable zip bundle"],
+      "non_blocking_work": "Author installer manifests, profile separation checks, and static path tests."
+    },
+    "deploy.macos.bundle": {
+      "owner_skill": "gis-desktop-e2e-testing",
+      "support_status": "EXTERNAL_RUNTIME_REQUIRED",
+      "offline_authoring_tier": "T0",
+      "native_precondition": "macos-host-and-codesign",
+      "fallback_alternatives": ["GitHub Actions macos-latest CI workflow", "DMG/app-bundle spec"],
+      "non_blocking_work": "Prepare cross-platform CMakeLists/bundle plist and CI packaging template; mark local macOS build NOT RUN on Windows/Linux."
+    },
+    "deploy.linux.package": {
+      "owner_skill": "gis-desktop-e2e-testing",
+      "support_status": "EXTERNAL_RUNTIME_REQUIRED",
+      "offline_authoring_tier": "T0",
+      "native_precondition": "linux-host-appimage-or-flatpak",
+      "fallback_alternatives": ["AppImage/Flatpak manifest", "Ubuntu CI job"],
+      "non_blocking_work": "Prepare Linux packaging recipe cleanly and keep native binary verification NOT RUN if on Windows."
+    },
+    "host.arcgis_pro": {
+      "owner_skill": "arcgis-toolbox-engineering",
+      "support_status": "PARTIAL",
+      "offline_authoring_tier": "T0",
+      "native_precondition": "arcgis-pro-licensed-workstation",
+      "fallback_alternatives": ["qgis-plugin-development (PyQGIS)", "geospatial-data-processing (GDAL/GeoPandas)"],
+      "non_blocking_work": "Author Python 3 .pyt toolbox code cleanly with AST/parameter/schema checks and offer QGIS/GDAL fallback while marking ArcGIS execution NOT RUN."
+    },
+    "host.qgis_desktop": {
+      "owner_skill": "qgis-plugin-development",
+      "support_status": "PARTIAL",
+      "offline_authoring_tier": "T1",
+      "native_precondition": "qgis-process-or-desktop-installed",
+      "fallback_alternatives": ["qgis-qgis", "standalone qgis_process T2 test"],
+      "non_blocking_work": "Author plugin metadata.txt, Processing algorithm, and run T2 qgis_process tests when locally installed."
+    },
+    "host.global_mapper": {
+      "owner_skill": "global-mapper-development",
+      "support_status": "EXTERNAL_RUNTIME_REQUIRED",
+      "offline_authoring_tier": "T0",
+      "native_precondition": "licensed-global-mapper-workstation",
+      "fallback_alternatives": ["osgeo-gdal + pdal-pdal"],
+      "non_blocking_work": "Author .gms / Python syntax cleanly, cite SDK license restrictions, mark host run NOT RUN."
+    },
+    "mobile.ios": {
+      "owner_skill": "gis-mobile-application-development",
+      "support_status": "EXTERNAL_RUNTIME_REQUIRED",
+      "offline_authoring_tier": "T0",
+      "native_precondition": "macos-xcode-ios-simulator",
+      "fallback_alternatives": ["Android Kotlin/Flutter shared tests", "CI macOS runner"],
+      "non_blocking_work": "Author Swift/Flutter offline sync queue, schema, and logic unit tests; mark iOS simulator/device T3-T4 NOT RUN on Windows/Linux."
+    },
+    "city.building.procedural": {
+      "owner_skill": "geospatial-engine-selection",
+      "support_status": "PARTIAL",
+      "offline_authoring_tier": "T1",
+      "native_precondition": null,
+      "fallback_alternatives": ["compose-multi: osgeo-gdal + Clipper2 + OpenCASCADE/Three.js"],
+      "non_blocking_work": "Document proprietary Esri CityEngine CGA grammar gap explicitly and propose multi-engine OSS composition."
+    },
+    "service.external_live_api": {
+      "owner_skill": "geospatial-api-integration",
+      "support_status": "PARTIAL",
+      "offline_authoring_tier": "T1",
+      "native_precondition": "outbound-network-and-provider-quota",
+      "fallback_alternatives": ["Offline STAC/GeoJSON mock fixtures", "local cached vector/raster assets"],
+      "non_blocking_work": "Author provider client, retry/rate-limit handling, and fixture-backed contract tests while keeping live network calls NOT RUN offline."
+    }
+  }
+}

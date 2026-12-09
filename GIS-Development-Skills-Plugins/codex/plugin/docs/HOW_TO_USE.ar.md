@@ -11,30 +11,22 @@
 ### الخطوة 1: حدد مشروعك وبيئة التشغيل
 وضح للوكيل نوع المشروع: ArcGIS Pro أو ArcMap أو QGIS أو تطبيق سطح مكتب أو خرائط ويب أو KML/KMZ أو معالجة بيانات واستشعار عن بُعد. اذكر الإصدار ونظام التشغيل وصيغ البيانات ونظام الإحداثيات (CRS) والنواتج المطلوبة وأي شروط للترخيص. احتفظ بنسخة آمنة من المشروع واستخدم Git إن أمكن.
 
-### الخطوة 2: ثبّت المهارة داخل بيئة متوافقة
-تحتاج إلى Node.js وإلى وكيل برمجي يدعم Agent Skills وإلى مراجعة صلاحيات أداة [Skills CLI](https://github.com/vercel-labs/skills). افتح Terminal داخل مجلد المشروع:
+### الخطوة 2: ثبّت الحزمة الكاملة وتحقق منها (`gis-development-suite`)
+تحتاج إلى Node.js (أو Git + Python 3.11+ للبناء المحلي)، وإلى وكيل برمجي يدعم Agent Skills، ومراجعة صلاحيات أداة [Skills CLI](https://github.com/vercel-labs/skills). ثبّت **الحزمة الكاملة المكتفية ذاتيًا**:
 
 ```sh
-npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development
+npx skills add https://github.com/ahmadibrahim4geo/GIS-Development-Skills/releases/latest/download/gis-development-suite.zip --skill gis-development-suite
 ```
 
-عند الحاجة إلى تخصص محدد، مثل KML/KMZ:
-
-```sh
-npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill kml-kmz-engineering
-```
-
-قد تنسخ بعض برامج التثبيت مجلد المهارة المحددة فقط، بينما تعتمد الحزمة على
-مراجع وسكربتات ومهارات شقيقة في جذر المستودع. لذلك المسار المحلي المتحقق منه
-للحزمة الكاملة هو:
+أو ابنِ الحزمة المكتفية ذاتيًا من نسخة المستودع المحلية وافحصها بأداة الجاهزية المسبقة:
 
 ```sh
 python scripts/build_skill_bundle.py --output-dir dist/skill-release
 python scripts/build_skill_bundle.py --check dist/skill-release/gis-development-suite.zip
+python scripts/skill_preflight.py dist/skill-release/gis-development-suite --all-skills
 ```
 
-راجع [عقد التوزيع](SKILL_DISTRIBUTION.md). نجاح فحص الأرشيف لا يثبت تثبيته في
-كل برنامج Agent؛ يلزم اختبار مستقل باسم البرنامج وإصداره.
+> **تحذير — التثبيت المنفرد غير مدعوم (`UNSUPPORTED_PARTIAL`):** تنفيذ `npx skills add ahmadibrahim4geo/GIS-Development-Skills --skill gis-development` أو نسخ `skills/<name>/` منفردًا ينسخ مجلدًا واحدًا فقط ويترك المراجع المشتركة والسكربتات والمهارات الشقيقة غير متاحة. استخدم الحزمة الكاملة `gis-development-suite` أو حزم المنصات السبع في `GIS-Development-Skills-Plugins/`. راجع [عقد التوزيع](SKILL_DISTRIBUTION.md). نجاح فحص الأرشيف لا يثبت تثبيته في كل برنامج Agent؛ يلزم اختبار مستقل باسم البرنامج وإصداره.
 
 راجع رسائل التثبيت وطلب الصلاحيات، وقد تحتاج بعض الوكلاء إلى طريقة تثبيت مختلفة. التثبيت من المستودع المنشور على `main` **لا يتضمن بالضرورة المهارات الموجودة فقط داخل Pull Request لم يُدمج**. الأمر لا يثبت ArcGIS أو QGIS ولا يوفر اشتراك نموذج ذكاء اصطناعي.
 
