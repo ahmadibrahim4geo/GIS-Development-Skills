@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "documentation_version": "0.5.0",
+  "documentation_version": "0.4.0",
   "skill_count": 41,
   "skill_ids": [
     "agent-development-journal",
@@ -46,7 +46,7 @@
     "web-design-development"
   ],
   "reference_count": 464,
-  "api_count": 53,
+  "api_count": 56,
   "data_repository_count": 26,
   "aaref_rule_count": 34,
   "taxonomy_domain_count": 11,

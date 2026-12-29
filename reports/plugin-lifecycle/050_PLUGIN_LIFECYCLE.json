@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261229T214703Z",
+  "mode": "build-only",
+  "version": "0.6.0",
+  "source_commit": "d924a0ba7264597961bfd5add0b260f071a8c60f",
+  "source_digest": "ebe820e348001da8ea88de76309bc2d84040db7c1a0e535c2d7a130b8c49b28b",
+  "bundle_digest": "7c62667abfac2c270faceafd0cfe47e4946fdbe1f1bb34264a2ebf5db56cd18e",
+  "bundle_file_count": 924,
+  "exit_code": 0,
+  "overall_state": "BUILT",
+  "owner_config_source": "external-file:owner-config.json",
+  "platforms": {
+    "portable": {
+      "platform": "portable",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P02",
+      "bundle_sha256": "d81eedd834d1b0841d73b3395b9ff4978405729cc25727b692784e9792148238",
+      "archive_sha256": "0b0305510b791ad299c065aacc42eda8600a58f52865a04ba4127284adb7aef6",
+      "archive_path": "GIS-Development-Skills-Plugins/portable-agent-plugin/artifacts/gis-development-suite.zip",
+      "file_count": 926,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "codex": {
+      "platform": "codex",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "372939f3da96dac581d79f60bb93212a78c28e3298c9fbea2aef3b4f9b469f00",
+      "archive_sha256": "f2ffae23c7682aed79689d94f77a0114cc9e516d8a56a36823fc624d2777ba45",
+      "archive_path": "GIS-Development-Skills-Plugins/codex/artifacts/gis-development-skills-codex.zip",
+      "file_count": 926,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "chatgpt": {
+      "platform": "chatgpt",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "d9d1a529f1f632598490390549a2e2a3fe724b0eb1ee766d1fe90ce67c85aa27",
+      "archive_sha256": "f0d651d9b32386234e0b9bf2a36cb0ac257c2ee09b23dc28da8f45c58ca9fa96",
+      "archive_path": "GIS-Development-Skills-Plugins/chatgpt/artifacts/gis-development-skills-chatgpt.zip",
+      "file_count": 926,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "claude-code": {
+      "platform": "claude-code",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "cc72d2c94d0b80199bdee2726b4c0e6bf990a05642bde14e8b288935fce2e506",
+      "archive_sha256": "8cf3f0448857dcd9f2af83f2c9c0793ffe3d41db590b38518bc148559d4749d6",
+      "archive_path": "GIS-Development-Skills-Plugins/claude-code/artifacts/gis-development-skills-claude-code.zip",
+      "file_count": 928,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "claude-ai": {
+      "platform": "claude-ai",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "3a2786e36731eed0c816211c1eb890d0209735f559f036a669e8ffe05d5de591",
+      "archive_sha256": "c04d04ddd586044445cec70fdf79fd8dfa98bb9e298c3a9a1941a1748bc2ee6f",
+      "archive_path": "GIS-Development-Skills-Plugins/claude-ai/artifacts/gis-development-skills-claude-ai.zip",
+      "file_count": 927,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "antigravity": {
+      "platform": "antigravity",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "f7e29fe73173353374e2a6f0ee3e3dc1a1fc81cd41736167319048972cac1063",
+      "archive_sha256": "854f8639c4048d6523b6514882bfc73fc4e10e828c6a5cc1ae9e2e510c8824be",
+      "archive_path": "GIS-Development-Skills-Plugins/antigravity/artifacts/gis-development-skills-antigravity.zip",
+      "file_count": 927,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    },
+    "cursor": {
+      "platform": "cursor",
+      "state": "BUILT",
+      "phase_status": "ACTIVE_P09",
+      "bundle_sha256": "6764202a230dc656cd063d5e45ccb16482d7b7013034a3d66c5f860b00a562c6",
+      "archive_sha256": "24cb809fd88c6cd6a7bd7e82255c3115d7406b16b1b37ae854fd64a8fbcec996",
+      "archive_path": "GIS-Development-Skills-Plugins/cursor/artifacts/gis-development-skills-cursor.zip",
+      "file_count": 927,
+      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+    }
+  }
+}

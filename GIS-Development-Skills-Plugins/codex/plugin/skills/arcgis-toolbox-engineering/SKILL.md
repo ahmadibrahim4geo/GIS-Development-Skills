@@ -61,10 +61,16 @@ When converting a toolbox into a standalone app (as with MIRSAD Desktop):
 
 **Do not fill untested cells with checkmarks.** Record `not tested`, `blocked`, `pass`, or `fail` with evidence links. Source project compatibility claims must be independently reproduced.
 
+## Dual-Mode `.pyt` + Local MCP Bridge & ArcPy Safety/Audit
+
+- **Clean-Room MIT `.pyt` + Local MCP template:** Use [arcgis-pro-mcp-bridge.pyt](../../templates/arcgis-pro-mcp-bridge.pyt) for ArcGIS Pro 3.0–3.8 when pairing standard deterministic `.pyt` tools with an optional localhost (`127.0.0.1`) MCP bridge. It isolates pure-Python T1-testable safety logic from `arcpy` and lazy-imported `uvicorn`/`starlette`, enforces a **Dual-Key Safety Gate** (server checkbox + per-call `confirm: true`), preserves **Deterministic Tool Parity**, and keeps arbitrary `execute_arcpy_code` disabled.
+- **ArcPy Safety, APRX Audit & AGOL Pre-Publish:** Follow [arcpy-safety-and-audit-checklist.md](../../references/arcpy-safety-and-audit-checklist.md) for pre-run `arcpy-plan`, `dry_run=True` defaults, `arcpy.env` save/restore, `run_receipt.json`, `.aprx` broken-source/CRS/schema-lock audits, `agol-publish-checklist`, and Living Atlas suitability checks, followed by quantitative T3 validation via `scripts/gis_post_run_validator.py`.
+
 ## Related references
 
 - `../../references/arcmap-legacy.md`
 - `../../references/arcgis-pro.md`
+- `../../references/arcpy-safety-and-audit-checklist.md`
 - `../../references/ahmad-ibrahim-gis-case-studies.md`
 - `../../references/geospatial-foundations.md`
 

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>NileDeskMainWindow</class>
+ <widget class="QMainWindow" name="NileDeskMainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1280</width>
+    <height>800</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>NileDesk GIS Viewer (Qt6 / QGIS 4.2.3 Base)</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>&amp;File</string>
+    </property>
+    <addaction name="actionOpenLayer"/>
+    <addaction name="actionSaveProject"/>
+    <addaction name="actionExportKml"/>
+   </widget>
+   <widget class="QMenu" name="menuMap">
+    <property name="title">
+     <string>&amp;Map</string>
+    </property>
+    <addaction name="actionZoomFull"/>
+    <addaction name="actionToggleSnapping"/>
+    <addaction name="actionMeasureDistance"/>
+    <addaction name="actionReprojectLayer"/>
+    <addaction name="actionInspectLineage"/>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuMap"/>
+  </widget>
+  <widget class="QToolBar" name="mainToolBar">
+   <property name="windowTitle">
+    <string>Main Toolbar</string>
+   </property>
+   <addaction name="actionOpenLayer"/>
+   <addaction name="actionSaveProject"/>
+   <addaction name="actionZoomFull"/>
+   <addaction name="actionToggleSnapping"/>
+   <addaction name="actionMeasureDistance"/>
+   <addaction name="actionReprojectLayer"/>
+   <addaction name="actionExportKml"/>
+   <addaction name="actionInspectLineage"/>
+  </widget>
+  <action name="actionOpenLayer">
+   <property name="text">
+    <string>Open Spatial Layer</string>
+   </property>
+   <property name="toolTip">
+    <string>Open GeoPackage, GeoJSON, KML/KMZ, or GeoTIFF read-only</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+O</string>
+   </property>
+  </action>
+  <action name="actionSaveProject">
+   <property name="text">
+    <string>Save Project (.qgz)</string>
+   </property>
+   <property name="toolTip">
+    <string>Atomically save QGIS project with relative layer paths</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+S</string>
+   </property>
+  </action>
+  <action name="actionExportKml">
+   <property name="text">
+    <string>Export Styled KML/KMZ</string>
+   </property>
+   <property name="toolTip">
+    <string>Export lossless KML preserving StyleMap and ExtendedData</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+E</string>
+   </property>
+  </action>
+  <action name="actionZoomFull">
+   <property name="text">
+    <string>Zoom Full Extent</string>
+   </property>
+   <property name="toolTip">
+    <string>Zoom map canvas to combined extent of active layers</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+Shift+F</string>
+   </property>
+  </action>
+  <action name="actionToggleSnapping">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="text">
+    <string>Toggle Snapping</string>
+   </property>
+   <property name="toolTip">
+    <string>Enable or disable vertex/segment snapping toolbar</string>
+   </property>
+   <property name="shortcut">
+    <string>S</string>
+   </property>
+  </action>
+  <action name="actionMeasureDistance">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="text">
+    <string>Measure Geodesic Distance</string>
+   </property>
+   <property name="toolTip">
+    <string>Measure ellipsoidal distances using active CRS/datum</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+M</string>
+   </property>
+  </action>
+  <action name="actionReprojectLayer">
+   <property name="text">
+    <string>Reproject Layer Copy</string>
+   </property>
+   <property name="toolTip">
+    <string>Reproject layer to EPSG:32636 into a new output copy</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+R</string>
+   </property>
+  </action>
+  <action name="actionInspectLineage">
+   <property name="text">
+    <string>Inspect Data Lineage</string>
+   </property>
+   <property name="toolTip">
+    <string>Open 7-phase GIS data-flow trace and post-run validation report</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+I</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>actionOpenLayer</sender>
+   <signal>triggered()</signal>
+   <receiver>NileDeskMainWindow</receiver>
+   <slot>onOpenLayer()</slot>
+  </connection>
+  <connection>
+   <sender>actionSaveProject</sender>
+   <signal>triggered()</signal>
+   <receiver>NileDeskMainWindow</receiver>
+   <slot>onSaveProject()</slot>
+  </connection>
+  <connection>
+   <sender>actionExportKml</sender>
+   <signal>triggered()</signal>
+   <receiver>NileDeskMainWindow</receiver>
+   <slot>onExportKml()</slot>
+  </connection>
+  <connection>
+   <sender>actionZoomFull</sender>
+   <signal>triggered()</signal>
+   <receiver>NileDeskMainWindow</receiver>
+   <slot>onZoomFull()</slot>
+  </connection>
+  <connection>
+   <sender>actionToggleSnapping</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>NileDeskMainWindow</receiver>
+   <slot>onToggleSnapping(bool)</slot>
+  </connection>
+  <connection>
+   <sender>actionMeasureDistance</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>NileDeskMainWindow</receiver>
+   <slot>onMeasureDistance(bool)</slot>
+  </connection>
+  <connection>
+   <sender>actionReprojectLayer</sender>
+   <signal>triggered()</signal>
+   <receiver>NileDeskMainWindow</receiver>
+   <slot>onReprojectLayer()</slot>
+  </connection>
+  <connection>
+   <sender>actionInspectLineage</sender>
+   <signal>triggered()</signal>
+   <receiver>NileDeskMainWindow</receiver>
+   <slot>onInspectLineage()</slot>
+  </connection>
+ </connections>
+</ui>

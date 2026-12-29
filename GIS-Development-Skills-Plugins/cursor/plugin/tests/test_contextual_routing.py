@@ -129,6 +129,45 @@ class ContextualRoutingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             contextual_routing.recommend("resume", {"resume_ref": "../unsafe"}, set())
 
+    def test_g1_weather_eo_detection_and_literature_routing_bilingual(self):
+        known = intent_router.available_skills()
+        g1_cases = [
+            ("جهّز طلب حرارة الهواء من ERA5 ولا تنزّل حاجة", "RECOMMENDED", "weather-api-request", "geospatial-api-integration", ["no_download"]),
+            ("Prepare an ERA5 2m temperature request without downloading", "RECOMMENDED", "weather-api-request", "geospatial-api-integration", ["no_download"]),
+            ("احسب متوسط حرارة كل شهر من ملف GRIB محلي", "RECOMMENDED", "weather-local-processing", "geospatial-data-processing", []),
+            ("Open local ERA5 NetCDF file and compute monthly mean temperature", "RECOMMENDED", "weather-local-processing", "geospatial-data-processing", []),
+            ("احسب مؤشر الغطاء النباتي من صور Sentinel-2", "RECOMMENDED", "eo-remote-sensing", "remote-sensing-pipelines", []),
+            ("Compute NDVI from Sentinel-2 imagery", "RECOMMENDED", "eo-remote-sensing", "remote-sensing-pipelines", []),
+            ("اكشف المباني في المرئية بدون تشغيل النموذج", "RECOMMENDED", "object-detection", "remote-sensing-pipelines", ["no_model_run"]),
+            ("كشف التكرار عند حدود البلاطات لطبقة المباني", "RECOMMENDED", "object-detection", "remote-sensing-pipelines", []),
+            ("Deduplicate building detection boxes across tile overlaps without running the model", "RECOMMENDED", "object-detection", "remote-sensing-pipelines", ["no_model_run"]),
+            ("اعمل دراسة تجمع الحرارة والغطاء النباتي", "RECOMMENDED", "scientific-research", "automated-geospatial-research", []),
+            ("Run a study combining air temperature and vegetation greenness", "RECOMMENDED", "scientific-research", "automated-geospatial-research", []),
+        ]
+        for req, status, delivery, owner, expected_constraints in g1_cases:
+            with self.subTest(request=req):
+                route = contextual_routing.recommend(req, {}, known)
+                self.assertEqual(route["status"], status)
+                self.assertEqual(route["delivery"], delivery)
+                self.assertEqual(route["owner_skill"], owner)
+                for c in expected_constraints:
+                    self.assertIn(c, route["constraints"])
+        # Missing dates/AOI reported separately from owner_skill selection
+        era5_route = contextual_routing.recommend("جهّز طلب حرارة الهواء من ERA5 ولا تنزّل حاجة", {}, known)
+        self.assertIn("time_range", era5_route["missing_inputs"])
+        self.assertIn("aoi_bounds", era5_route["missing_inputs"])
+        # Literature searches remain routed to academic research, not GIS execution
+        for lit_req in (
+            "ابحث عن الدراسات التي قارنت ERA5 بمحطات الرصد",
+            "ابحث عن أوراق ERA5",
+            "Search academic papers comparing ERA5 with weather stations",
+        ):
+            with self.subTest(lit_req=lit_req):
+                lit = contextual_routing.recommend(lit_req, {}, known)
+                self.assertEqual(lit["status"], "OUT_OF_SCOPE_LITERATURE")
+                self.assertIsNone(lit["owner_skill"])
+                self.assertEqual(lit["handoff_target"], "sirag-literature-review")
+
 
 if __name__ == "__main__":
     print(json.dumps(evaluation(), ensure_ascii=False, indent=2))

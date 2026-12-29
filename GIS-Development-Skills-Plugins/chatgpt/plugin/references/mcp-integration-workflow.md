@@ -18,6 +18,23 @@ MCP is an **adapter, not a parallel project owner**. If tools are not available,
 | Validate window/Ribbon/WebView2 | `desktop.ui.test` | execute | native Windows UI trace, screenshot where permitted |
 | Execute GIS algorithm | `gis.data.process` | execute | engine version, parameters, CRS/units, outputs |
 | Open saved GIS outputs | `gis.output.readback` | read | independent readback CRS/geometry/schema checks |
+| Inspect live ArcGIS Pro session | `arcgis.pro.session.inspect` | read | open APRX map/layer/CRS metadata over `127.0.0.1` |
+| Style/layout in ArcGIS Pro copy | `arcgis.pro.map.style_layout` | write | Dual-Key confirmation + output readback |
+| Run named ArcGIS Pro GP tool | `arcgis.pro.gp.execute` | execute, write | Dual-Key confirmation + `run_receipt.json` + T3 post-run validation |
+| Arbitrary ArcPy evaluation | `arcgis.pro.arcpy.eval` | execute, write, high_risk | **Disabled by default**; requires explicit elevated user approval |
+| Esri Location Platform MCP | `esri.location.services.query` | network, read, billable | **Free-First gate** + explicit Esri Credits/cost disclosure |
+| ArcGIS Enterprise Portal MCP | `esri.enterprise.portal.invoke` | network, execute | Explicit organizational RBAC & authorization scope |
+| Federated EO STAC search | `eo.federated.search` | network, read | `scenes.geojson` + provider license provenance |
+| Federated EO COG AOI stream | `eo.federated.stream_cog` | network, write | `PreflightGate` + CRS/NoData/SHA-256 readback |
+
+## ArcGIS Pro & Esri MCP Connection Selection Matrix
+
+| Target Environment | Recommended Bridge | Security & Free-First Controls |
+| --- | --- | --- |
+| **ArcGIS Pro 3.7+ (open interactive project)** | External user-installed `Knight60/ArcGIS-Pro-MCP` (AGPL-3.0, strictly unbundled) over `http://127.0.0.1:6520/mcp` (or `stdio-bridge.ps1`) | Use named C# tools and GP tools only; keep `execute_arcpy_code` (`arcgis.pro.arcpy.eval`) **disabled by default**; warn enterprise admins before installing any self-signed `.cer` into `Trusted Root Certification Authorities`. |
+| **ArcGIS Pro 3.0–3.6 or environments blocking C# add-ins** | Clean-Room MIT local `.pyt` bridge (`templates/arcgis-pro-mcp-bridge.pyt`) on `http://127.0.0.1:8765/mcp` | Enforce `127.0.0.1`-only binding, **Dual-Key Safety Gate** (server checkbox + per-call `confirm: true`), and **Deterministic Tool Parity** (standard `.pyt` tools alongside MCP). |
+| **Cloud Location / Enterprise Services** | Official Esri MCP for Location Platform / ArcGIS Enterprise (opt-in commercial/RBAC) | Gate behind `free-first-policy.md`: prefer Nominatim/Pelias/ORS/Planetary Computer/PyGeoFetch open providers unless user explicitly requests Esri with Credits & RBAC disclosed. |
+| **Headless / No-GUI or No Esri License** | Headless `arcgispro-py3` scripts (`dry_run=True` default) or Free-First PyQGIS/GDAL/GeoPandas fallback | Never block local T0/T1 authoring when ArcGIS Pro is absent; mark `T2–T4` honestly `NOT RUN`. |
 
 ## Tools and trust boundary
 

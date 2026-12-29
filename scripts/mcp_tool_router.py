@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "references" / "mcp-capability-registry.json"
 TOOL_ID = re.compile(r"^[a-zA-Z][a-zA-Z0-9_.:-]{0,127}$")
-EFFECTS = {"read", "write", "network", "execute", "destructive"}
+EFFECTS = {"read", "write", "network", "execute", "destructive", "billable", "high_risk"}
 PROTOCOLS = {"mcp", "native"}
 
 class ContractError(ValueError):
@@ -30,7 +30,7 @@ def _unique_strings(values, label):
     return values
 
 def _registry_ids(registry):
-    if not isinstance(registry, dict) or registry.get("schema_version") != "1.0":
+    if not isinstance(registry, dict) or registry.get("schema_version") not in ("1.0", "1.1"):
         raise ContractError("Invalid capability registry")
     rows = registry.get("capabilities")
     if not isinstance(rows, list) or not rows:
@@ -109,6 +109,9 @@ def route_plan(plan, inventory, registry=None):
                 "candidate_tool_id": preferred["tool_id"] if preferred else None,
                 "candidate_protocol": preferred["protocol"] if preferred else None,
                 "fallback_tool_ids": [t["tool_id"] for t in matches[1:]],
+                "security_flags": sorted(allowed[capability] & {"high_risk", "billable", "destructive"}),
+                "requires_free_first_disclosure": "billable" in allowed[capability],
+                "disabled_by_default": "high_risk" in allowed[capability],
                 "host_discovery_verified": False,
                 "host_permission_verified": False,
                 "can_execute": False

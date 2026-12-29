@@ -107,5 +107,22 @@ class APICatalogTests(unittest.TestCase):
         self.assertIn('COG', entry['formats'])
         self.assertEqual('free-conditional', entry['cost_tier'])
 
+    def test_weather_products_foreign_keys_and_commercial_ok_filter(self):
+        service_ids = {s['id'] for s in self.catalog['services']}
+        weather = json.loads((ROOT / 'references/weather-products.json').read_text(encoding='utf-8'))
+        self.assertGreaterEqual(len(weather['products']), 4)
+        for product in weather['products']:
+            self.assertIn(product['service_id'], service_ids,
+                          f"Orphan service_id {product['service_id']} in weather-products.json")
+        # Confirm pygeofetch and ECMWF entries exist
+        self.assertTrue({'copernicus-cds', 'ecmwf-open-data', 'copernicus-ads', 'pygeofetch'}.issubset(service_ids))
+        # Confirm --commercial-ok excludes free-noncommercial (e.g. open-meteo-geocoding) and CC BY-NC
+        commercial_hits = self.searcher.search(self.catalog['services'], commercial_ok=True)
+        commercial_ids = {s['id'] for s in commercial_hits}
+        self.assertNotIn('open-meteo-geocoding', commercial_ids)
+        self.assertNotIn('open-meteo-forecast', commercial_ids)
+        self.assertNotIn('opencage-geocoding', commercial_ids)
+        self.assertFalse(any(s['access'] == 'free-noncommercial' for s in commercial_hits))
+
 if __name__=='__main__':
     unittest.main()

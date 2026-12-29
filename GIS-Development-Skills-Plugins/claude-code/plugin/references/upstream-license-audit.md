@@ -41,3 +41,13 @@ python scripts/audit_license_catalog.py --unverified --json
 5. Review the [free-first policy](free-first-policy.md) and [source intake workflow](source-intake-workflow.md). Do not change a whole catalog to “verified” based on one file or owner metadata.
 
 Audit coverage is explicit, not a substitute for external legal advice.
+
+## 2026-12-29 Audit Addendum — ArcGIS MCP, PyGeoFetch & Post-Run Validation Sources (Plan 0012)
+
+| Source | License / Legal Status | Repository Handling Policy | Security / Operational Notes |
+| --- | --- | --- | --- |
+| [EOCoreINT/pygeofetch](https://github.com/EOCoreINT/pygeofetch) (`v2.7.4.5`) | **MIT** | Recommended Free-First optional Python CLI/SDK in `free-geospatial-apis.json` & `examples/pygeofetch-stac-pipeline/` | Wraps 22 EO providers (20 active); enforce Free-First open providers, block deprecated `esa_scihub` and unimplemented `google_earth_engine`, and preserve underlying imagery licenses. |
+| [danmaps/gis-agent-skills](https://github.com/danmaps/gis-agent-skills) | **UNVERIFIED** (README badge claims MIT; root `LICENSE` returns `404`) | Quarantined (`New Skill/SKILLS_REGISTRY.json#0007`, `EXT-081`); **Clean-Room pattern inspiration only — zero verbatim `SKILL.md` copying** | Original MIT implementations authored cleanly in `scripts/gis_post_run_validator.py`, `schemas/post-run-validation.schema.json`, and `references/arcpy-safety-and-audit-checklist.md`. |
+| [Esri Official MCP Support](https://www.esri.com/about/newsroom/announcements/esri-brings-location-intelligence-to-ai-agents-with-mcp-support) | **Commercial / Enterprise Licensed** | Opt-in external MCP provider gated behind `free-first-policy.md` | Requires explicit disclosure of Esri Credits/billing (`esri.location.services.query`) and Enterprise RBAC (`esri.enterprise.portal.invoke`). |
+| [Knight60/ArcGIS-Pro-MCP](https://github.com/Knight60/ArcGIS-Pro-MCP) | **AGPL-3.0** (with commercial option) | **External user-installed local server ONLY — strictly unbundled from MIT repo** | Runs locally on `127.0.0.1:6520/mcp` for ArcGIS Pro 3.7+; mark `arcgis.pro.arcpy.eval` (`execute_arcpy_code`) `high_risk` and disabled by default; warn enterprise admins before installing self-signed `.cer` certificates into `Trusted Root Certification Authorities`. |
+| [genki12/arcgis-pro-ai-assistant](https://github.com/genki12/arcgis-pro-ai-assistant) | **`UNDECLARED`** (no `LICENSE` file) | **Clean-Room architectural reference ONLY — zero code copying** | Inspired original MIT `templates/arcgis-pro-mcp-bridge.pyt` (`127.0.0.1:8765/mcp`, Dual-Key Gate, Deterministic Tool Parity) for ArcGIS Pro 3.0–3.8. |

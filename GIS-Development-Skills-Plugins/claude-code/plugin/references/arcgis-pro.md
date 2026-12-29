@@ -10,7 +10,7 @@ Official reference: https://pro.arcgis.com/en/pro-app/latest/arcpy/geoprocessing
 - Use `arcpy.mp` for ArcGIS Pro map and layout automation; never mechanically rename an `arcpy.mapping` operation.
 - Unit/integration test outside ArcGIS Pro where possible, then run the actual `.pyt` in ArcGIS Pro before reporting it works.
 
-**Safe starter:** `templates/arcgis-pro-toolbox.pyt` copies feature geometries/attributes to a new destination without mutating the source.
+**Safe starter:** `templates/arcgis-pro-toolbox.pyt` copies feature geometries/attributes to a new destination without mutating the source. For Dual-Mode `.pyt` + localhost (`127.0.0.1`) MCP Bridge with Dual-Key Safety Gate and Deterministic Tool Parity (ArcGIS Pro 3.0–3.8), use `templates/arcgis-pro-mcp-bridge.pyt` alongside [`arcpy-safety-and-audit-checklist.md`](arcpy-safety-and-audit-checklist.md).
 
 **Official resources:** https://github.com/Esri/arcpy ; https://github.com/Esri/arcgis-python-api
 

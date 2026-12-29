@@ -25,6 +25,8 @@ license: MIT
 
 ```bash
 python scripts/mcp_tool_router.py --plan examples/mcp-tool-routing/plan.example.json --inventory examples/mcp-tool-routing/inventory.example.json
+python scripts/mcp_tool_router.py --plan examples/mcp-tool-routing/arcgis-pro-live-mcp.plan.json --inventory examples/mcp-tool-routing/arcgis-pro-live-mcp.inventory.json
+python scripts/mcp_tool_router.py --plan examples/mcp-tool-routing/esri-mcp-free-first.plan.json --inventory examples/mcp-tool-routing/arcgis-pro-live-mcp.inventory.json
 python scripts/intent_router.py --plan examples/mcp-tool-routing/plan.example.json --workflow --mcp-inventory examples/mcp-tool-routing/inventory.example.json --format json
 ```
 

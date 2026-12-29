@@ -1,0 +1,110 @@
+{
+  "version": "1.4.0",
+  "profiles": [
+    "python",
+    "javascript",
+    "nodejs",
+    "web",
+    "desktop",
+    "ai-skill",
+    "ai-agent",
+    "gis",
+    "geospatial",
+    "documentation",
+    "data-pipeline",
+    "multi-platform-plugin"
+  ],
+  "preferred_response_language": "ar",
+  "local_checks": {
+    "lint": [
+      "python -B scripts/validate_catalog.py",
+      "python -B scripts/validate_engine_profiles.py",
+      "python -B scripts/validate_api_catalog.py",
+      "python -B scripts/validate_data_repositories.py",
+      "python -B scripts/validate_skill_pack.py",
+      "python -B scripts/skill_preflight.py . --all-skills",
+      "python -B scripts/build_manifest.py --check",
+      "python -B scripts/audit_skill_graph.py",
+      "python -B scripts/audit_agent_policy.py",
+      "python -B scripts/security_audit.py --root . --format text"
+    ],
+    "test": [
+      "python -B scripts/run_3000_scenarios.py",
+      "python -B -m unittest discover -s tests",
+      "python -B -m unittest discover -s plugin-system/tests"
+    ],
+    "build": [
+      "python -B plugin-system/core/pipeline.py --check-only"
+    ]
+  },
+  "strict_actions_pinning": true,
+  "require_clean_git_for_push": true,
+  "audited_defensive_fixtures": [
+    "references/security/agent-safety.md:22",
+    "reports/gaib/baseline_B.json:113",
+    "scripts/development_journal.py:43",
+    "tests/agent_behavior/pilot_cases.json:65",
+    "tests/test_p03_knowledge_base.py:381",
+    "tests/test_security_guardian.py:92",
+    "tests/test_skill_intake.py:52",
+    "GIS-Development-Skills-Plugins/antigravity/plugin/references/security/agent-safety.md:22",
+    "GIS-Development-Skills-Plugins/antigravity/plugin/scripts/development_journal.py:43",
+    "GIS-Development-Skills-Plugins/antigravity/plugin/tests/agent_behavior/pilot_cases.json:65",
+    "GIS-Development-Skills-Plugins/antigravity/plugin/tests/test_p03_knowledge_base.py:381",
+    "GIS-Development-Skills-Plugins/antigravity/plugin/tests/test_security_guardian.py:92",
+    "GIS-Development-Skills-Plugins/antigravity/plugin/tests/test_skill_intake.py:52",
+    "GIS-Development-Skills-Plugins/chatgpt/plugin/references/security/agent-safety.md:22",
+    "GIS-Development-Skills-Plugins/chatgpt/plugin/scripts/development_journal.py:43",
+    "GIS-Development-Skills-Plugins/chatgpt/plugin/tests/agent_behavior/pilot_cases.json:65",
+    "GIS-Development-Skills-Plugins/chatgpt/plugin/tests/test_p03_knowledge_base.py:381",
+    "GIS-Development-Skills-Plugins/chatgpt/plugin/tests/test_security_guardian.py:92",
+    "GIS-Development-Skills-Plugins/chatgpt/plugin/tests/test_skill_intake.py:52",
+    "GIS-Development-Skills-Plugins/claude-ai/plugin/references/security/agent-safety.md:22",
+    "GIS-Development-Skills-Plugins/claude-ai/plugin/scripts/development_journal.py:43",
+    "GIS-Development-Skills-Plugins/claude-ai/plugin/tests/agent_behavior/pilot_cases.json:65",
+    "GIS-Development-Skills-Plugins/claude-ai/plugin/tests/test_p03_knowledge_base.py:381",
+    "GIS-Development-Skills-Plugins/claude-ai/plugin/tests/test_security_guardian.py:92",
+    "GIS-Development-Skills-Plugins/claude-ai/plugin/tests/test_skill_intake.py:52",
+    "GIS-Development-Skills-Plugins/claude-code/plugin/references/security/agent-safety.md:22",
+    "GIS-Development-Skills-Plugins/claude-code/plugin/scripts/development_journal.py:43",
+    "GIS-Development-Skills-Plugins/claude-code/plugin/tests/agent_behavior/pilot_cases.json:65",
+    "GIS-Development-Skills-Plugins/claude-code/plugin/tests/test_p03_knowledge_base.py:381",
+    "GIS-Development-Skills-Plugins/claude-code/plugin/tests/test_security_guardian.py:92",
+    "GIS-Development-Skills-Plugins/claude-code/plugin/tests/test_skill_intake.py:52",
+    "GIS-Development-Skills-Plugins/codex/plugin/references/security/agent-safety.md:22",
+    "GIS-Development-Skills-Plugins/codex/plugin/scripts/development_journal.py:43",
+    "GIS-Development-Skills-Plugins/codex/plugin/tests/agent_behavior/pilot_cases.json:65",
+    "GIS-Development-Skills-Plugins/codex/plugin/tests/test_p03_knowledge_base.py:381",
+    "GIS-Development-Skills-Plugins/codex/plugin/tests/test_security_guardian.py:92",
+    "GIS-Development-Skills-Plugins/codex/plugin/tests/test_skill_intake.py:52",
+    "GIS-Development-Skills-Plugins/cursor/plugin/references/security/agent-safety.md:22",
+    "GIS-Development-Skills-Plugins/cursor/plugin/scripts/development_journal.py:43",
+    "GIS-Development-Skills-Plugins/cursor/plugin/tests/agent_behavior/pilot_cases.json:65",
+    "GIS-Development-Skills-Plugins/cursor/plugin/tests/test_p03_knowledge_base.py:381",
+    "GIS-Development-Skills-Plugins/cursor/plugin/tests/test_security_guardian.py:92",
+    "GIS-Development-Skills-Plugins/cursor/plugin/tests/test_skill_intake.py:52",
+    "GIS-Development-Skills-Plugins/portable-agent-plugin/plugin/references/security/agent-safety.md:22",
+    "GIS-Development-Skills-Plugins/portable-agent-plugin/plugin/scripts/development_journal.py:43",
+    "GIS-Development-Skills-Plugins/portable-agent-plugin/plugin/tests/agent_behavior/pilot_cases.json:65",
+    "GIS-Development-Skills-Plugins/portable-agent-plugin/plugin/tests/test_p03_knowledge_base.py:381",
+    "GIS-Development-Skills-Plugins/portable-agent-plugin/plugin/tests/test_security_guardian.py:92",
+    "GIS-Development-Skills-Plugins/portable-agent-plugin/plugin/tests/test_skill_intake.py:52"
+  ],
+  "docs": {
+    "readme_path": "README.md",
+    "docs_root": "docs",
+    "landing_page": "index.html",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "primary_language": "en",
+    "clean_urls": true
+  },
+  "pr_workflow": {
+    "strategy": "direct_main_authorized",
+    "default_branch": "main",
+    "require_local_preflight": true,
+    "allow_direct_main_push": false
+  }
+}

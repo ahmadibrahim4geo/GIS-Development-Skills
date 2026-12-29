@@ -1,7 +1,7 @@
 # OpenAI Codex (CLI / Desktop) (`codex`)
 
 - **Plugin ID:** `ahmadibrahim4geo.gis-development-skills`
-- **Version:** `0.5.0` (`6ecaecf7d18ed461c9fc81f54e26d05a1b775a02`)
+- **Version:** `0.6.0` (`d924a0ba7264597961bfd5add0b260f071a8c60f`)
 - **Phase Status:** `ACTIVE_P09`
 - **Manifest:** [plugin/.codex-plugin/plugin.json](plugin/.codex-plugin/plugin.json)
 - **Parity Report:** [parity-report.json](parity-report.json)

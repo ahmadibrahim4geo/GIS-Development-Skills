@@ -62,6 +62,12 @@ Read [STAC/COG workflow](../../examples/remote-sensing/STAC_COG_WORKFLOW.md), [p
 
 [Earth View architecture](../../references/earth-view-architecture.md) separates public NASA GIBS image **visualizations** from authenticated Sentinel Process/Catalog products, dated layer previews and time-lapse mosaics. Preserve real acquisition dates and scientific band/cloud QA instead of treating screen pixels as calibrated source data.
 
+## Windowed NDVI, PyGeoFetch COG streaming, and object detection QA
+
+- **Windowed/chunked NDVI GeoTIFF readback:** Use [ndvi_window.py](../../examples/remote-sensing/ndvi_window.py) to separate raw Sentinel-2 L2A PB 04.00+ DN (`+ (-1000) / 10000`) from pre-scaled reflectance (never double-apply offset), apply nearest-neighbor categorical SCL masks, write GeoTIFF with CRS/transform/NoData, verify readback, and benchmark chunked boundary parity before introducing Dask/Zarr.
+- **Federated EO search & COG AOI streaming (`PyGeoFetch`):** Prefer Free-First open providers (`planetary_computer`, `element84`, `aws_earth`, `noaa_big_data`) via `pygeofetch doctor` -> `search run --output scenes.geojson` -> `PreflightGate` -> AOI COG streaming -> indices/SAR/InSAR with full scene provenance; block deprecated `esa_scihub` and unimplemented `google_earth_engine` ([example](../../examples/pygeofetch-stac-pipeline/README.md)).
+- **Object detection deduplication & reliability:** Use [detection_evaluation.py](../../examples/remote-sensing/detection_evaluation.py) to verify GSD resolution feasibility and leakage-free geographic train/val/test splits, run cross-tile same-class IoU NMS with a suppression audit log, and match 1:1 against independent reference truth (or report `UNEVALUATED` candidate counts when reference truth is absent).
+
 ## Agent-assisted source search, not invented Earth observations
 
 Use [agentic-stac](https://github.com/opengeos/agentic-stac), [gee-agents](https://github.com/opengeos/gee-agents) and [geoai-skills](https://github.com/opengeos/geoai-skills) as independent implementation candidates only after host/auth/license checks. Query the [data catalog specialist](../geospatial-data-catalogs/SKILL.md) to find verified sources; ask [Geospatial AI Agents](../geospatial-ai-agents/SKILL.md) for schema validation, cost confirmations and reproducible provenance. Do not trust an LLM generated STAC asset URL without independently reading real item metadata.

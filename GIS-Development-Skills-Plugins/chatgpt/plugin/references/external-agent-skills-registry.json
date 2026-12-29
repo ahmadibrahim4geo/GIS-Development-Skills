@@ -1363,6 +1363,26 @@
       "permissions_reviewed": false,
       "approved_for_install": false,
       "auto_execute": false
+    },
+    {
+      "id": "EXT-081",
+      "name": "danmaps/gis-agent-skills",
+      "source": "https://github.com/danmaps/gis-agent-skills",
+      "verified_ref": "main-unpinned-clean-room-only",
+      "license": "UNVERIFIED (README badge MIT, root LICENSE 404)",
+      "capabilities": [
+        "post-run-validation",
+        "schema-smells",
+        "arcpy-safety-audit",
+        "agol-publish-checklist"
+      ],
+      "new_value_vs_existing": "Clean-Room architectural patterns for quantitative post-run GIS validation, ArcPy dry-run safety, APRX audit, and AGOL pre-publish checks (mapped to EXT-081; Plan 0012 proposed EXT-010 which is already assigned to TerraLabAI/geoai-skills)",
+      "status": "candidate-review-only",
+      "source_plan": "New Skill/SKILLS_REGISTRY.json#0007 + Plan 0012 (ArcGIS MCP & PyGeoFetch)",
+      "new_skill_id": "0007",
+      "permissions_reviewed": false,
+      "approved_for_install": false,
+      "auto_execute": false
     }
   ]
 }

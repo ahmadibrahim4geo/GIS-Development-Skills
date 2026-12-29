@@ -46,10 +46,12 @@ Follow **Safe Stripping Progression (`HIDE` before `REMOVE`)**: start with `HIDE
 
 ---
 
-## 5. Twenty-Seven Benchmark OSS Projects & `QGIS` vs `GeoLibre` vs `RustGIS` (`REQ-EV2-042`)
+## 5. Twenty-Five Benchmark OSS Projects & `QGIS` vs `GeoLibre` vs `RustGIS` (`REQ-EV2-042`)
 
 Canonical IDs live in [`project-catalog.json`](project-catalog.json) & [`engine-capability-profiles.json`](engine-capability-profiles.json):
-`qgis-qgis`, `opengeos-geolibre`, `opengeos-rustgis`, `openjump-gis-openjump`, `gvsig-gvsig-desktop`, `locationtech-udig`, `saga-gis-saga-gis`, `osgeo-grass`, `jblindsay-whitebox-tools`, `osgeo-gdal`, `osgeo-proj`, `libgeos-geos`, `pdal-pdal`, `orfeotoolbox-otb`, `senbox-org-snap-desktop`, `kde-marble`, `openorienteering-mapper`, `maplibre-maplibre-native`, `maplibre-maplibre-gl-js`, `openlayers-openlayers`, `cesiumgs-cesium`, `mapsui-mapsui`, `opengisch-qfield`, `merginmaps-mobile`, `josm-josm`, `openstreetmap-id`, `opendronemap-odm`.
+`qgis-qgis`, `opengeos-geolibre`, `opengeos-rustgis`, `openjump-gis-openjump`, `saga-gis-saga-gis`, `osgeo-grass`, `jblindsay-whitebox-tools`, `osgeo-gdal`, `osgeo-proj`, `libgeos-geos`, `pdal-pdal`, `orfeotoolbox-otb`, `senbox-org-snap-desktop`, `kde-marble`, `openorienteering-mapper`, `maplibre-maplibre-native`, `maplibre-maplibre-gl-js`, `openlayers-openlayers`, `cesiumgs-cesium`, `mapsui-mapsui`, `opengisch-qfield`, `merginmaps-mobile`, `josm-josm`, `openstreetmap-id`, `opendronemap-odm`.
+
+*(Note: legacy Java desktop GIS apps such as gvSIG Desktop and uDig are excluded from canonical profile IDs until independently source-audited and added to `project-catalog.json`.)*
 
 | Dimension | `QGIS` (`C++/Qt`) | `GeoLibre` | `RustGIS` (`Rust`) |
 |---|---|---|---|

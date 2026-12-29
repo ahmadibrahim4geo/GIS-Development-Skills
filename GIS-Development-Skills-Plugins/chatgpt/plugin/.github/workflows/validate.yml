@@ -19,6 +19,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, Node.js 24
         with:
@@ -67,10 +68,10 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Syntax check GIS templates
         run: |
-          python -m py_compile templates/arcmap-script-tool.py templates/arcgis-pro-toolbox.pyt templates/qgis-processing-algorithm.py templates/standalone-geojson-summary.py
+          python -m py_compile templates/arcmap-script-tool.py templates/arcgis-pro-toolbox.pyt templates/arcgis-pro-mcp-bridge.pyt templates/qgis-processing-algorithm.py templates/standalone-geojson-summary.py
       - name: Syntax check production examples
         run: |
-          python -m py_compile examples/network-topology/audit_network.py examples/data-catalogs/search_sources.py examples/stac-offline/inspect_items.py examples/terrain-slope/slope_ascii.py examples/api-ingestion/weather_to_geojson.py examples/batch-export/export_layouts_arcgis_pro.py
+          python -m py_compile examples/network-topology/audit_network.py examples/data-catalogs/search_sources.py examples/stac-offline/inspect_items.py examples/terrain-slope/slope_ascii.py examples/api-ingestion/weather_to_geojson.py examples/api-ingestion/ecmwf/plan_request.py examples/api-ingestion/ecmwf/read_fields.py examples/remote-sensing/ndvi_window.py examples/remote-sensing/climate_eo_pairing.py examples/remote-sensing/detection_evaluation.py examples/pygeofetch-stac-pipeline/offline_fixture_test.py examples/batch-export/export_layouts_arcgis_pro.py
       - name: Syntax check helpers and native acceptance scripts
         run: |
-          python -m py_compile scripts/mcp_tool_router.py scripts/intent_router.py scripts/verify_completion.py scripts/audit_skill_graph.py scripts/development_journal.py scripts/build_manifest.py scripts/audit_license_catalog.py scripts/validate_data_repositories.py scripts/validate_evidence.py scripts/validate_evidence_tiers.py scripts/monitor_public_services.py scripts/benchmark_gis_examples.py fixtures/generate_binary_fixtures.py native_tests/arcgis_pro_acceptance.py native_tests/qgis_acceptance.py scripts/gis_code_discovery.py scripts/prepare_visual_asset.py scripts/evaluate_visual_skill.py scripts/build_skill_bundle.py scripts/security_guardian.py scripts/skill_preflight.py scripts/check_engine_decision.py scripts/skill_gap_check.py scripts/safe_xml.py scripts/check_phase_gate.py scripts/run_3000_scenarios.py
+          python -m py_compile scripts/mcp_tool_router.py scripts/intent_router.py scripts/verify_completion.py scripts/audit_skill_graph.py scripts/development_journal.py scripts/build_manifest.py scripts/audit_license_catalog.py scripts/validate_data_repositories.py scripts/validate_evidence.py scripts/validate_evidence_tiers.py scripts/monitor_public_services.py scripts/benchmark_gis_examples.py fixtures/generate_binary_fixtures.py native_tests/arcgis_pro_acceptance.py native_tests/qgis_acceptance.py scripts/gis_code_discovery.py scripts/prepare_visual_asset.py scripts/evaluate_visual_skill.py scripts/build_skill_bundle.py scripts/security_guardian.py scripts/skill_preflight.py scripts/check_engine_decision.py scripts/skill_gap_check.py scripts/safe_xml.py scripts/check_phase_gate.py scripts/run_3000_scenarios.py scripts/inspect_geo_input.py scripts/gis_post_run_validator.py

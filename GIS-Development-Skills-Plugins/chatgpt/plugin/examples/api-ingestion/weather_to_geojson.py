@@ -5,11 +5,26 @@ Live Open-Meteo modeled forecast retrieval is explicitly opt-in. No API key
 is embedded, and CI does not contact the service.
 """
 import argparse
+from datetime import datetime
 import json
 import math
+import re
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+
+ISO_MINUTE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$")
+
+
+def validate_utc_minute(stamp):
+    """Validate an ISO-8601 YYYY-MM-DDTHH:MM calendar timestamp strictly."""
+    if not isinstance(stamp, str) or not ISO_MINUTE_RE.fullmatch(stamp):
+        raise ValueError("Expected YYYY-MM-DDTHH:MM UTC timestamps")
+    try:
+        datetime.strptime(stamp, "%Y-%m-%dT%H:%M")
+    except ValueError as exc:
+        raise ValueError(f"Invalid calendar timestamp: {stamp}") from exc
+    return stamp
 
 
 def convert(payload, lat, lon, source="synthetic-fixture"):
@@ -26,19 +41,38 @@ def convert(payload, lat, lon, source="synthetic-fixture"):
     if not times or len(times) != len(values):
         raise ValueError("Missing or unequal time/temperature arrays")
     features = []
+    seen_timestamps = set()
+    missing_count = 0
     for stamp, raw in zip(times, values):
-        if not isinstance(stamp, str) or len(stamp) != 16 or stamp[10] != "T":
-            raise ValueError("Expected YYYY-MM-DDTHH:MM UTC timestamps")
+        valid_stamp = validate_utc_minute(stamp)
+        if valid_stamp in seen_timestamps:
+            raise ValueError(f"Duplicate UTC timestamp: {valid_stamp}")
+        seen_timestamps.add(valid_stamp)
         if raw is None:
+            missing_count += 1
             continue
         value = float(raw)
         if not math.isfinite(value):
             raise ValueError("Non-finite temperature")
         features.append({"type": "Feature",
                          "geometry": {"type": "Point", "coordinates": [lon, lat]},
-                         "properties": {"timestamp_utc": stamp + "Z",
+                         "properties": {"timestamp_utc": valid_stamp + "Z",
                                         "temperature_c": value, "source": source}})
-    return {"type": "FeatureCollection", "features": features}
+    total_records = len(times)
+    valid_records = len(features)
+    return {
+        "type": "FeatureCollection",
+        "features": features,
+        "metadata": {
+            "source": source,
+            "timezone": payload.get("timezone"),
+            "unit": "degC",
+            "total_records": total_records,
+            "valid_records": valid_records,
+            "missing_records_excluded": missing_count,
+            "valid_fraction": round(valid_records / total_records, 6),
+        },
+    }
 
 
 def fetch_live(lat, lon):

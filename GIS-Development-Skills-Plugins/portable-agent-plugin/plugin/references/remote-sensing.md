@@ -17,4 +17,4 @@ Do not conflate named software. **EarthMapper** is shared by multiple independen
 6. Document normalization, model version, data leakage prevention, reproducible seeds, metric definitions and confidence/uncertainty where possible.
 7. Distinguish research papers from tested software; mark models or pretrained weights as unavailable until verified.
 
-Related runtime libraries: GDAL, Rasterio, GRASS, spyndex, and geo-enabled Python or Rust utilities.
+Related runtime libraries: GDAL, Rasterio, GRASS, spyndex, PyGeoFetch (MIT federated STAC/COG AOI streaming via `examples/pygeofetch-stac-pipeline/`), and geo-enabled Python or Rust utilities. See `examples/remote-sensing/ndvi_window.py` for windowed/chunked Sentinel-2 L2A NDVI with PB 04.00+ offset guards and `examples/remote-sensing/detection_evaluation.py` for cross-tile IoU deduplication and 1:1 ground-truth metrics.

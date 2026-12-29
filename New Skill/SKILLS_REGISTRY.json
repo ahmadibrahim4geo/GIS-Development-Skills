@@ -127,6 +127,28 @@
       "security_review": "NOT RUN",
       "runtime_test": "NOT RUN",
       "active": false
+    },
+    {
+      "id": "0007",
+      "name": "danmaps/gis-agent-skills",
+      "source": "https://github.com/danmaps/gis-agent-skills",
+      "revision": "main-unpinned-clean-room-only",
+      "license": "UNVERIFIED (README badge claims MIT, but root LICENSE returns 404)",
+      "license_evidence": "MISSING_ROOT_LICENSE_404 — Clean-Room pattern inspiration only; verbatim SKILL.md copying prohibited",
+      "declared_effects": [
+        "read",
+        "write",
+        "execute"
+      ],
+      "dependencies": [
+        "ArcGIS Pro / ArcPy for ArcPy-specific patterns; Clean-Room stdlib re-implementation used in GIS Development Skills"
+      ],
+      "purpose": "Quarantined reference for post-run-validation, schema-smells, analysis-readiness-check, ArcPy dry-run/receipts, APRX project-audit, and AGOL publish checklist. Clean-Room design inspiration only.",
+      "status": "CANDIDATE_UNREVIEWED",
+      "path": "New Skill/candidates/0007_danmaps-gis-agent-skills",
+      "security_review": "NOT RUN",
+      "runtime_test": "NOT RUN",
+      "active": false
     }
   ]
 }

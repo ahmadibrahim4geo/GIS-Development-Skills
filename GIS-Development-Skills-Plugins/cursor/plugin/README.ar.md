@@ -20,16 +20,16 @@
 
 **GIS Development Skills** منظومة مهارات ثنائية اللغة ومراعية للأمان موجّهة لوكلاء البرمجة لتطوير أدوات `QGIS` و`ArcGIS`، وتطبيقات سطح المكتب المستقلة، وخرائط الويب ثنائية وثلاثية الأبعاد، وتطبيقات الموبايل دون اتصال، ومسارات التحليل المكاني والأبحاث الجغرافية. تعتمد على فهم الهدف ومعايير النجاح أولًا، ثم اختيار مختص واحد مسؤول، واجتياز بوابة الاستراتيجية `G1`، والتحقق بالأدلة قبل إعلان الاكتمال.
 
-مهارات تطوير برمجيات نظم المعلومات الجغرافية ومراجع مفتوحة المصدر، تشمل **41 مهارة قابلة للتثبيت** و**464 مرجعًا جغرافيًا** و**53 مصدرًا لواجهات البيانات والخدمات الجغرافية** و**26 دليلًا وبوابةً للبيانات**.
+مهارات تطوير برمجيات نظم المعلومات الجغرافية ومراجع مفتوحة المصدر، تشمل **41 مهارة قابلة للتثبيت** و**464 مرجعًا جغرافيًا** و**56 مصدرًا لواجهات البيانات والخدمات الجغرافية** و**26 دليلًا وبوابةً للبيانات**.
 
 | مجال المشروع | ابدأ بـ | أبرز القدرات |
 | --- | --- | --- |
-| أدوات ArcGIS وإضافات QGIS | [`arcgis-toolbox-engineering`](skills/arcgis-toolbox-engineering/SKILL.md) · [`qgis-plugin-development`](skills/qgis-plugin-development/SKILL.md) | عزل Python 3 / 2.7 في `.pyt` وتكامل PyQGIS Processing |
-| اختيار المحركات وتطبيقات سطح المكتب | [`geospatial-engine-selection`](skills/geospatial-engine-selection/SKILL.md) · [`qgis-engine-integration`](skills/qgis-engine-integration/SKILL.md) · [`gis-desktop-application-development`](skills/gis-desktop-application-development/SKILL.md) | بوابة القرار `G1` وتقييم البرامج الأساس مفتوحة المصدر قبل بناء واجهة جديدة |
+| أدوات ArcGIS وإضافات QGIS | [`arcgis-toolbox-engineering`](skills/arcgis-toolbox-engineering/SKILL.md) · [`qgis-plugin-development`](skills/qgis-plugin-development/SKILL.md) | عزل Python 3 / 2.7 في `.pyt`، قالب جسر MCP المحلي (`127.0.0.1` + Dual-Key)، وتكامل PyQGIS Processing |
+| اختيار المحركات وتطبيقات سطح المكتب | [`geospatial-engine-selection`](skills/geospatial-engine-selection/SKILL.md) · [`qgis-engine-integration`](skills/qgis-engine-integration/SKILL.md) · [`gis-desktop-application-development`](skills/gis-desktop-application-development/SKILL.md) | بوابة القرار `G1` وتقييم البرامج الأساس مفتوحة المصدر وفحص واجهات Qt6 `.ui` |
 | خرائط الويب والموبايل والواجهات | [`geospatial-web-mapping`](skills/geospatial-web-mapping/SKILL.md) · [`gis-mobile-application-development`](skills/gis-mobile-application-development/SKILL.md) · [`web-design-development`](skills/web-design-development/SKILL.md) | `MapLibre` و`OpenLayers` و`Cesium 3D` وتزامن GNSS و`Impeccable #1` |
-| المعالجة المكانية والاستشعار والبيانات | [`geospatial-data-processing`](skills/geospatial-data-processing/SKILL.md) · [`remote-sensing-pipelines`](skills/remote-sensing-pipelines/SKILL.md) · [`terrain-hydrology-lidar`](skills/terrain-hydrology-lidar/SKILL.md) · [`spatial-databases`](skills/spatial-databases/SKILL.md) | `GDAL/PROJ` والمؤشرات الطيفية والأقنعة و`PDAL` وقواعد `PostGIS` |
-| المساقط وKML وAPIs والأبحاث | [`coordinate-reference-systems`](skills/coordinate-reference-systems/SKILL.md) · [`kml-kmz-engineering`](skills/kml-kmz-engineering/SKILL.md) · [`geospatial-api-integration`](skills/geospatial-api-integration/SKILL.md) · [`automated-geospatial-research`](skills/automated-geospatial-research/SKILL.md) | أنظمة `EPSG` والحفاظ على `StyleMap/KMZ` والخدمات المجانية أولًا |
-| التوجيه والجودة والأمان | [`prompt-intent-orchestrator`](skills/prompt-intent-orchestrator/SKILL.md) · [`gis-development`](skills/gis-development/SKILL.md) · [`gis-security-guardian`](skills/gis-security-guardian/SKILL.md) · [`completion-evidence`](skills/completion-evidence/SKILL.md) | تدرج `L0–L5` وبوابات `I0–I4` وأمان XML/المسارات و`DoneProof` |
+| المعالجة المكانية والاستشعار والطقس | [`geospatial-data-processing`](skills/geospatial-data-processing/SKILL.md) · [`remote-sensing-pipelines`](skills/remote-sensing-pipelines/SKILL.md) · [`terrain-hydrology-lidar`](skills/terrain-hydrology-lidar/SKILL.md) · [`spatial-databases`](skills/spatial-databases/SKILL.md) | `GDAL/PROJ`، حساب NDVI بالنافذة، بث `PyGeoFetch` لـ COG، كشف الأجسام و`NMS`، فك ملفات `ECMWF/ERA5` |
+| المساقط وKML وAPIs والأبحاث | [`coordinate-reference-systems`](skills/coordinate-reference-systems/SKILL.md) · [`kml-kmz-engineering`](skills/kml-kmz-engineering/SKILL.md) · [`geospatial-api-integration`](skills/geospatial-api-integration/SKILL.md) · [`automated-geospatial-research`](skills/automated-geospatial-research/SKILL.md) | أنظمة `EPSG`، حفظ `StyleMap/KMZ`، فلتر `--commercial-ok`، ودمج المناخ والاستشعار (`DELTA-01`) |
+| التوجيه والجودة والأمان | [`prompt-intent-orchestrator`](skills/prompt-intent-orchestrator/SKILL.md) · [`gis-development`](skills/gis-development/SKILL.md) · [`gis-security-guardian`](skills/gis-security-guardian/SKILL.md) · [`completion-evidence`](skills/completion-evidence/SKILL.md) | `L0–L5` / `I0–I4`، سجل MCP v1.1، التحقق الكمي بعد التشغيل (`T3`)، `DoneProof` وسجل SHA-256 |
 
 ## التثبيت للوكلاء البرمجيين
 
@@ -87,4 +87,4 @@ python scripts/run_3000_scenarios.py
 
 - **منع نسخ الكود دون ترخيص:** جميع المستودعات المرتبطة تحتفظ بتراخيصها الأصلية، ووجود رابط في الدليل لا يمنح حق إعادة توزيع الشيفرة أو الصور أو مفاتيح الخدمات.
 - **الصدق الهندسي:** نجاح اختبارات `T0/T1` لا يعني تشغيل البرامج التجارية أو واجهات المستخدم دون رصد فعلي، بينما تم توثيق التشغيل الفعلي المحلي لإصدار `QGIS 4.2.3`.
-- **الرخصة والصيانة:** السكربتات والقوالب والتعليمات الأصلية منشورة برخصة [MIT](LICENSE) وبصيانة [Ahmed Ibrahim](https://github.com/ahmadibrahim4geo) (إصدار `v0.5.0`).
+- **الرخصة والصيانة:** السكربتات والقوالب والتعليمات الأصلية منشورة برخصة [MIT](LICENSE) وبصيانة [Ahmed Ibrahim](https://github.com/ahmadibrahim4geo) (إصدار `v0.6.0`).

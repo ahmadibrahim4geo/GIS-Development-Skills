@@ -128,13 +128,13 @@
         "climate time-series",
         "gridded reanalysis"
       ],
-      "caveat": "Use CDS API client and secrets via environment or private configuration, not source control.",
-      "verified_on": "2026-10-24",
+      "caveat": "Use CDS API client and secrets via environment or private configuration, not source control. Local request planning and file decoding stay available offline via examples/api-ingestion/ecmwf/.",
+      "verified_on": "2026-12-29",
       "status": "unknown",
-      "last_checked": null,
+      "last_checked": "2026-12-29",
       "tested_by_repository": false,
       "native_runtime_verified": false,
-      "policy_changed": null,
+      "policy_changed": false,
       "cost_tier": "free-conditional"
     },
     {
@@ -1538,6 +1538,94 @@
       "native_runtime_verified": false,
       "policy_changed": null,
       "cost_tier": "free-conditional"
+    },
+    {
+      "id": "ecmwf-open-data",
+      "name": "ECMWF Open Data (IFS / AIFS Real-Time Forecasts)",
+      "category": "climate-weather",
+      "documentation_url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
+      "service_url": "https://data.ecmwf.int/forecasts/",
+      "access": "public-fair-use",
+      "authentication": "none",
+      "coverage": "global",
+      "formats": [
+        "GRIB2"
+      ],
+      "limits": "CC BY 4.0 open real-time forecast subset (0.25 deg); subject to ECMWF Open Data rate limits and forecast cycle retention window.",
+      "attribution": "Copyright © ECMWF, CC BY 4.0.",
+      "use_cases": [
+        "short-range weather forecast retrieval",
+        "IFS and AIFS GRIB2 decoding",
+        "ensemble member analysis"
+      ],
+      "caveat": "Raw numerical weather prediction outputs are NOT official severe-weather warnings. De-accumulate cumulative variables strictly within identical forecast reference_time and ensemble member.",
+      "verified_on": "2026-12-29",
+      "status": "unknown",
+      "last_checked": "2026-12-29",
+      "tested_by_repository": false,
+      "native_runtime_verified": false,
+      "policy_changed": false,
+      "cost_tier": "free-conditional"
+    },
+    {
+      "id": "copernicus-ads",
+      "name": "Copernicus Atmosphere Data Store (ADS / CAMS API)",
+      "category": "climate-weather",
+      "documentation_url": "https://ads.atmosphere.copernicus.eu/how-to-api",
+      "service_url": "https://ads.atmosphere.copernicus.eu/api",
+      "access": "free-registration",
+      "authentication": "account-token",
+      "coverage": "global and European regional",
+      "formats": [
+        "GRIB",
+        "NetCDF"
+      ],
+      "limits": "Free ADS account and personal access token required; accept dataset-specific CAMS license terms before retrieval.",
+      "attribution": "Contains modified Copernicus Atmosphere Monitoring Service (CAMS) information.",
+      "use_cases": [
+        "air quality forecasts",
+        "PM2.5 and atmospheric composition",
+        "CAMS reanalysis"
+      ],
+      "caveat": "Record pollutant species, units (e.g. kg m-3 vs ug m-3), model/pressure level, and forecast lead time; keep tokens out of source control.",
+      "verified_on": "2026-12-29",
+      "status": "unknown",
+      "last_checked": "2026-12-29",
+      "tested_by_repository": false,
+      "native_runtime_verified": false,
+      "policy_changed": false,
+      "cost_tier": "free-conditional"
+    },
+    {
+      "id": "pygeofetch",
+      "name": "PyGeoFetch Federated EO STAC/COG Client (MIT CLI & Python API)",
+      "category": "imagery-stac",
+      "documentation_url": "https://pygeofetch.readthedocs.io/",
+      "service_url": "https://github.com/EOCoreINT/pygeofetch",
+      "access": "self-hosted-open-source",
+      "authentication": "provider-dependent",
+      "coverage": "global multi-provider (20 active of 22 listed providers)",
+      "formats": [
+        "GeoJSON",
+        "COG",
+        "GeoTIFF",
+        "NetCDF"
+      ],
+      "limits": "MIT-licensed local CLI/SDK wrapping 22 providers: open no-account (planetary_computer, element84, aws_earth, noaa_big_data), free-account (copernicus, usgs, nasa_earthdata, alaska_satellite_facility, opentopography, jaxa_earth), commercial restricted (airbus_oneatlas, maxar_gbdx, planet), and disabled/unimplemented (esa_scihub, google_earth_engine).",
+      "attribution": "Preserve each underlying satellite provider license and scene attribution alongside PyGeoFetch (MIT).",
+      "use_cases": [
+        "federated satellite scene search to scenes.geojson",
+        "PreflightGate before COG AOI streaming",
+        "spectral indices and SAR/InSAR pipelines"
+      ],
+      "caveat": "PyGeoFetch is a client aggregator, not a data license grant. Always enforce Free-First provider selection, block deprecated esa_scihub and unimplemented google_earth_engine, and verify commercial restrictions before invoking paid providers.",
+      "verified_on": "2026-12-29",
+      "status": "unknown",
+      "last_checked": "2026-12-29",
+      "tested_by_repository": false,
+      "native_runtime_verified": false,
+      "policy_changed": false,
+      "cost_tier": "free-self-hosted"
     }
   ],
   "pricing_groups": {

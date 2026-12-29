@@ -129,3 +129,9 @@ python scripts/search_api_catalog.py --query sentinel
 ```
 
 The catalog is an independently maintained curated reference, not an API aggregator, credential provider, service uptime guarantee, or proxy. All third-party services retain their own terms.
+
+## Weather / Climate (ECMWF & Copernicus) and Federated EO (`PyGeoFetch`, 2026-12-29)
+
+- **ECMWF & Copernicus Climate/Atmosphere (`copernicus-cds`, `ecmwf-open-data`, `copernicus-ads`):** Product variable rules, bbox ordering (`[N, W, S, E]`), and accumulation boundaries live in [`references/weather-products.json`](weather-products.json) with offline planning and de-accumulation helpers in `examples/api-ingestion/ecmwf/`.
+- **PyGeoFetch (`pygeofetch`, MIT v2.7.4.5):** Federated CLI/Python client over 22 EO providers (20 active). Enforce Free-First open no-account providers (`planetary_computer`, `element84`, `aws_earth`, `noaa_big_data`), require user credentials for free-account providers (`copernicus`, `usgs`, `nasa_earthdata`, `alaska_satellite_facility`, `opentopography`, `jaxa_earth`), gate commercial providers (`airbus_oneatlas`, `maxar_gbdx`, `planet`), and block `esa_scihub` / `google_earth_engine`. See `examples/pygeofetch-stac-pipeline/README.md`.
+- **Commercial-safe filtering:** Run `python scripts/search_api_catalog.py --commercial-ok` to exclude `free-noncommercial`, `CC BY-NC`, `trial`, and `unavailable` entries.

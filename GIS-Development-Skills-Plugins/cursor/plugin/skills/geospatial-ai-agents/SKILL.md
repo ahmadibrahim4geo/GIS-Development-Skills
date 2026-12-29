@@ -16,7 +16,7 @@ For local handoffs, use the [engineering role workflow](../../references/enginee
 
 Use [portable execution guidance](../../references/portable-execution-guidance.md) to select effort, discover host capabilities and bound diagnostic retries. Model/framework independence describes the instructions, not verified support in every client; optional delegation still requires host/project authorization.
 
-For optional Model Context Protocol tools, load [MCP Tool Orchestration](../mcp-integration-and-tool-orchestration/SKILL.md) and the [capability routing contract](../../references/mcp-integration-workflow.md). Compare verified host-offered MCP and native adapters with the intended GIS operation; never infer an installed server from this documentation or bypass host approval.
+For optional Model Context Protocol tools, load [MCP Tool Orchestration](../mcp-integration-and-tool-orchestration/SKILL.md) and the [capability routing contract](../../references/mcp-integration-workflow.md). Compare verified host-offered MCP and native adapters (including opt-in local ArcGIS Pro MCP bridges on `127.0.0.1` with Dual-Key Confirmation and commercial Esri Location/Enterprise MCP gated behind Free-First disclosure) with the intended GIS operation; never infer an installed server from this documentation, enable `execute_arcpy_code` by default, or bypass host approval. For object-detection pipelines, pair with [Remote Sensing Pipelines](../remote-sensing-pipelines/SKILL.md) and [detection_evaluation.py](../../examples/remote-sensing/detection_evaluation.py) to log tile-overlap suppressions and report `UNEVALUATED` when ground truth is absent.
 
 
 ## Route by host

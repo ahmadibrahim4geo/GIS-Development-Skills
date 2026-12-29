@@ -12,6 +12,10 @@ ROUTES = {
     "wpf-app": ("gis-desktop-application-development", ("dotnet",), None),
     "qt-app": ("gis-desktop-application-development", ("qt-sdk",), None),
     "landsat-processing": ("remote-sensing-pipelines", (), None),
+    "eo-remote-sensing": ("remote-sensing-pipelines", (), None),
+    "object-detection": ("remote-sensing-pipelines", (), "geospatial-ai-agents"),
+    "weather-api-request": ("geospatial-api-integration", (), "geospatial-data-discovery"),
+    "weather-local-processing": ("geospatial-data-processing", (), None),
     "basemap-license": ("geospatial-data-discovery", (), "geospatial-data-catalogs"),
     "snapping-audit": ("gis-ui-command-audit", (), "gis-desktop-e2e-testing"),
     "skill-quarantine": ("gis-security-guardian", (), None),
@@ -45,6 +49,22 @@ MATCHES = {
     "landsat-processing": (
         r"landsat|لاندسات",
         r"ndvi|bands?|collection|pixel_qa|qa_pixel|حساب|باند|بندات|معالجه|مؤشر|سحب",
+    ),
+    "eo-remote-sensing": (
+        r"sentinel|سنتينل|مرئيه|مرئيات|صور فضائيه|satellite|cog\b",
+        r"ndvi|ndwi|ndmi|nbr|savi|evi|مؤشر|غطاء نباتي|معايره|قناع|سحب|spectral|reflectance",
+    ),
+    "object-detection": (
+        r"detect|detection|building|buildings|object|كشف|مباني|اجسام|بلاطات|overlap|iou|nms|dedup|تكرار عند حدود",
+        r"imagery|image|tile|tiles|building|buildings|object|مرئيه|صور|مباني|بلاطات|حدود البلاطات|كشف|iou|nms",
+    ),
+    "weather-api-request": (
+        r"\bera5\b|\becmwf\b|\bcds\b|\bcams\b|open-?meteo|حراره الهواء|بيانات (?:الطقس|مناخ)|weather data|reanalysis",
+        r"request|preview|plan|download|fetch|api|retrieve|جهز طلب|اعداد طلب|طلب |معاينه|تنزيل|تحميل|واجهة|سحب بيانات",
+    ),
+    "weather-local-processing": (
+        r"\bgrib2?\b|\bnetcdf\b|\.nc\b|\bera5\b|\becmwf\b|حراره|امطار|طقس|مناخ|temperature|precipitation",
+        r"local|file|open|read|mean|average|monthly|aggregate|ملف|محلي|افتح|اقرا|احسب متوسط|فك ملف|تجميع|معالجه",
     ),
     "basemap-license": (
         r"basemap|map tiles|tile cache|خريطه (?:اساس|خلفيه)|بلاطات|بيز ماب",
@@ -88,8 +108,25 @@ GIT_WORKFLOW_RX = re.compile(
 )
 AREAGIS_RX = re.compile(
     r"\b(?:floodstudy|lulc study|landslide susceptibility|cropstudy|urbanstudy|healthstudy|areagiskit)\b|"
+    r"(?:study|دراسه).*(?:temperature|(?:ال)?حراره).*(?:vegetation|ndvi|(?:ال)?غطاء (?:ال)?نباتي)|"
+    r"(?:study|دراسه).*(?:vegetation|ndvi|(?:ال)?غطاء (?:ال)?نباتي).*(?:temperature|(?:ال)?حراره)|"
     r"دراسه فيضانات|انهيارات ارضيه|غطاء ارضي مؤتمت|بحث جغرافي مؤتمت"
 )
+LITERATURE_RX = re.compile(
+    r"(?:ابحث عن|مراجعه|استعراض)\s+(?:ال)?(?:دراسات|اوراق|ابحاث|ادبيات)|"
+    r"\b(?:search|find|review)\s+(?:academic\s+)?(?:papers?|studies|literature)\b"
+)
+NO_DOWNLOAD_RX = re.compile(
+    r"(?:ولا تنزل|لا تنزل|من غير تنزيل|بدون تنزيل|دون تنزيل|تخطيط فقط|"
+    r"\b(?:without downloading|do not download|don't download|no download|plan only|preview only)\b)"
+)
+NO_MODEL_RUN_RX = re.compile(
+    r"(?:لا تشغل النموذج|بدون تشغيل النموذج|من غير تشغيل النموذج|"
+    r"\b(?:do not run (?:the )?model|don't run (?:the )?model|without running (?:the )?model|no inference)\b)"
+)
+HAS_DATE_RX = re.compile(r"\b20\d{2}(?:-\d{2})?\b|يونيو|يوليو|اغسطس|يناير|فبراير|مارس|ابريل|مايو|سبتمبر|اكتوبر|نوفمبر|ديسمبر|\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\b")
+HAS_FILE_RX = re.compile(r"\.(?:grib2?|grb|nc|tif|tiff|geojson|gpkg|shp|json|csv)\b")
+HAS_AOI_RX = re.compile(r"\bbbox\b|\baoi\b|دلتا|مصر|القاهره|الاسكندريه|منطقه الدراسه|حدود|\b\d{1,2}\.\d+\s*,\s*\d{1,2}\.\d+\b")
 SWE_ARCH_RX = re.compile(
     r"\b(?:architecture fitness|clean architecture|import-linter|dependency-cruiser|archunit|netarchtest|humanizer|karpathy|paymob|stripe|kashier|hmac webhook|turnstile|contact form|bullmq)\b|"
     r"معماريه برمجيه|لياقه معماريه"
@@ -149,15 +186,64 @@ def inspect_context(context):
     return delivery, set(available), resume_ref
 
 
+def _extract_constraints(text):
+    constraints = []
+    if NO_DOWNLOAD_RX.search(text):
+        constraints.append("no_download")
+    if NO_MODEL_RUN_RX.search(text):
+        constraints.append("no_model_run")
+    return constraints
+
+
+def _detect_missing_inputs(selected, text):
+    missing = []
+    if selected in ("weather-api-request", "eo-remote-sensing", "scientific-research"):
+        if not HAS_DATE_RX.search(text):
+            missing.append("time_range")
+        if not HAS_AOI_RX.search(text):
+            missing.append("aoi_bounds")
+    if selected == "weather-local-processing" and not HAS_FILE_RX.search(text):
+        missing.append("input_file_path")
+    if selected == "object-detection" and not HAS_FILE_RX.search(text):
+        missing.append("input_imagery_or_detections")
+    return missing
+
+
 def recommend(request, context, known):
     """Return a preview. Context and capabilities are declarations supplied by the host."""
     delivery, available, resume_ref = inspect_context(context)
     text = normalize(request)
+    constraints = _extract_constraints(text)
+    if LITERATURE_RX.search(text) and not re.search(r"اعاده حساب|recompute|recalculate|reproduce code|تحليل محلي", text):
+        return {
+            "status": "OUT_OF_SCOPE_LITERATURE",
+            "delivery": "literature-review",
+            "alternatives": [],
+            "owner_skill": None,
+            "handoff_target": "sirag-literature-review",
+            "supporting_skills": [],
+            "capabilities_to_verify": [],
+            "constraints": constraints,
+            "missing_inputs": [],
+            "fallback": "Route literature and citation searches to the academic research workflow (SIRAG); invoke GIS only when recomputing spatial analysis.",
+            "confidence": "matched-boundary",
+            "dispatch": "HOST_REVIEW_REQUIRED",
+            "reason": "Literature search requests belong to academic research rather than GIS execution.",
+        }
     candidate_text = NEGATED.sub(" ", text)
     matches = [
         name for name, patterns in MATCHES.items()
         if all(re.search(pattern, candidate_text) for pattern in patterns)
     ]
+    if "landsat-processing" in matches and "eo-remote-sensing" in matches:
+        matches.remove("eo-remote-sensing")
+    if "object-detection" in matches and "eo-remote-sensing" in matches:
+        matches.remove("eo-remote-sensing")
+    if "weather-api-request" in matches and "weather-local-processing" in matches:
+        if re.search(r"ملف|محلي|افتح|اقرا|\bgrib2?\b|\bnetcdf\b|\.nc\b|local file", candidate_text):
+            matches.remove("weather-api-request")
+        else:
+            matches.remove("weather-local-processing")
     web_ui = web_ui_requested(candidate_text) or delivery in ("web-frontend", "general-website")
     if web_ui and GENERAL_WEBSITE_RX.search(candidate_text) and not matches:
         matches.append("general-website")
@@ -176,6 +262,7 @@ def recommend(request, context, known):
     result = {
         "status": "NEEDS_CONTEXT", "delivery": None, "alternatives": matches,
         "owner_skill": None, "supporting_skills": [], "capabilities_to_verify": [],
+        "constraints": constraints, "missing_inputs": [],
         "fallback": None, "confidence": "unresolved", "dispatch": "HOST_REVIEW_REQUIRED",
         "reason": "The requested deliverable is unresolved.",
     }
@@ -231,6 +318,7 @@ def recommend(request, context, known):
     )
     if web_ui and "modern-web-guidance" in known:
         result["supporting_skills"].append("modern-web-guidance")
+    result["missing_inputs"] = _detect_missing_inputs(selected, text)
     result["activation_lifecycle"] = "DISCOVERED->SELECTED"
     result["activation_matrix_ref"] = "references/orchestration/skill-activation-matrix.json"
     return result

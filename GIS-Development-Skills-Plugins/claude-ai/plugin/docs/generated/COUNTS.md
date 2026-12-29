@@ -4,10 +4,10 @@
 
 | Metric | Value | Authoritative Source |
 | --- | ---: | --- |
-| Documentation Version | `0.5.0` | `CHANGELOG.md` |
+| Documentation Version | `0.4.0` | `CHANGELOG.md` |
 | Installable Skills | `41` | `skills/*/SKILL.md` |
 | Curated Catalog & Engine Profiles | `464` | `references/project-catalog.json` |
-| Public Geospatial APIs | `53` | `references/free-geospatial-apis.json` |
+| Public Geospatial APIs | `56` | `references/free-geospatial-apis.json` |
 | Curated Data Repositories | `26` | `references/geospatial-data-repositories.json` |
 | AAREF Governance Rules | `34` | `references/agent-reasoning/rule-registry.json` |
 | Atomic Taxonomy Domains / Capabilities | `11 / 104` | `references/engine-capability-taxonomy.json` |

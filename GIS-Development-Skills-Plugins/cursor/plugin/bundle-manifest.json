@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "9dea517f49dfcdfac64318e7c56597f3ef759f97eec11802a15bbe8b82059d1b",
+  "content_sha256": "6764202a230dc656cd063d5e45ccb16482d7b7013034a3d66c5f860b00a562c6",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,17 +16,17 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 8532592,
-  "file_count": 903,
+  "expanded_bytes": 8768581,
+  "file_count": 927,
   "files": [
     {
       "path": ".cursor-plugin/plugin.json",
-      "sha256": "529fd8d73bf3506841ce9ce946df5957730870f5bb19a478f06098d951b92390",
+      "sha256": "7da8751d3e9fc44e3a488b0d18335714b810634dd7e7bf0f22c6ffa703c33a27",
       "size": 1047
     },
     {
       "path": ".cursor/rules/gis-development-skills.mdc",
-      "sha256": "68893d6ce48313a93df2147d655baafc7a268e29455b1178f20f6341b8df0360",
+      "sha256": "8e16e8a325ef33b4a0c036aedbb35bb19b7f13cb62c59f2dfe957b8078a73f84",
       "size": 957
     },
     {
@@ -51,33 +51,33 @@
     },
     {
       "path": ".github/workflows/monitor-services.yml",
-      "sha256": "b0805482cd0ba751591467be419ea08d1fb4eb4d0d9969f7f3ab1d05a39b76fb",
-      "size": 983
+      "sha256": "bf041d23b37cd700980545391c6d0c10427830e323df4c243ae71880a8794dcf",
+      "size": 1073
     },
     {
       "path": ".github/workflows/plugin-build.yml",
-      "sha256": "dfe7b07ed0a5d184b3e3d072214b637dae2c7591051f64540e6df1193b94ea00",
-      "size": 1594
+      "sha256": "576005cd37dd1f0586ad27a2e5c45b6f4752302d1ca184c15a634b01c2a2dc35",
+      "size": 1618
     },
     {
       "path": ".github/workflows/plugin-release.yml",
-      "sha256": "d2fb16a064817d8cfa8fa949c7c6cae37a05243453165eb73f52382c11dd41d6",
-      "size": 1346
+      "sha256": "f0911a0520d02b0c83b1dee52db1ead6f02431b255947328e1ed6fd06d5f32b6",
+      "size": 1370
     },
     {
       "path": ".github/workflows/plugin-validate.yml",
-      "sha256": "44a27159e2c319739435fd8731f84a353066d264004a91c2ceacb97432a999cd",
-      "size": 935
+      "sha256": "f0e1bea0a2f3076e27c8699cd578c9065b2bc9617b8c26162d201745da7ad19d",
+      "size": 959
     },
     {
       "path": ".github/workflows/security.yml",
-      "sha256": "5fe8bf90c2aa4ffaaab06ab2f1c757a25a255d038fe1e354d8b0f955be720c58",
-      "size": 1401
+      "sha256": "32b193cac9d87b4e967d25bc718cb6658b13e6e8ac62bcf461b2a587121131ce",
+      "size": 1425
     },
     {
       "path": ".github/workflows/validate.yml",
-      "sha256": "6e9798e4b3a2db05329b33037912f992f573a78257abacd2e81106dcf78d84d3",
-      "size": 4854
+      "sha256": "3aede11b377aa41bff56b4b530b0a65b1d9a18c24ea9bf79bb3852ff2bb62d00",
+      "size": 5257
     },
     {
       "path": ".gitignore",
@@ -91,8 +91,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "bee6b8ac416b710fc00423f113c3f7eadb00a04cd98a81a9edaf22d93a44d1d8",
-      "size": 50395
+      "sha256": "b295e451b8bdcba938c938a6eb581cd58d906f60a7aa123d55644d6548f577af",
+      "size": 53914
     },
     {
       "path": "CLAUDE.md",
@@ -116,13 +116,13 @@
     },
     {
       "path": "README.ar.md",
-      "sha256": "c1c70ae658f40630ae3fc0a2e44c97cc981e56ff17e351343f2df6b3661d56ed",
-      "size": 12376
+      "sha256": "65302ec90b836e6faed9d3c9b10be986c6da427ca1b0133682e1c5f36a4b4abb",
+      "size": 12533
     },
     {
       "path": "README.md",
-      "sha256": "3200ade7ae4cdb0924d5e45ada27839337a58746b53c58deda02ebbe21c42d03",
-      "size": 13515
+      "sha256": "aae03a4c4abeed683e2e017defa8e38b459acf16b06843c064ae09a013358f44",
+      "size": 13713
     },
     {
       "path": "SECURITY.md",
@@ -426,7 +426,7 @@
     },
     {
       "path": "docs/generated/COUNTS.md",
-      "sha256": "57479c19c501f68479bf4fd327bcfee01ff6cd4e9f843b7887e35d347f374c9c",
+      "sha256": "2f2669d2211c95cd150824da0d96eb1909e29aaf2fecae969e88591083526e5d",
       "size": 795
     },
     {
@@ -441,8 +441,8 @@
     },
     {
       "path": "docs/remediation/CATALOG_BACKFILL_REPORT.md",
-      "sha256": "cad5b17b3e6041ffaf48ba6155885fbae6cdd85cf3ca2e7f303f33afe7600d36",
-      "size": 4102
+      "sha256": "c593a03f71c1f9c2cb0528c2f8544d88a687b94139d5ba62df4e9c2cddc9fc17",
+      "size": 4871
     },
     {
       "path": "docs/remediation/DISTRIBUTION_BASELINE.md",
@@ -456,8 +456,8 @@
     },
     {
       "path": "docs/remediation/FINDINGS_REGISTER.md",
-      "sha256": "46d45cc996bed6b8c02ce4f147c8cf37f745ed8cad6df68289a09a5828831edb",
-      "size": 11403
+      "sha256": "d69282cbcce5528fb68b59c5114284f52454fbe6753e6a1c0fcee3e8c5b3bffa",
+      "size": 6251
     },
     {
       "path": "docs/remediation/GAP_BACKLOG.md",
@@ -566,7 +566,7 @@
     },
     {
       "path": "docs/remediation/TEST_MATRIX_3000.md",
-      "sha256": "01d2017c6222eed2c6803db15ea0ed163a8d8d1bbce4fa086b4e17d462704762",
+      "sha256": "6328a0a55c49bb1829c9dcc687640e6d87ba0fc6f0de8315409025e0cd7ebc9b",
       "size": 1484
     },
     {
@@ -580,14 +580,24 @@
       "size": 1009
     },
     {
+      "path": "examples/api-ingestion/ecmwf/plan_request.py",
+      "sha256": "5019e08a44ad4f5cf1b164afdb7b158a80ab2d4aa914b3d4abbc7f96c42e04a3",
+      "size": 6929
+    },
+    {
+      "path": "examples/api-ingestion/ecmwf/read_fields.py",
+      "sha256": "dc1d57e19f3889550d17b268a45c62cb382960c57cc3aba64b481aa8a8988c18",
+      "size": 10131
+    },
+    {
       "path": "examples/api-ingestion/fixtures/open_meteo_hourly.json",
       "sha256": "39780cc4aa26faad697df9c953100b490bd1122c048580c0d9d8f3771fa23127",
       "size": 259
     },
     {
       "path": "examples/api-ingestion/weather_to_geojson.py",
-      "sha256": "087c59011d364e3a5d9a0540c1c8d3be0b102d0061e2127fe5ceb2af47733d74",
-      "size": 3473
+      "sha256": "79412d562db7969737d3b4eebc19d186f924370e5a6b18215167bb946c6accd4",
+      "size": 4593
     },
     {
       "path": "examples/architecture-visualization/README.md",
@@ -953,6 +963,21 @@
       "path": "examples/mcp-tool-routing/README.md",
       "sha256": "0c4c43d68014c398f0d5493e5ef6f599d6e35f82072f02b0ac58802afca49335",
       "size": 941
+    },
+    {
+      "path": "examples/mcp-tool-routing/arcgis-pro-live-mcp.inventory.json",
+      "sha256": "0d4f2a28065dbec4a607b4c9cab021b5b310a2f56e7251dafa9671d1a34f53cb",
+      "size": 2120
+    },
+    {
+      "path": "examples/mcp-tool-routing/arcgis-pro-live-mcp.plan.json",
+      "sha256": "2c87bb2baf393bc28aada3eb8dc965b8dd627e92b97302dbe0c468af2bf35426",
+      "size": 1454
+    },
+    {
+      "path": "examples/mcp-tool-routing/esri-mcp-free-first.plan.json",
+      "sha256": "63cf102512854c48c4c37e88aadaf13ab26d66cf53537fbdb19cbf79ec3e6007",
+      "size": 932
     },
     {
       "path": "examples/mcp-tool-routing/inventory.example.json",
@@ -1620,6 +1645,21 @@
       "size": 1252
     },
     {
+      "path": "examples/pygeofetch-stac-pipeline/README.md",
+      "sha256": "ac1e5c7bce4a51b6a710094979caacba9d222b2400fc728787c316f48b11dc33",
+      "size": 1870
+    },
+    {
+      "path": "examples/pygeofetch-stac-pipeline/offline_fixture_test.py",
+      "sha256": "6bcbbe3a0258d8717b721bf8bc09acef12056eac2d2e2c29dedfcf2f1fc64e7b",
+      "size": 6052
+    },
+    {
+      "path": "examples/pygeofetch-stac-pipeline/pipeline.example.yaml",
+      "sha256": "73d61fe180a5cf71bef08e577cd7c3b9367c7ebc017f282fe405e037a1427860",
+      "size": 865
+    },
+    {
       "path": "examples/qgis-engine/README.md",
       "sha256": "79fbd6bb8b98de4ceb11fa554f0fe30ddb9259aadf3b1174a796abc22f938c5d",
       "size": 1244
@@ -1638,6 +1678,11 @@
       "path": "examples/reference-desktop-build/FORK_CHARTER.md",
       "sha256": "5acfd351bc6d2632ee4f505cbccde108a9be77e2eb32ee76fe5cc9dfb12c8324",
       "size": 1315
+    },
+    {
+      "path": "examples/reference-desktop-build/MainWindow.ui",
+      "sha256": "def6a8e1356238cbef91cb1694aec53ab009340c5823afd2b0fa243a054a7411",
+      "size": 5865
     },
     {
       "path": "examples/reference-desktop-build/MainWindow.xaml",
@@ -1668,6 +1713,21 @@
       "path": "examples/remote-sensing/STAC_COG_WORKFLOW.md",
       "sha256": "13f66027726ad0a37c5c5a0ac0250e2bd55713b37bce7ab61e586936c4c86694",
       "size": 1449
+    },
+    {
+      "path": "examples/remote-sensing/climate_eo_pairing.py",
+      "sha256": "e29568988ccaab75dfdca662138e5a34a78e6dd90fe2d4e9853831b148f07d93",
+      "size": 15722
+    },
+    {
+      "path": "examples/remote-sensing/detection_evaluation.py",
+      "sha256": "f6dd44095bd9ff0b74d6f26b9ac33ee01baa3b525e96634cdbceef6dd4e1f255",
+      "size": 9655
+    },
+    {
+      "path": "examples/remote-sensing/ndvi_window.py",
+      "sha256": "36cce0471447523fb7636393ebb128b6a0ebdb7593501f98462de5acbd14b507",
+      "size": 14076
     },
     {
       "path": "examples/remote-sensing/synthetic_index_calculator.py",
@@ -2351,7 +2411,7 @@
     },
     {
       "path": "explorer.html",
-      "sha256": "450e187d8190ad01ba50b6a030218249aac417baa6db43da6ab9859dce54b050",
+      "sha256": "08d94ccea54ce3e7a30b550f37060afb5bd97d91fbde58439654fd384997057b",
       "size": 117151
     },
     {
@@ -2396,8 +2456,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "90412144729ba4e9ac50205737f84a9d480e4de5dda902a4fe5702cb5ddca14f",
-      "size": 187000
+      "sha256": "389994d0cdb7fd847e27b55bd3c470c435ce80294f559b5bcdf948927d76ffb3",
+      "size": 187214
     },
     {
       "path": "native_tests/README.md",
@@ -2531,8 +2591,8 @@
     },
     {
       "path": "references/approved-service-hosts.json",
-      "sha256": "5be83e2de61fdcbdf40521cdee73f7303bb6b969e149f74ae19f781b5f598e1b",
-      "size": 1041
+      "sha256": "1a8ad5c49f8e52bc18b90abe7ea2cf3f4d3f6e976f4408d0a7eb7cb3de63ff18",
+      "size": 1153
     },
     {
       "path": "references/arcgis-arcade-profiles.md",
@@ -2541,8 +2601,8 @@
     },
     {
       "path": "references/arcgis-pro.md",
-      "sha256": "ef32fe6eda6ac118e49635584e3e0e8799e25f1ea2be4e0741b9cedafd77a038",
-      "size": 2634
+      "sha256": "88f2232ecb53d402f0b05224bb5f79cdf3dec3e69f376099b867d3aa7bdcc60f",
+      "size": 2902
     },
     {
       "path": "references/archify-integration.md",
@@ -2553,6 +2613,11 @@
       "path": "references/arcmap-legacy.md",
       "sha256": "a436a7543c011a342e3ef5688bc5f1a8d72fd6b4a8a55e70bc4e98b9f2b3e23e",
       "size": 1617
+    },
+    {
+      "path": "references/arcpy-safety-and-audit-checklist.md",
+      "sha256": "76e28d12e9be6362582aa045a789552a5c202a0b3371ba4bf56058a7563f1d4e",
+      "size": 5021
     },
     {
       "path": "references/blue-marble-global-mapper.md",
@@ -2646,8 +2711,8 @@
     },
     {
       "path": "references/engine-capability-profiles.json",
-      "sha256": "e085afee929ea7fa1121c118437f7cf23fb9c5738244e647ff88cc19939f9988",
-      "size": 1021577
+      "sha256": "808cd03ed372179c4a15df8dc702f34f14a04d29ce2726f5d0b36dbcac670298",
+      "size": 1022650
     },
     {
       "path": "references/engine-capability-taxonomy.json",
@@ -2691,8 +2756,8 @@
     },
     {
       "path": "references/esri-python-environment-compatibility.md",
-      "sha256": "5fd0b77f57e69818609284536f354421d73a8daa67674d426252078f64095fa1",
-      "size": 1858
+      "sha256": "fae916b611cd0ee38744019f1acf4389f2f9a607b6132ecc5f70a8b46bd74942",
+      "size": 2084
     },
     {
       "path": "references/evidence-tiers.json",
@@ -2701,8 +2766,8 @@
     },
     {
       "path": "references/external-agent-skills-registry.json",
-      "sha256": "679b69db7cc248baee5001879d47b3f4e1e5c3afbd64f6ec1bd09f3ac3cdc57f",
-      "size": 51088
+      "sha256": "b7352f042ee9e5e29d9000ef374d55287ee9e603ea519113a0697b8de2d4337d",
+      "size": 52048
     },
     {
       "path": "references/fork-extend-playbook.md",
@@ -2716,13 +2781,13 @@
     },
     {
       "path": "references/free-geospatial-apis.json",
-      "sha256": "0983fb9823c061fb1cd9d23856cc747d79a97d0e588858e7221f96bf131dec1b",
-      "size": 66636
+      "sha256": "41181b0f7eaf1c3b75ad6f7fd74de0044c1939bfb1d70ca8785cbd6843d0a058",
+      "size": 70972
     },
     {
       "path": "references/free-geospatial-apis.md",
-      "sha256": "254e8d70f86abbf69aa3258965a119140ec7fd00dbd6bab01fad11931fb4856c",
-      "size": 16561
+      "sha256": "7bb2a9c78751d3a1ef91bdd443b6af0660fa46f375e6c0cd8b2100d439b8e9f1",
+      "size": 17708
     },
     {
       "path": "references/geoai-satellite-map.md",
@@ -2811,8 +2876,8 @@
     },
     {
       "path": "references/gis-software-source-registry.md",
-      "sha256": "5677f449e08684e6355d2e86f2c062f509bd6ae9e09cf1992b9a8683bc22e2ce",
-      "size": 13172
+      "sha256": "bc60df7992b38f30027a767d350306325a6e88695b6f5f8722b94ba1c1522a81",
+      "size": 13854
     },
     {
       "path": "references/gis-ui-command-audit.md",
@@ -2891,13 +2956,13 @@
     },
     {
       "path": "references/mcp-capability-registry.json",
-      "sha256": "c578c6790b020669f107f64f30bd0bbc5812a0a105494e5d71e5d5538a029631",
-      "size": 1596
+      "sha256": "77a3bb0c7ad298a749bf72ea60e1dd0eaab97cda01c2db3771cce9c38b897033",
+      "size": 3668
     },
     {
       "path": "references/mcp-integration-workflow.md",
-      "sha256": "4149d09498a73041bb235e86774de46fecd21cad92afb78b4f3009d5b7f1f758",
-      "size": 5372
+      "sha256": "0bdb682cf4989d367b7de3663b55952e6427b8e072fd4d1b74bae74daebc0dfb",
+      "size": 7932
     },
     {
       "path": "references/mobile-gis-architecture.md",
@@ -2976,8 +3041,8 @@
     },
     {
       "path": "references/project-catalog.json",
-      "sha256": "3df8bb819a195a536010bec0e901d975da0c39cdca738520207d44b59b524212",
-      "size": 676315
+      "sha256": "4924b8a11866e502ca4aa13e5dfae5a8741d48e072055c22aaca5af8e675e930",
+      "size": 677756
     },
     {
       "path": "references/project-governance-workflow.md",
@@ -3026,12 +3091,12 @@
     },
     {
       "path": "references/remote-sensing.md",
-      "sha256": "3842abcbad8bc40f12592cf70621b718c08aa9ed4aca4633c013c472dea2e035",
-      "size": 2042
+      "sha256": "5cd8ca4447328c2cb77a6541449a029e29ef2150f281a8f407d639675533ba0a",
+      "size": 2366
     },
     {
       "path": "references/repository-manifest.json",
-      "sha256": "4dcd902f66149ecbc0546e8b9866d92a461ca77127408ab43cc558df4aea3b9e",
+      "sha256": "79b0d6eab638bafb5a5e0a32ef55581e64228c21662a71a3f47bffbd8388f1ec",
       "size": 2087
     },
     {
@@ -3071,8 +3136,8 @@
     },
     {
       "path": "references/security/agent-safety.md",
-      "sha256": "b1e752a9a05d78e74b98434ae42aa770ea270774b1163506ebc8eaaad986d3ea",
-      "size": 3026
+      "sha256": "2872cf041edbeb771cbe5683211949500f1b4fa8ac7277062c982f3a59ad77ab",
+      "size": 3546
     },
     {
       "path": "references/security/gis-input-threats.md",
@@ -3146,8 +3211,8 @@
     },
     {
       "path": "references/source-fork-and-ui-reuse.md",
-      "sha256": "090af5d9570fbc85f69885127b9107009e6acf0f2b803eef3d08d1559e8eabb5",
-      "size": 7451
+      "sha256": "074331883f1d4fb1254f67938cd25f9f66456b424ba04e0fe5c5c982573e80b4",
+      "size": 7589
     },
     {
       "path": "references/source-intake-workflow.md",
@@ -3201,8 +3266,8 @@
     },
     {
       "path": "references/upstream-license-audit.md",
-      "sha256": "e05197e9a181d03d69b242c083de160b02d5528f6be682d641d41620bd58363b",
-      "size": 5027
+      "sha256": "247049ca2d728c520381696b85cc8734faf9aebf68cc8084e68f7022d7e00e04",
+      "size": 7335
     },
     {
       "path": "references/urban-design-competency-coverage.md",
@@ -3243,6 +3308,11 @@
       "path": "references/visual-asset-workflow.md",
       "sha256": "f05f4cc6b679823eb218a30315d35edbac8120e996bf6fc69e6f7e402167f8f0",
       "size": 5934
+    },
+    {
+      "path": "references/weather-products.json",
+      "sha256": "c8365f1d98fc3a32f0d36b7e0b0c3c30481f1901b5c8ef6d55d54a1bf1d91463",
+      "size": 5287
     },
     {
       "path": "references/web-development/advanced-web-animation-and-interactive-3d.md",
@@ -3320,6 +3390,11 @@
       "size": 3595
     },
     {
+      "path": "schemas/post-run-validation.schema.json",
+      "sha256": "9bbef3e8ac67a15ce42759f2766b3d66a61156f9ecff754aabab9d6365cb3730",
+      "size": 2385
+    },
+    {
       "path": "scripts/audit_agent_policy.py",
       "sha256": "6da75151726c26e8a798a79ececda7b4a34f944a516f5311d1f57f3db091b906",
       "size": 10091
@@ -3371,8 +3446,8 @@
     },
     {
       "path": "scripts/contextual_routing.py",
-      "sha256": "f4f3db03ded0e6dcc86c6e6b924ca64e164604ac132174493b4cf5bf51086096",
-      "size": 13303
+      "sha256": "a156a7c2a2ac3b2df19f256f69a2df9cb40f34764240767db5898b5997ad354b",
+      "size": 18785
     },
     {
       "path": "scripts/crs_catalog.py",
@@ -3420,14 +3495,24 @@
       "size": 8628
     },
     {
+      "path": "scripts/gis_post_run_validator.py",
+      "sha256": "2447a955b3da4336e36faf37d40b9a66a489c9cf2101f361c1a74796a95f9305",
+      "size": 20838
+    },
+    {
       "path": "scripts/gis_ui_command_audit.py",
       "sha256": "ec9d17b249b98d57d5f4886f905f49bdbdaca2282c078b14e3864c1242600576",
       "size": 10730
     },
     {
+      "path": "scripts/inspect_geo_input.py",
+      "sha256": "365d86812c3389d06e4b5aa18608a36353b8b444f0418c4ef333fe813f2c14b1",
+      "size": 19987
+    },
+    {
       "path": "scripts/intent_router.py",
-      "sha256": "9dc1957c2267f974d1c06224d6291cf729df97093ce102608c6890e0484418ac",
-      "size": 48796
+      "sha256": "2883a2dd159189ceded9bd84e863bd7c9133164c55b341357936adedbbd0e475",
+      "size": 49130
     },
     {
       "path": "scripts/inventory_ui_actions.py",
@@ -3436,8 +3521,8 @@
     },
     {
       "path": "scripts/mcp_tool_router.py",
-      "sha256": "e7e74e975c00f2a88c9e646919dbd1bf07ac96cea1a8fbfe446c25905cf8acc9",
-      "size": 7450
+      "sha256": "e62f8fc55fce7f01e0dcbead90b36203a317e10fca14a1e85bc8e9d6d5da2b2d",
+      "size": 7754
     },
     {
       "path": "scripts/monitor_public_services.py",
@@ -3481,8 +3566,8 @@
     },
     {
       "path": "scripts/run_3000_scenarios.py",
-      "sha256": "fc9a41933a79a8c2c6f83c8aa8a14efc658558c6415333370c251b364e2621bd",
-      "size": 47024
+      "sha256": "670be1818f3c8866694b8a53f0747e22e074e6ff1ef25cd1793af2b5342b9c16",
+      "size": 58795
     },
     {
       "path": "scripts/safe_xml.py",
@@ -3491,8 +3576,8 @@
     },
     {
       "path": "scripts/search_api_catalog.py",
-      "sha256": "8125e52b3658489cc1de3c56d98d82af4116fcc84f5538e81878351331778e28",
-      "size": 1596
+      "sha256": "d3e38fba08ebdca38d3224206927cd5a7f631978175b449dac81cb6f7f82fa76",
+      "size": 2295
     },
     {
       "path": "scripts/search_catalog.py",
@@ -3616,13 +3701,13 @@
     },
     {
       "path": "skills/arcgis-toolbox-engineering/SKILL.md",
-      "sha256": "80cd37a3031783aa82ff9b02d86898bf4d4aa9246af55932872ac32c8a98eefd",
-      "size": 8097
+      "sha256": "03576f9d64529f3e4f8d2884d1233a6628ae6f14c62b113ecea3fc508eafd727",
+      "size": 9181
     },
     {
       "path": "skills/automated-geospatial-research/SKILL.md",
-      "sha256": "ece547406f4c4215a4e9424cec2bc3c9f0f9887482879c5f1529a80dd3ed90fe",
-      "size": 3415
+      "sha256": "519e860175d465ffe2a93730faca4bb8f02dff7ed68a7130f462ea66a3de2434",
+      "size": 3927
     },
     {
       "path": "skills/clean-room-reference-implementation/SKILL.md",
@@ -3631,8 +3716,8 @@
     },
     {
       "path": "skills/completion-evidence/SKILL.md",
-      "sha256": "6207881718391703a8473022e6685ba814bae3650d48c02f3dc2df682e076521",
-      "size": 3705
+      "sha256": "2c37f8aa95be377e2c2da14d8a397e1b5adca864f19ebede378c35271a3c73d0",
+      "size": 4000
     },
     {
       "path": "skills/coordinate-reference-systems/SKILL.md",
@@ -3641,13 +3726,13 @@
     },
     {
       "path": "skills/geospatial-ai-agents/SKILL.md",
-      "sha256": "5da5b616bdc8d6b0f35f82014708800d29f49ecdc9a22fc7f997f53281358818",
-      "size": 5471
+      "sha256": "b7d6a6a957ebdbcc80712149a4b3db6091bf74f6902c622349c7577712a3ea26",
+      "size": 5960
     },
     {
       "path": "skills/geospatial-api-integration/SKILL.md",
-      "sha256": "75fb385ac38464bc93096bd2d2530ad07eb90f1e9d46ef42acf61fdaa1f4ad6d",
-      "size": 8773
+      "sha256": "59a502dcd76e8e1582c9387df229cb8cddbd26e949e643e4a89929e5fcb5b5a8",
+      "size": 9138
     },
     {
       "path": "skills/geospatial-data-catalogs/SKILL.md",
@@ -3656,13 +3741,13 @@
     },
     {
       "path": "skills/geospatial-data-discovery/SKILL.md",
-      "sha256": "d27d0765e39e93ea8419d1140a9ce5c64c4d739f64dfd85f5107e49614aa723a",
-      "size": 5706
+      "sha256": "2b41ff5c974cb40682e008172ff3cdf2fa9ccbfcb1893041ef3f4cb9d8b0cef5",
+      "size": 6260
     },
     {
       "path": "skills/geospatial-data-processing/SKILL.md",
-      "sha256": "b874b5c2d23fa18bb13864f85e3b5f794c8b8a0d729788f397cb909fd81ce03e",
-      "size": 2977
+      "sha256": "5043d2fec119c41faa184ba487672750003f73b026dd5e7ef3ef907091688186",
+      "size": 3755
     },
     {
       "path": "skills/geospatial-engine-selection/SKILL.md",
@@ -3711,8 +3796,8 @@
     },
     {
       "path": "skills/gis-data-flow-diagnostics/SKILL.md",
-      "sha256": "695fabb449f04dfd2ccf92294f98f6ff1a2d5dfa2666d8789682133ef41e59d1",
-      "size": 4640
+      "sha256": "52553f088295be660b9cf1b518a81d062cf8c1d9c857bc35096932f743f18b29",
+      "size": 4935
     },
     {
       "path": "skills/gis-desktop-application-development/SKILL.md",
@@ -3746,8 +3831,8 @@
     },
     {
       "path": "skills/gis-security-guardian/SKILL.md",
-      "sha256": "dec63267819beb4333e15c105cb1dd304d936c60c3c17e2535806ff16784bb6c",
-      "size": 9077
+      "sha256": "fa6f5e07e12ecf39f61e511d60d98bd838671870fef1501ae8d991d8aeff2c88",
+      "size": 9762
     },
     {
       "path": "skills/gis-ui-command-audit/SKILL.md",
@@ -3776,8 +3861,8 @@
     },
     {
       "path": "skills/mcp-integration-and-tool-orchestration/SKILL.md",
-      "sha256": "532cd05d456af36a97dc0513ef67be22dfb51acb061eb417c42c98dc26ba4fa7",
-      "size": 3975
+      "sha256": "1c7ad5d50883cf30b1e87854bb6e2c615f5f02e6c80b328fc646540c426bb8bf",
+      "size": 4315
     },
     {
       "path": "skills/modern-web-guidance/SKILL.md",
@@ -3801,8 +3886,8 @@
     },
     {
       "path": "skills/remote-sensing-pipelines/SKILL.md",
-      "sha256": "998be325ee0a1ddb1a7d083bd59b12719d361884808b9193cbd084ae48e74256",
-      "size": 8311
+      "sha256": "730e355e79bfd718996980d502e7196f918df566baa2a93d6c5f35458525552c",
+      "size": 9651
     },
     {
       "path": "skills/software-engineering-and-architecture/SKILL.md",
@@ -3935,6 +4020,11 @@
       "size": 2541
     },
     {
+      "path": "templates/arcgis-pro-mcp-bridge.pyt",
+      "sha256": "92bfd0aaa0643744c87bc77080ed9f78ebfbe3b71f4d86720db4d58a4424ee0d",
+      "size": 13185
+    },
+    {
       "path": "templates/arcgis-pro-toolbox.pyt",
       "sha256": "73413499cfa520d06df89b69f2e2b6aa67665fbde294f0998d0ee356e0e3a8ad",
       "size": 1995
@@ -3981,8 +4071,8 @@
     },
     {
       "path": "tests/scenario_registry.json",
-      "sha256": "e1c5f8c5608ab95cc5450a564fa8cab812cd5b5f43537b926fa1ac5506f5b5df",
-      "size": 1386822
+      "sha256": "98ef34ba4121c57fd9b80f8c50503fc26e8171f553d69579af059f1c4c3f0565",
+      "size": 1395424
     },
     {
       "path": "tests/shared-gis-fixtures/expected-shared-contracts.json",
@@ -4001,8 +4091,8 @@
     },
     {
       "path": "tests/test_api_catalog.py",
-      "sha256": "d72670f265b8fed065e5feab183fe2e383e7a47acf5cb5c04733dffacdf5f731",
-      "size": 6096
+      "sha256": "32e9705d7064cf6cd9303d69551d17443ae6c4dfc41fdf7eb6038f53f45e2c09",
+      "size": 7314
     },
     {
       "path": "tests/test_archify_integration.py",
@@ -4055,14 +4145,19 @@
       "size": 1965
     },
     {
+      "path": "tests/test_climate_eo_pairing.py",
+      "sha256": "fac9263d007b5ea31803a121eb1d66f06bdf5c8301892a581b84961bf5343dec",
+      "size": 6008
+    },
+    {
       "path": "tests/test_code_discovery.py",
       "sha256": "839010efe137b83910193906bc07b8cb26af6acb51d78b0e02ed14a73e42925e",
       "size": 14679
     },
     {
       "path": "tests/test_contextual_routing.py",
-      "sha256": "61bdd76fcde302e748fd20058b2cbcf52e1f1fa6107efa82802f3f91472b9f49",
-      "size": 8536
+      "sha256": "a47bc9f52d604feec158b1409f33978e3ac52ab25be600e45a4aa9159a4eaffe",
+      "size": 11968
     },
     {
       "path": "tests/test_crs_catalog.py",
@@ -4073,6 +4168,11 @@
       "path": "tests/test_data_repository_catalog.py",
       "sha256": "67e307783ebf43a685f00850b97ee6117dcb12cd203456625f078756c587614f",
       "size": 3538
+    },
+    {
+      "path": "tests/test_detection_evaluation.py",
+      "sha256": "e19efd027c9fc4cd010dda2f4f4ce724d52fcd2b20e294fd37134f6946afadff",
+      "size": 3243
     },
     {
       "path": "tests/test_development_journal.py",
@@ -4285,6 +4385,11 @@
       "size": 2007
     },
     {
+      "path": "tests/test_mcp_arcgis_routing.py",
+      "sha256": "08d5d2a9e564ad6fc6ba0a2fcacc33ca133f067a75665d31e4bb74995cafdaab",
+      "size": 3827
+    },
+    {
       "path": "tests/test_mcp_tool_router.py",
       "sha256": "bcfe5a627dd79024a7c3e75809538b3b65767fa35c597c764da23c6d32031823",
       "size": 4545
@@ -4293,6 +4398,11 @@
       "path": "tests/test_mobile_gis_expansion.py",
       "sha256": "f2de63f9d89ed260060b454c576886ad9e9888a7ba9c7172e64b568b278b25d9",
       "size": 6373
+    },
+    {
+      "path": "tests/test_ndvi_window.py",
+      "sha256": "4e765bec61733f0b8f0686cd5366f4847a04b1485989786288413699311c3787",
+      "size": 4518
     },
     {
       "path": "tests/test_owner_case_studies.py",
@@ -4326,8 +4436,8 @@
     },
     {
       "path": "tests/test_p12_reference_desktop_pilot.py",
-      "sha256": "3b3f2647e2f04c7d20c9a4ab16916410f3799baf3bf0aa1ad726ee272a311fd9",
-      "size": 2818
+      "sha256": "27f8d2bcdd50e13eaafd620b8f16fb460037576e9af270df608b2c36e9baa883",
+      "size": 3475
     },
     {
       "path": "tests/test_phase_gates.py",
@@ -4340,9 +4450,14 @@
       "size": 598
     },
     {
+      "path": "tests/test_post_run_validation.py",
+      "sha256": "8ff9049a247c08cf58b48617dc0ff0bb3afb5ee7f451aa1aae5ab93f218d7284",
+      "size": 7707
+    },
+    {
       "path": "tests/test_production_examples.py",
-      "sha256": "c052301a13eff8268fb59731f0903a1470cc8689f1367cc738929bf928a6b974",
-      "size": 2920
+      "sha256": "6d1ae866a21ca308a7cf6745361967679294d5b8b6efec6c3c4ef44dc616f9be",
+      "size": 7480
     },
     {
       "path": "tests/test_project_governance.py",
@@ -4401,8 +4516,8 @@
     },
     {
       "path": "tests/test_scenario_matrix_3000.py",
-      "sha256": "c0a33983046b5b6dfe14540154a89bc39596e47f14112872ef919d51c802cd5a",
-      "size": 932
+      "sha256": "f6df14cd32d9c238817d6f293aa3f32a9196913957101e26fdce796a87160a9d",
+      "size": 939
     },
     {
       "path": "tests/test_security_guardian.py",
@@ -4500,6 +4615,11 @@
       "size": 7837
     },
     {
+      "path": "tests/test_weather_fields.py",
+      "sha256": "3ba2c746a9c40f31b530550715461b06a8146faa1c89aec9fc3e66e77b5f964c",
+      "size": 4928
+    },
+    {
       "path": "tests/test_web_gis_expansion.py",
       "sha256": "02acd3bd3e597cc70c64146275272311493a28a84c3fd2215f3362888466b989",
       "size": 6244
@@ -4536,9 +4656,9 @@
     }
   ],
   "inventory": {
-    "api_count": 53,
+    "api_count": 56,
     "data_repository_count": 26,
-    "documentation_version": "0.5.0",
+    "documentation_version": "0.4.0",
     "reference_count": 464,
     "skill_count": 41,
     "skill_ids": [
@@ -4587,7 +4707,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "6ecaecf7d18ed461c9fc81f54e26d05a1b775a02",
+  "source_commit": "d924a0ba7264597961bfd5add0b260f071a8c60f",
   "source_roots": [
     ".github",
     "assets",

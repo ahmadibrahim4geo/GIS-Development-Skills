@@ -55,7 +55,8 @@
 - **PROJ** handles CRS and datum coordinate operations; verify transformation grids, epoch and axis order.
 - **GEOS / Shapely / GeoTools / NetTopologySuite** handle geometry and feature programming in their respective runtimes.
 - **GRASS GIS / PDAL / WhiteboxTools** supply specialized processing for geoprocessing, point clouds and terrain.
-- **GeoPandas / Rasterio / PySTAC / Open Data Cube / eo-learn** supply Python-oriented data, STAC and Earth observation workflows.
+- **GeoPandas / Rasterio / PySTAC / PyGeoFetch / Open Data Cube / eo-learn** supply Python-oriented data, STAC/COG streaming, and Earth observation workflows (`PyGeoFetch` is MIT; preserve each upstream imagery provider's terms and block deprecated `esa_scihub` / unimplemented `google_earth_engine`).
+- **External ArcGIS Pro & Esri MCP bridges (opt-in only):** `Knight60/ArcGIS-Pro-MCP` (AGPL-3.0, user-installed external local server only, strictly unbundled), Esri Official MCP for ArcGIS Location Platform / Enterprise (commercial/RBAC opt-in under `free-first-policy.md`), and Clean-Room MIT `.pyt` bridge patterns (`templates/arcgis-pro-mcp-bridge.pyt`, inspired without copying `genki12/arcgis-pro-ai-assistant` or `danmaps/gis-agent-skills`). See [`upstream-license-audit.md`](upstream-license-audit.md).
 
 **Correctness rule:** for format or algorithm parity, create deterministic input/output fixtures, inspect nodata and metadata, and reopen the output independently.
 

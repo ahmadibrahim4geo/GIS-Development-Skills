@@ -3,9 +3,9 @@
   "platform": "portable",
   "display_name": "Portable Agent Plugin",
   "phase_status": "ACTIVE_P02",
-  "version": "0.5.0",
-  "source_commit": "6ecaecf7d18ed461c9fc81f54e26d05a1b775a02",
-  "source_digest": "79b619b057d28d5712c33f90d95500e156615e720a1c561dca0906610420dd1b",
+  "version": "0.6.0",
+  "source_commit": "d924a0ba7264597961bfd5add0b260f071a8c60f",
+  "source_digest": "ebe820e348001da8ea88de76309bc2d84040db7c1a0e535c2d7a130b8c49b28b",
   "carried_components": [
     "skills (41)",
     "references",
@@ -33,5 +33,5 @@
       "alternative": "Source repository governance files"
     }
   ],
-  "notes": "Deterministic portable bundle built cleanly (902 files)."
+  "notes": "Deterministic portable bundle built cleanly (926 files)."
 }

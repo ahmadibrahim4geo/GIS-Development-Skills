@@ -37,7 +37,8 @@ Use GEBCO_2026 for global ocean depths plus land elevation. It provides 15 arc-s
 - For **air quality**, distinguish OpenAQ measured sensors from Open-Meteo CAMS modeled fields; compare only matching units, averaging intervals and sources.
 - For **river discharge**, GloFAS modeled m³/s is not flooded-area mapping. USGS Water and NOAA CO-OPS are US-focused services, not defaults for Egypt.
 - For **routes/history**, HeiGIT openrouteservice and ohsome v2 require keys, current URL versions and OSM ODbL attribution.
-- For **satellite scenes**, CMR/STAC search metadata is separate from original scientific asset download permission.
+- For **satellite scenes & federated EO streaming**, prefer **Free-First** open no-account providers (`planetary_computer`, `element84`, `aws_earth`, `noaa_big_data`) via [PyGeoFetch (MIT)](../../examples/pygeofetch-stac-pipeline/README.md) (`pygeofetch doctor` -> `search run --output scenes.geojson` -> `PreflightGate` -> AOI-only COG streaming), block deprecated `esa_scihub` and unimplemented `google_earth_engine`, and keep CMR/STAC search metadata distinct from original scientific asset download permission.
+- For **commercial app API filtering**, use `python scripts/search_api_catalog.py --commercial-ok` to exclude `free-noncommercial` and `CC BY-NC` services.
 - For **coastal/climate data**, NOAA CDO/CO-OPS/ERDDAP require dataset/station selection and separate temporal/spatial datum checks.
 - For **biodiversity**, GBIF and iNaturalist are different catalogs; do not reveal privacy-obscured locations or bulk query shared public APIs.
 

@@ -18,6 +18,10 @@
 | `saga-gis-saga-gis` | `base_application`, `engine_library`, `cli_tool` | `LGPL-2.1-or-later` | `mixed-lgpl-api-gpl-app` | `CMake` · `C++`, `wxWidgets` | `saga-gis/saga-gis` `saga_api.h` (LGPL-2.1+) & `CMakeLists.txt` (pushed `2025-06-12`) |
 | `osgeo-grass` | `base_application`, `engine_library`, `cli_tool` | `GPL-2.0-or-later` | `strong-copyleft-derivative-must-be-gpl` | `CMake` · `C`, `Python`, `wxPython` | `OSGeo/grass` `COPYING` (GPLv2+) & `CMakeLists.txt` (pushed `2026-12-06`) |
 | `kde-marble` | `base_application`, `ui_renderer`, `engine_library` | `LGPL-2.1-or-later` | `weak-copyleft-dynamic-or-lgpl` | `CMake` · `C++`, `Qt` | `KDE/marble` `LICENSES/LGPL-2.1-or-later.txt` & `CMakeLists.txt` (`27.03.70`, pushed `2026-12-07`) |
+| `ecmwf-cfgrib` | `engine_library` | `Apache-2.0` | `permissive-keep-notice` | `setuptools` · `Python`, `ecCodes`, `xarray` | `ecmwf/cfgrib` `LICENSE` (Apache-2.0, checked `2026-12-29`) |
+| `ecmwf-eccodes` | `engine_library`, `cli_tool` | `Apache-2.0` | `permissive-keep-notice` | `CMake` · `C`, `Fortran`, `Python` | `ecmwf/eccodes` `LICENSE` (Apache-2.0, checked `2026-12-29`) |
+| `pydata-xarray` | `engine_library` | `Apache-2.0` | `permissive-keep-notice` | `setuptools` · `Python`, `NumPy`, `Dask` | `pydata/xarray` `LICENSE` (Apache-2.0, checked `2026-12-29`) |
+| `zarr-developers-zarr-python` | `engine_library` | `MIT` | `permissive-keep-notice` | `Hatchling` · `Python`, `NumPy` | `zarr-developers/zarr-python` `LICENSE.txt` (MIT, checked `2026-12-29`) |
 
 ## Taxonomy & Discovery Improvements (`F-21`)
 

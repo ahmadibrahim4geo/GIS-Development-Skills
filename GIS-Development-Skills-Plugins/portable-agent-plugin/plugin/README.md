@@ -10,7 +10,7 @@
   <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills"><img alt="Open source" src="https://img.shields.io/badge/Open%20Source-GitHub-172B3C?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ahmadibrahim4geo/GIS-Development-Skills?style=for-the-badge&amp;label=Stars&amp;color=F2F5F9&amp;labelColor=172B3C"></a>
   <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/forks"><img alt="GitHub forks" src="https://img.shields.io/github/forks/ahmadibrahim4geo/GIS-Development-Skills?style=for-the-badge&amp;label=Forks&amp;color=F2F5F9&amp;labelColor=172B3C"></a>
-  <a href="CHANGELOG.md"><img alt="Release v0.5.0" src="https://img.shields.io/badge/Version-v0.5.0-2582ED?style=for-the-badge&amp;labelColor=172B3C"></a>
+  <a href="CHANGELOG.md"><img alt="Release v0.4.0" src="https://img.shields.io/badge/Version-v0.4.0-2582ED?style=for-the-badge&amp;labelColor=172B3C"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/ahmadibrahim4geo/GIS-Development-Skills?style=for-the-badge&amp;label=License&amp;color=35D592&amp;labelColor=172B3C"></a>
   <a href="https://ahmadibrahim4geo.github.io/GIS-Development-Skills/"><img alt="Website status" src="https://img.shields.io/website?url=https%3A%2F%2Fahmadibrahim4geo.github.io%2FGIS-Development-Skills%2F&amp;style=for-the-badge&amp;label=Website&amp;labelColor=172B3C"></a>
   <a href="https://github.com/ahmadibrahim4geo/GIS-Development-Skills/actions/workflows/validate.yml"><img alt="Validation workflow status" src="https://img.shields.io/github/actions/workflow/status/ahmadibrahim4geo/GIS-Development-Skills/validate.yml?style=for-the-badge&amp;label=Tests&amp;labelColor=172B3C"></a>
@@ -49,18 +49,18 @@
   </tr>
 </table>
 
-<p align="center"><strong>41 installable GIS skills</strong> · <strong>464 curated geospatial references</strong> · <strong>53 public API sources</strong> · <strong>26 curated data repositories</strong></p>
+<p align="center"><strong>41 installable GIS skills</strong> · <strong>464 curated geospatial references</strong> · <strong>56 public API sources</strong> · <strong>26 curated data repositories</strong></p>
 
 <p align="center"><sub>Live counts are generated from single-source JSON inventories into <a href="docs/generated/COUNTS.md">docs/generated/COUNTS.md</a> and <a href="references/repository-manifest.json">references/repository-manifest.json</a>.</sub></p>
 
 | Project Area | Start With | Key Capabilities |
 | --- | --- | --- |
-| ArcGIS & QGIS Extensions | [`arcgis-toolbox-engineering`](skills/arcgis-toolbox-engineering/SKILL.md) · [`qgis-plugin-development`](skills/qgis-plugin-development/SKILL.md) | `.pyt`/ArcPy Pro & ArcMap 10.x isolation, PyQGIS Processing |
-| Engine Selection & Desktop | [`geospatial-engine-selection`](skills/geospatial-engine-selection/SKILL.md) · [`qgis-engine-integration`](skills/qgis-engine-integration/SKILL.md) · [`gis-desktop-application-development`](skills/gis-desktop-application-development/SKILL.md) | `G1` strategy gate, OSS base fork/extend before new UI shells |
+| ArcGIS & QGIS Extensions | [`arcgis-toolbox-engineering`](skills/arcgis-toolbox-engineering/SKILL.md) · [`qgis-plugin-development`](skills/qgis-plugin-development/SKILL.md) | `.pyt`/ArcPy Pro & ArcMap 10.x isolation, Dual-Mode `.pyt` MCP bridge (`127.0.0.1` + Dual-Key), PyQGIS Processing |
+| Engine Selection & Desktop | [`geospatial-engine-selection`](skills/geospatial-engine-selection/SKILL.md) · [`qgis-engine-integration`](skills/qgis-engine-integration/SKILL.md) · [`gis-desktop-application-development`](skills/gis-desktop-application-development/SKILL.md) | `G1` strategy gate, OSS base fork/extend before new UI shells, Qt6 `.ui` command audits |
 | Web, Mobile & Global/3D | [`geospatial-web-mapping`](skills/geospatial-web-mapping/SKILL.md) · [`gis-mobile-application-development`](skills/gis-mobile-application-development/SKILL.md) · [`web-design-development`](skills/web-design-development/SKILL.md) | MapLibre, OpenLayers, Cesium 3D, offline GNSS, Impeccable `#1` |
-| Spatial Compute & Earth Obs | [`geospatial-data-processing`](skills/geospatial-data-processing/SKILL.md) · [`remote-sensing-pipelines`](skills/remote-sensing-pipelines/SKILL.md) · [`terrain-hydrology-lidar`](skills/terrain-hydrology-lidar/SKILL.md) · [`spatial-databases`](skills/spatial-databases/SKILL.md) | GDAL/PROJ, spectral indices & QA masks, PDAL/DEM, PostGIS |
-| Data, KML, APIs & Science | [`coordinate-reference-systems`](skills/coordinate-reference-systems/SKILL.md) · [`kml-kmz-engineering`](skills/kml-kmz-engineering/SKILL.md) · [`geospatial-api-integration`](skills/geospatial-api-integration/SKILL.md) · [`automated-geospatial-research`](skills/automated-geospatial-research/SKILL.md) | EPSG/PE alignment, lossless StyleMap KMZ, free-first APIs, GeoAI |
-| Orchestration, QA & Security | [`prompt-intent-orchestrator`](skills/prompt-intent-orchestrator/SKILL.md) · [`gis-development`](skills/gis-development/SKILL.md) · [`gis-security-guardian`](skills/gis-security-guardian/SKILL.md) · [`completion-evidence`](skills/completion-evidence/SKILL.md) | `L0–L5` / `I0–I4` gates, XML/path safety, DoneProof, SHA-256 journal |
+| Spatial Compute & Earth Obs | [`geospatial-data-processing`](skills/geospatial-data-processing/SKILL.md) · [`remote-sensing-pipelines`](skills/remote-sensing-pipelines/SKILL.md) · [`terrain-hydrology-lidar`](skills/terrain-hydrology-lidar/SKILL.md) · [`spatial-databases`](skills/spatial-databases/SKILL.md) | GDAL/PROJ, windowed NDVI, PyGeoFetch COG streaming, object-detection NMS, ECMWF/ERA5 decoding, PostGIS |
+| Data, KML, APIs & Science | [`coordinate-reference-systems`](skills/coordinate-reference-systems/SKILL.md) · [`kml-kmz-engineering`](skills/kml-kmz-engineering/SKILL.md) · [`geospatial-api-integration`](skills/geospatial-api-integration/SKILL.md) · [`automated-geospatial-research`](skills/automated-geospatial-research/SKILL.md) | EPSG/PE alignment, lossless StyleMap KMZ, `--commercial-ok` Free-First APIs, Climate+EO pairing |
+| Orchestration, QA & Security | [`prompt-intent-orchestrator`](skills/prompt-intent-orchestrator/SKILL.md) · [`gis-development`](skills/gis-development/SKILL.md) · [`gis-security-guardian`](skills/gis-security-guardian/SKILL.md) · [`completion-evidence`](skills/completion-evidence/SKILL.md) | `L0–L5` / `I0–I4` gates, MCP v1.1 routing, quantitative Post-Run Validation (`T3`), DoneProof, SHA-256 journal |
 
 ## Installation for coding agents
 

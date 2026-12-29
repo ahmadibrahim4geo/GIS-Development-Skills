@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "note": "Capability taxonomy only. Entries do not establish installation, permission, trust, or service availability.",
   "capabilities": [
     {
@@ -72,6 +72,86 @@
       ],
       "examples": [
         "Independently re-open and validate GIS outputs"
+      ]
+    },
+    {
+      "id": "arcgis.pro.session.inspect",
+      "side_effects": [
+        "read"
+      ],
+      "examples": [
+        "Read open ArcGIS Pro project maps, layers, CRS, and schema metadata over localhost MCP"
+      ]
+    },
+    {
+      "id": "arcgis.pro.map.style_layout",
+      "side_effects": [
+        "write"
+      ],
+      "examples": [
+        "Apply symbology, labels, or layout updates on an approved copy in ArcGIS Pro with Dual-Key confirmation"
+      ]
+    },
+    {
+      "id": "arcgis.pro.gp.execute",
+      "side_effects": [
+        "execute",
+        "write"
+      ],
+      "examples": [
+        "Run a named ArcGIS Pro geoprocessing tool targeting a new output path with Dual-Key confirmation"
+      ]
+    },
+    {
+      "id": "arcgis.pro.arcpy.eval",
+      "side_effects": [
+        "execute",
+        "write",
+        "high_risk"
+      ],
+      "examples": [
+        "High-risk arbitrary ArcPy code evaluation (disabled by default; requires explicit elevated approval)"
+      ]
+    },
+    {
+      "id": "esri.location.services.query",
+      "side_effects": [
+        "network",
+        "read",
+        "billable"
+      ],
+      "examples": [
+        "Opt-in commercial Esri Location Platform MCP geocoding, routing, enrichment, or elevation query (disclose Credits; check Free-First alternatives first)"
+      ]
+    },
+    {
+      "id": "esri.enterprise.portal.invoke",
+      "side_effects": [
+        "network",
+        "execute"
+      ],
+      "examples": [
+        "Opt-in ArcGIS Enterprise MCP call under organizational RBAC and explicit authorization"
+      ]
+    },
+    {
+      "id": "eo.federated.search",
+      "side_effects": [
+        "network",
+        "read"
+      ],
+      "examples": [
+        "Federated Earth Observation STAC scene discovery (e.g., PyGeoFetch search to scenes.geojson)"
+      ]
+    },
+    {
+      "id": "eo.federated.stream_cog",
+      "side_effects": [
+        "network",
+        "write"
+      ],
+      "examples": [
+        "AOI-bounded Cloud Optimized GeoTIFF streaming after PreflightGate approval"
       ]
     }
   ]

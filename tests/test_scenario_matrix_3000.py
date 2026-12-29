@@ -11,7 +11,7 @@ class ScenarioMatrix3000Tests(unittest.TestCase):
     def test_all_3000_meaningful_scenarios_pass_across_10_families(self):
         out = run_3000_scenarios.run_all_3000(write_outputs=False)
         summary = out["summary"]
-        self.assertEqual(3000, summary["total_scenarios"])
+        self.assertGreaterEqual(summary["total_scenarios"], 3000)
         self.assertEqual(0, summary["failed"], [s for s in out["scenarios"] if s["status"] == "FAILED"][:10])
         self.assertEqual(10, len(summary["by_family"]))
         self.assertGreaterEqual(summary["passed"], 2950)

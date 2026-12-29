@@ -17,7 +17,7 @@ import sys  # noqa: E402
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts import check_engine_decision, gis_ui_command_audit, safe_xml  # noqa: E402
+from scripts import check_engine_decision, gis_ui_command_audit, inventory_ui_actions, safe_xml  # noqa: E402
 
 
 class P12ReferenceDesktopPilotTests(unittest.TestCase):
@@ -36,6 +36,17 @@ class P12ReferenceDesktopPilotTests(unittest.TestCase):
         self.assertGreaterEqual(inv["controls_found"], 8)
         self.assertEqual(inv["status_counts"]["NO_BINDING"], 0, inv)
         self.assertEqual(inv["duplicate_declared_ids"], [], inv)
+
+    def test_pilot_qt6_ui_audited_by_inventory_ui_actions(self) -> None:
+        qt_ui = PILOT_DIR / "MainWindow.ui"
+        self.assertTrue(qt_ui.is_file(), "MainWindow.ui must exist to match Qt6/qgis-qgis ENGINE_DECISION")
+        inv = inventory_ui_actions.inventory_tree(PILOT_DIR)
+        self.assertEqual(inv["errors"], [], inv)
+        self.assertEqual(inv["files_scanned"], 1)
+        self.assertGreaterEqual(inv["action_count"], 8)
+        self.assertFalse(inv["handlers_verified"])
+        self.assertFalse(inv["native_ui_tested"])
+        self.assertEqual(len(inv["files"][0]["declared_connections"]), inv["action_count"])
 
     def test_native_qgis_423_pilot_roundtrip_if_installed(self) -> None:
         if not QGIS_PYTHON.is_file():

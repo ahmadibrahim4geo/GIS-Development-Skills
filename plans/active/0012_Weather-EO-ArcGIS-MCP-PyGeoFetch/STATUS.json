@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "id": "0012",
+  "request_id": "GIS-DEV-WEATHER-EO-MCP-PYGEOFETCH-0012",
+  "title": "Weather/EO/Detection Expansion (G1-G6, C1-C5) + ArcGIS MCP, PyGeoFetch & Post-Run Validation (P1-P5)",
+  "predecessor_plan": "plans/active/0011_Remediation-Master-Plan-v2",
+  "baseline_commit": "d924a0ba7264597961bfd5add0b260f071a8c60f",
+  "status": "LOCAL_COMPLETE_EXTERNAL_RELEASE_PENDING",
+  "current_phase": "C5_EXTERNAL_HANDOFF",
+  "plan1_phases": ["G1", "G2", "G3", "G4", "G5", "G6", "C1", "C2", "C3", "C4", "C5"],
+  "plan2_phases": ["P1", "P2", "P3", "P4", "P5"],
+  "completed_phases": [
+    "G1", "G2", "G3", "G4", "G5", "G6",
+    "C1", "C2", "C3", "C4",
+    "P1", "P2", "P3", "P4", "P5"
+  ],
+  "partial_external_phases": [
+    "C5 (7-platform bundles BUILT & UP_TO_DATE locally; Bandit/Gitleaks/OSV-Scanner executed locally; GitHub Release upload, live npx skills add, and user-home client sync await explicit external authorization)"
+  ],
+  "verification_summary": {
+    "unit_tests_total": 680,
+    "unit_tests_passed": 679,
+    "unit_tests_skipped": 1,
+    "scenario_matrix_3000": "3003/3003 PASSED (0 failed, 0 not_run; includes 50 native QGIS 4.2.3 T2 checks)",
+    "native_qgis_423_project_roundtrip": "PASS",
+    "native_arcgis_pro_381_acceptance": "PASS",
+    "security_audit": "PASS (0 findings)",
+    "bandit_medium_high": "PASS (0 findings)",
+    "gitleaks_canonical_dirs": "PASS (0 true leaks)",
+    "clean_machine_installers_t4": "NOT_RUN"
+  }
+}

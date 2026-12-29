@@ -42,10 +42,10 @@ Load [World Gazetteer Reference Layer](../../references/world-gazetteer-referenc
 | Global bathymetry + land terrain | GEBCO_2026 WMS / CEDA OPeNDAP | WMS displays imagery only; OPeNDAP numeric grid for analysis; preserve TID source type, MSL caveats and no-marine-navigation restriction |
 | Boundaries | geoBoundaries gbOpen | Respect each source boundary edition/underlying licence |
 | Population | WorldPop v2, World Bank v2 | Modeled gridded estimate != census/national indicator |
-| Air / climate | OpenAQ v3, Open-Meteo, NOAA CDO | Sensor observation != modeled field; normalize units and daily windows |
+| Air / climate | OpenAQ v3, Open-Meteo, NOAA CDO, Copernicus CDS/ADS, ECMWF Open Data | Sensor observation != modeled/reanalysis field; normalize units (`K -> degC`, `m -> mm`), de-accumulate strictly inside one cycle/member, and preview requests offline ([weather-products.json](../../references/weather-products.json), `examples/api-ingestion/ecmwf/`) |
 | Rivers / coasts | Open-Meteo GloFAS, USGS Water, NOAA CO-OPS | m3/s discharge != inundation geometry; US-only providers not Egypt defaults |
 | Hazards | FIRMS, USGS Earthquake, EONET | Thermal detection != burned footprint; curated events != complete catalogs |
-| Imagery | NASA CMR, Earth Search, Planetary Computer | STAC or CMR metadata != license for original assets |
+| Imagery / Federated EO | NASA CMR, Earth Search, Planetary Computer, PyGeoFetch (MIT) | STAC/PyGeoFetch metadata != license for original assets; enforce Free-First providers and `--commercial-ok` filtering (`scripts/search_api_catalog.py`) |
 | OSM mobility/history | HeiGIT openrouteservice/ohsome v2 | Free personal key; OSM edit date != construction date |
 | Ecology / humanitarian | GBIF, iNaturalist, HDX HAPI | Sensitive obscured coordinates stay obscured; enforce publisher-specific licenses |
 

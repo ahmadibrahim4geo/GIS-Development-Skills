@@ -169,3 +169,4 @@ create a linked revision or cancellation. This local hash chain is not a signatu
 | [#0162](reports/0162.md) | 2026-12-09T16:33:59+00:00 | verification | completed | — | P13 PASSED: 21/21 clean-bundle behavioral evals + 3 calibration fixes |
 | [#0163](reports/0163.md) | 2026-12-09T16:40:40+00:00 | verification | completed | — | P14 PASSED: all 7 plugin platform packages rebuilt to v0.5.0 with SHA-256 parity |
 | [#0164](reports/0164.md) | 2026-12-09T16:55:34+00:00 | verification | completed | — | P15 PASSED: independent audit cleared, 679 tests + 3000 scenarios green, 94/100 |
+| [#0165](reports/0165.md) | 2026-12-29T21:37:45+00:00 | implementation | completed | — | Completed Plan 1 (G1-G6, C1-C4, local C5) and Plan 2 (P1-P5: ArcGIS MCP, PyGeoFetch, Post-Run Validation) |

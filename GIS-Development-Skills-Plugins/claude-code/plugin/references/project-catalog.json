@@ -13211,13 +13211,13 @@
       ],
       "description": "Labeled N-D datacubes powering STAC, NetCDF, Zarr, and EO stacks.",
       "reviewed_on": "2026-11-25",
-      "license": "verify-upstream",
+      "license": "Apache-2.0 (LICENSE verified)",
       "integration": "reference-only",
       "status": "unknown",
-      "last_checked": null,
+      "last_checked": "2026-12-29",
       "tested_by_repository": false,
       "native_runtime_verified": false,
-      "license_verified": false,
+      "license_verified": true,
       "repository_access_checked_on": "2026-11-25",
       "programming_language": "Python",
       "primary_skill": "remote-sensing-pipelines",
@@ -13228,13 +13228,15 @@
         "engine_library"
       ],
       "stack": [
-        "Python"
+        "Python",
+        "NumPy",
+        "Dask"
       ],
-      "license_spdx": "UNKNOWN",
-      "fork_license_effect": "unknown",
+      "license_spdx": "Apache-2.0",
+      "fork_license_effect": "permissive-keep-notice",
       "extension_mechanisms": [],
       "ui_replaceable": null,
-      "build_system": "unknown",
+      "build_system": "setuptools",
       "windows_build_verified": false,
       "maintenance": "unknown",
       "capability_tags": [
@@ -13244,7 +13246,11 @@
         "raster.algebra"
       ],
       "source_present": true,
-      "source_checked": false
+      "source_checked": true,
+      "license_scope": "repository-root",
+      "license_checked_on": "2026-12-29",
+      "license_evidence_url": "https://github.com/pydata/xarray/blob/main/LICENSE",
+      "license_caveat": "Labeled N-D array library; optional backends (netCDF4, cfgrib, dask) carry independent licenses."
     },
     {
       "project_id": "corteva-rioxarray",
@@ -15445,13 +15451,13 @@
       ],
       "description": "ECMWF Python driver mapping GRIB weather files directly into xarray.",
       "reviewed_on": "2026-11-25",
-      "license": "verify-upstream",
+      "license": "Apache-2.0 (LICENSE verified)",
       "integration": "reference-only",
       "status": "unknown",
-      "last_checked": null,
+      "last_checked": "2026-12-29",
       "tested_by_repository": false,
       "native_runtime_verified": false,
-      "license_verified": false,
+      "license_verified": true,
       "repository_access_checked_on": "2026-11-25",
       "programming_language": "Python",
       "primary_skill": "remote-sensing-pipelines",
@@ -15462,18 +15468,24 @@
         "engine_library"
       ],
       "stack": [
-        "Python"
+        "Python",
+        "ecCodes",
+        "xarray"
       ],
-      "license_spdx": "UNKNOWN",
-      "fork_license_effect": "unknown",
+      "license_spdx": "Apache-2.0",
+      "fork_license_effect": "permissive-keep-notice",
       "extension_mechanisms": [],
       "ui_replaceable": null,
-      "build_system": "unknown",
+      "build_system": "setuptools",
       "windows_build_verified": false,
       "maintenance": "unknown",
       "capability_tags": [],
       "source_present": true,
-      "source_checked": false
+      "source_checked": true,
+      "license_scope": "repository-root",
+      "license_checked_on": "2026-12-29",
+      "license_evidence_url": "https://github.com/ecmwf/cfgrib/blob/master/LICENSE",
+      "license_caveat": "Python GRIB-to-xarray driver; requires ecCodes native binary library separately."
     },
     {
       "project_id": "ecmwf-eccodes",
@@ -15487,13 +15499,13 @@
       ],
       "description": "ECMWF C/Python GRIB and BUFR meteorological format encoder/decoder.",
       "reviewed_on": "2026-11-25",
-      "license": "verify-upstream",
+      "license": "Apache-2.0 (LICENSE verified)",
       "integration": "reference-only",
       "status": "unknown",
-      "last_checked": null,
+      "last_checked": "2026-12-29",
       "tested_by_repository": false,
       "native_runtime_verified": false,
-      "license_verified": false,
+      "license_verified": true,
       "repository_access_checked_on": "2026-11-25",
       "programming_language": "C",
       "primary_skill": "remote-sensing-pipelines",
@@ -15504,18 +15516,24 @@
         "engine_library"
       ],
       "stack": [
-        "C"
+        "C",
+        "Fortran",
+        "Python"
       ],
-      "license_spdx": "UNKNOWN",
-      "fork_license_effect": "unknown",
+      "license_spdx": "Apache-2.0",
+      "fork_license_effect": "permissive-keep-notice",
       "extension_mechanisms": [],
       "ui_replaceable": null,
-      "build_system": "unknown",
+      "build_system": "CMake",
       "windows_build_verified": false,
       "maintenance": "unknown",
       "capability_tags": [],
       "source_present": true,
-      "source_checked": false
+      "source_checked": true,
+      "license_scope": "repository-root",
+      "license_checked_on": "2026-12-29",
+      "license_evidence_url": "https://github.com/ecmwf/eccodes/blob/develop/LICENSE",
+      "license_caveat": "ECMWF C/Fortran GRIB/BUFR decoder; product data terms remain separate from software license."
     },
     {
       "project_id": "noaa-emc-nceplibs-g2",
@@ -16004,13 +16022,13 @@
       ],
       "description": "Chunked compressed cloud-native N-D array storage implementation.",
       "reviewed_on": "2026-11-25",
-      "license": "verify-upstream",
+      "license": "MIT (LICENSE verified)",
       "integration": "reference-only",
       "status": "unknown",
-      "last_checked": null,
+      "last_checked": "2026-12-29",
       "tested_by_repository": false,
       "native_runtime_verified": false,
-      "license_verified": false,
+      "license_verified": true,
       "repository_access_checked_on": "2026-11-25",
       "programming_language": "Python",
       "primary_skill": "remote-sensing-pipelines",
@@ -16021,13 +16039,14 @@
         "engine_library"
       ],
       "stack": [
-        "Python"
+        "Python",
+        "NumPy"
       ],
-      "license_spdx": "UNKNOWN",
-      "fork_license_effect": "unknown",
+      "license_spdx": "MIT",
+      "fork_license_effect": "permissive-keep-notice",
       "extension_mechanisms": [],
       "ui_replaceable": null,
-      "build_system": "unknown",
+      "build_system": "Hatchling",
       "windows_build_verified": false,
       "maintenance": "unknown",
       "capability_tags": [
@@ -16035,7 +16054,11 @@
         "offline.no-key"
       ],
       "source_present": true,
-      "source_checked": false
+      "source_checked": true,
+      "license_scope": "repository-root",
+      "license_checked_on": "2026-12-29",
+      "license_evidence_url": "https://github.com/zarr-developers/zarr-python/blob/main/LICENSE.txt",
+      "license_caveat": "Chunked compressed N-D array store; benchmark memory/parity before adopting."
     },
     {
       "project_id": "earth-mover-icechunk",

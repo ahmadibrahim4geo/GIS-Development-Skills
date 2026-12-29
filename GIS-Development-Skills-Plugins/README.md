@@ -1,6 +1,6 @@
 # GIS Development Skills — Generated Plugin Packages / حزم الإضافات المولدة
 
-- **Version:** `0.5.0` (`6ecaecf7d18ed461c9fc81f54e26d05a1b775a02`)
+- **Version:** `0.6.0` (`d924a0ba7264597961bfd5add0b260f071a8c60f`)
 - **Canonical Source:** [Repository README](../README.md) · [AGENTS Policy](../AGENTS.md) · [Lifecycle Architecture](../plugin-system/README.md)
 - **Important Rule:** Do not edit files in this folder by hand. Regenerate from canonical sources via `Update-All-Plugins.ps1` (or `python -B plugin-system/core/pipeline.py`).
 
