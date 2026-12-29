@@ -12,6 +12,7 @@ venv/
 /testing results/*
 !/testing results/.gitkeep
 /dist/user-testing/
+/dist/skill-release/
 /Old - Safe to Remove/
 /GIS_Development_Skills_Complete_Brand_Kit/
 /GIS_Development_Skills_Execution_Package_2026-11-20/

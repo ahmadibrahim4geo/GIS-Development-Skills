@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "9070441efeac1689dfe486b059bc0bd9e5252a343e81ecf6c10a03e74ec5d346",
+  "content_sha256": "cac29d1f5017969a49303e5fe5786ad49e0e6703177f814be0ea8d440e919c27",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,17 +16,17 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 8680057,
+  "expanded_bytes": 8680078,
   "file_count": 927,
   "files": [
     {
       "path": ".cursor-plugin/plugin.json",
-      "sha256": "f08a3c8135adada2e9b29099b6b50ca09a08aba6f8fda756facafeffa9a57edf",
+      "sha256": "ab72b09cd31300b7e9b37a170ba6085fc0bbea5dec7532797faa725f2dc04f15",
       "size": 1047
     },
     {
       "path": ".cursor/rules/gis-development-skills.mdc",
-      "sha256": "22c07350cf3c85be8e3e104c89102daa0cf8230ea5cf6673b013485cfebc0f8e",
+      "sha256": "e86b1484a876838d254c669527d421735080e621ac4617394efe7a842b4b8e26",
       "size": 957
     },
     {
@@ -81,8 +81,8 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "4f11a720f26cad7518020ede54da1560a9ab7cebaab03bad775a0d9f352133cf",
-      "size": 710
+      "sha256": "38cdfdd43f8e31bee32f17d68fe8b73828b4bb9071670d3c5d7e687234bf9df8",
+      "size": 731
     },
     {
       "path": "AGENTS.md",
@@ -4707,7 +4707,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "a0af0bc95211c197c665bf59027db68b37f09d4e",
+  "source_commit": "0f12c915b85aadf2ccaae96d4f9558bf63441c59",
   "source_roots": [
     ".github",
     "assets",

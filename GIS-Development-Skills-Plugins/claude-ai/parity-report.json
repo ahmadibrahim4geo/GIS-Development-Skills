@@ -4,8 +4,8 @@
   "display_name": "Claude AI / Cowork",
   "phase_status": "ACTIVE_P09",
   "version": "0.6.0",
-  "source_commit": "a0af0bc95211c197c665bf59027db68b37f09d4e",
-  "source_digest": "de2d7d6fd83a816f71076231f750ba5a66c6ef26f77f5b7678f43fa8d542688f",
+  "source_commit": "0f12c915b85aadf2ccaae96d4f9558bf63441c59",
+  "source_digest": "97d150083436bba326b30f935c14882726bc5136494bd45c0da6dd475ce059ab",
   "carried_components": [
     "skills (41)",
     "references",

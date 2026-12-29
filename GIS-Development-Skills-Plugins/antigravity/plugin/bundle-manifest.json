@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "7ed9920c4c0ae5f3b8dc5ba7c4d26df1cd76340fa8bf6bb2e4c521465fde56ce",
+  "content_sha256": "1b2455ff31ff49bb507cc87c28ea19dfb20eae398d18913571601e9b627e7d87",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,12 +16,12 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 8679514,
+  "expanded_bytes": 8679535,
   "file_count": 927,
   "files": [
     {
       "path": ".antigravity/plugin.json",
-      "sha256": "5a8e46610cc0caaf002a93a04005b68df0efff188ebf704c8d2da1b00ee4e14e",
+      "sha256": "a3ae9ec25ddb08463d68c0322e33e4a8d74b5978407ee9850b5bd0b48a049831",
       "size": 427
     },
     {
@@ -76,8 +76,8 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "4f11a720f26cad7518020ede54da1560a9ab7cebaab03bad775a0d9f352133cf",
-      "size": 710
+      "sha256": "38cdfdd43f8e31bee32f17d68fe8b73828b4bb9071670d3c5d7e687234bf9df8",
+      "size": 731
     },
     {
       "path": "AGENTS.md",
@@ -2511,7 +2511,7 @@
     },
     {
       "path": "plugin.json",
-      "sha256": "0d393411af1f0f9ca1dbe9de51684a38364d1cf09c01182a45a19b3e8656830a",
+      "sha256": "ca2b2581655cd7cbc2123465b8f05be81ea0062bfed767d84792cf159ba087f8",
       "size": 1034
     },
     {
@@ -4707,7 +4707,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "a0af0bc95211c197c665bf59027db68b37f09d4e",
+  "source_commit": "0f12c915b85aadf2ccaae96d4f9558bf63441c59",
   "source_roots": [
     ".github",
     "assets",

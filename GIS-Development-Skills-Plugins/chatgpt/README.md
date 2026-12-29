@@ -1,7 +1,7 @@
 # ChatGPT (`chatgpt`)
 
 - **Plugin ID:** `ahmadibrahim4geo.gis-development-skills`
-- **Version:** `0.6.0` (`a0af0bc95211c197c665bf59027db68b37f09d4e`)
+- **Version:** `0.6.0` (`0f12c915b85aadf2ccaae96d4f9558bf63441c59`)
 - **Phase Status:** `ACTIVE_P09`
 - **Manifest:** [plugin/plugin.json](plugin/plugin.json)
 - **Parity Report:** [parity-report.json](parity-report.json)
