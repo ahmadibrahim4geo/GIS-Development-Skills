@@ -884,6 +884,7 @@ def run_all_3000(*, write_outputs: bool = True) -> dict[str, Any]:
         REGISTRY_OUT.write_text(
             json.dumps({"summary": summary, "scenarios": scenarios}, ensure_ascii=False, indent=1) + "\n",
             encoding="utf-8",
+            newline="\n",
         )
         lines = [
             "# 3,000-Scenario Verification Matrix (`P10`)",
@@ -908,7 +909,7 @@ def run_all_3000(*, write_outputs: bool = True) -> dict[str, Any]:
             lines.append(f"- `{env_name}`: `{ecnt}` scenarios")
         lines.append("")
         lines.append("Full per-case machine trace (`test_id, family, requirement_id, risk, fixture, oracle, environment, expected, actual, status, evidence, commit`): [tests/scenario_registry.json](../../tests/scenario_registry.json).")
-        REPORT_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        REPORT_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
     return {"summary": summary, "scenarios": scenarios}
 

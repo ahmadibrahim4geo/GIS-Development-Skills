@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "matrix_id": "skill-activation-lifecycle-matrix",
+  "updated_on": "2026-12-01",
+  "lifecycle_states": [
+    "DISCOVERED",
+    "SELECTED",
+    "LOADED",
+    "REQUIREMENTS_RESOLVED",
+    "PREFLIGHT_CHECKED",
+    "VERIFIED_READY",
+    "APPLIED",
+    "VERIFIED_OUTCOME"
+  ],
+  "blocked_and_fallback_states": [
+    "FAILED_MISSING_PREREQ",
+    "BLOCKED_PERMISSION",
+    "CONFLICT_RESOLVED",
+    "NOT_APPLICABLE",
+    "DEGRADED_FALLBACK"
+  ],
+  "rule_invariants": [
+    "Listing or mentioning a skill name is SELECTED only, never APPLIED or VERIFIED_OUTCOME.",
+    "Consequential execution requires LOADED -> REQUIREMENTS_RESOLVED -> PREFLIGHT_CHECKED -> VERIFIED_READY before code or asset mutation.",
+    "Each task keeps one accountable owner_skill alongside required cross-cutting specialists (Security Guardian, DoneProof, Development Journal) and CONDITIONAL_SHARED assistants (Impeccable Priority #1, Modern Web Guidance, UI/UX Pro Max, Archify, SWE Architecture)."
+  ],
+  "activation_profiles": [
+    {
+      "skill_id": "impeccable",
+      "role_type": "CONDITIONAL_SHARED",
+      "priority": 1,
+      "authority": "Primary Design Intelligence (#1) across UDIES",
+      "trigger_contexts": [
+        "landing-page",
+        "dashboard",
+        "web-frontend",
+        "mobile-ui",
+        "ui-redesign",
+        "design-critique",
+        "design-audit",
+        "motion-design"
+      ],
+      "exclusions": [
+        "backend-only",
+        "non-ui-pipeline",
+        "static-copy-typo"
+      ],
+      "required_preflights": [
+        "Confirm PRODUCT.md/DESIGN.md context or existing CSS/token baseline",
+        "Enforce IMPECCABLE_LIVE_COPY_AGENT=off security gate before any live/browser inspection",
+        "Preserve GIS cartography semantics, RTL bidi layout, WCAG 2.2 AA contrast, and Brand Kit 3.1"
+      ],
+      "required_evidence": [
+        "command_or_design_pass_recorded",
+        "8_axis_udies_rubric_score",
+        "no_unsanctioned_cli_bypass"
+      ]
+    },
+    {
+      "skill_id": "modern-web-guidance",
+      "role_type": "CONDITIONAL_SHARED",
+      "priority": 2,
+      "authority": "Technical browser, DOM, WCAG, Core Web Vitals, and PWA standards",
+      "trigger_contexts": ["web-frontend", "wpf-webview2", "pwa"],
+      "exclusions": ["backend-only", "pure-desktop-native"],
+      "required_preflights": ["python -B scripts/web_guidance.py check"],
+      "required_evidence": ["paired_readiness_check", "node_or_browser_check"]
+    },
+    {
+      "skill_id": "ui-ux-pro-max",
+      "role_type": "CONDITIONAL_SHARED",
+      "priority": 3,
+      "authority": "Secondary style-token, component pattern, and multi-stack search lookup",
+      "trigger_contexts": ["web-frontend", "design-tokens", "mobile-ui"],
+      "exclusions": ["backend-only"],
+      "required_preflights": ["python -B scripts/web_guidance.py check"],
+      "required_evidence": ["palette_and_typography_grounding"]
+    },
+    {
+      "skill_id": "gis-security-guardian",
+      "role_type": "CROSS_CUTTING_MANDATORY",
+      "priority": 0,
+      "authority": "Trust boundaries, secrets, OWASP web/auth/rate/data, file uploads, and license quarantine",
+      "trigger_contexts": ["all"],
+      "exclusions": [],
+      "required_preflights": ["python -B scripts/security_audit.py --root ."],
+      "required_evidence": ["zero_raw_secrets_leaked", "archive_and_input_validation"]
+    },
+    {
+      "skill_id": "clean-room-reference-implementation",
+      "role_type": "DOMAIN_SPECIALIST",
+      "priority": 1,
+      "authority": "Authorized reference analysis via Craft Anything / REA without proprietary asset copying",
+      "trigger_contexts": ["clean-room", "binary-inspection", "reference-parity"],
+      "exclusions": ["drm-bypass", "credential-extraction", "unauthorized-probing"],
+      "required_preflights": ["Verify ownership/authorization and binary-free clean-room boundary (ACT-RE-01)"],
+      "required_evidence": ["provenance_spec_without_copied_assets"]
+    },
+    {
+      "skill_id": "web-design-development",
+      "role_type": "DOMAIN_OWNER",
+      "priority": 1,
+      "authority": "Non-GIS HTML/CSS/JS/TS, SSR/SSG/SPA/PWA, SEO-01..38, ANIM §5.9, and static/serverless hosting",
+      "trigger_contexts": ["general-website", "landing-page", "saas-ui", "seo", "web-animation"],
+      "exclusions": ["specialized-2d-3d-web-gis-mapping"],
+      "required_preflights": ["Paired web_guidance check", "Impeccable #1 design intake", "IMPECCABLE_LIVE_COPY_AGENT=off"],
+      "required_evidence": ["node_or_build_check", "seo_and_reduced_motion_verification"]
+    },
+    {
+      "skill_id": "git-github-repository-engineering",
+      "role_type": "DOMAIN_OWNER",
+      "priority": 1,
+      "authority": "Cross-project Git state classification, secret/large-file guards, atomic commits, PR/SemVer/Release/Pages",
+      "trigger_contexts": ["git-workflow", "repo-cleanup", "release-prep", "ci-workflow"],
+      "exclusions": [],
+      "required_preflights": ["Read-only status/divergence inspection", "Sensitive file & size scan before staging"],
+      "required_evidence": ["git_file_classification_table", "clean_post_commit_or_dryrun"]
+    },
+    {
+      "skill_id": "automated-geospatial-research",
+      "role_type": "DOMAIN_OWNER",
+      "priority": 1,
+      "authority": "6-domain scientific GIS methodology (flood, LULC, landslide, crop, urban, health), provenance & uncertainty",
+      "trigger_contexts": ["floodstudy", "lulc", "landslide", "cropstudy", "urbanstudy", "healthstudy"],
+      "exclusions": ["commercial-nc-dataset-violation"],
+      "required_preflights": ["Verify CRS/AOI, optical/SAR scaling, NC dataset flags, and GPL Sec. 7 boundaries"],
+      "required_evidence": ["confidence_grade_High_Medium_Low", "explicit_methodology_and_data_credits"]
+    },
+    {
+      "skill_id": "software-engineering-and-architecture",
+      "role_type": "SUPPORTING_SPECIALIST",
+      "priority": 2,
+      "authority": "Cross-stack architecture decomposition, TDD, debugging, code review, dependency fitness, AR/EN technical writing gate",
+      "trigger_contexts": ["architecture-refactor", "fitness-check", "tdd-debugging", "doc-humanizer"],
+      "exclusions": [],
+      "required_preflights": ["Inspect actual project boundaries and test harness before refactoring"],
+      "required_evidence": ["architecture_fitness_pass", "regression_test_pass"]
+    }
+  ]
+}

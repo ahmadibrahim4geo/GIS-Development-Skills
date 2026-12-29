@@ -4,8 +4,8 @@
   "display_name": "Claude Code",
   "phase_status": "ACTIVE_P09",
   "version": "0.6.0",
-  "source_commit": "d924a0ba7264597961bfd5add0b260f071a8c60f",
-  "source_digest": "ebe820e348001da8ea88de76309bc2d84040db7c1a0e535c2d7a130b8c49b28b",
+  "source_commit": "a0af0bc95211c197c665bf59027db68b37f09d4e",
+  "source_digest": "de2d7d6fd83a816f71076231f750ba5a66c6ef26f77f5b7678f43fa8d542688f",
   "carried_components": [
     "skills (41)",
     "references",

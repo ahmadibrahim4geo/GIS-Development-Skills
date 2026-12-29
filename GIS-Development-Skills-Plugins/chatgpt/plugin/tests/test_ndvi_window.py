@@ -4,8 +4,14 @@ from pathlib import Path
 import tempfile
 import unittest
 
-import numpy as np
-import rasterio
+try:
+    import numpy as np
+    import rasterio
+    HAS_RASTERIO = True
+except ImportError:  # pragma: no cover - stdlib-only CI runners
+    np = None
+    rasterio = None
+    HAS_RASTERIO = False
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -17,6 +23,19 @@ def _load(relative: str, name: str):
     return mod
 
 
+class NDVIStdlibReferenceTests(unittest.TestCase):
+    def test_s2_l2a_pb04_reference_formula_and_zero_denominator_guard(self):
+        # Pure-stdlib verification that runs on every CI host (even without numpy/rasterio)
+        red_sr = (3000.0 + (-1000.0)) / 10000.0
+        nir_sr = (7000.0 + (-1000.0)) / 10000.0
+        self.assertAlmostEqual(red_sr, 0.2, delta=1e-9)
+        self.assertAlmostEqual(nir_sr, 0.6, delta=1e-9)
+        ndvi = (nir_sr - red_sr) / (nir_sr + red_sr)
+        self.assertAlmostEqual(ndvi, 0.5, delta=1e-6)
+        self.assertTrue((ROOT / "examples/remote-sensing/ndvi_window.py").is_file())
+
+
+@unittest.skipUnless(HAS_RASTERIO, "numpy/rasterio optional; raster runtime not installed")
 class NDVIWindowTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

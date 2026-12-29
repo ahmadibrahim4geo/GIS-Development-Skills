@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UDIES + ANIM Showcase Demo (Offline Pattern)</title>
+  <link rel="icon" href="../../../assets/brand/favicon.svg" type="image/svg+xml" />
+  <style>
+    :root { color-scheme: dark; --bg: #07101f; --panel: #0f1b33; --ink: #edf4ff; --muted: #9eb3d1; --accent: #38bdf8; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    main { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem; }
+    .hero { display: grid; gap: 1.5rem; background: var(--panel); border: 1px solid #1e3152; border-radius: 16px; padding: 1.5rem; }
+    .stage { position: relative; min-height: 220px; border-radius: 12px; background: #050b16; border: 1px solid #1a2d4c; overflow: hidden; }
+    canvas, svg { display: block; width: 100%; height: 220px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+    button { padding: 0.55rem 0.9rem; border-radius: 8px; border: 1px solid #2b446d; background: #142442; color: var(--ink); font-weight: 600; cursor: pointer; }
+    button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .note { color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <div class="controls">
+        <button id="motionToggle" type="button" aria-pressed="false">Pause motion</button>
+        <button id="langSwitch" type="button">العربية</button>
+        <span id="statusTag" class="note">Mode: Reduced-Motion Aware · Offline Pattern</span>
+      </div>
+      <h1 id="headline">Purposeful Motion with Static &amp; Reduced-Motion Fallback</h1>
+      <div class="stage">
+        <canvas id="constellation" aria-label="Skill constellation animation"></canvas>
+        <svg id="fallbackSvg" hidden viewBox="0 0 600 220" role="img" aria-label="Static fallback diagram">
+          <circle cx="120" cy="110" r="14" fill="#38bdf8" /><circle cx="300" cy="70" r="18" fill="#34d399" />
+          <circle cx="480" cy="130" r="14" fill="#a78bfa" />
+          <line x1="120" y1="110" x2="300" y2="70" stroke="#38bdf8" stroke-width="2" />
+          <line x1="300" y1="70" x2="480" y2="130" stroke="#34d399" stroke-width="2" />
+        </svg>
+      </div>
+      <p class="note">Offline reference artifact for UDIES + ANIM (`DES-MOTION-01`). Respects prefers-reduced-motion cleanly.</p>
+    </div>
+  </main>
+  <script type="module">
+    import { resolveMotionMode, stepParticles } from './showcase.mjs';
+    const canvas = document.getElementById('constellation');
+    const svg = document.getElementById('fallbackSvg');
+    const toggle = document.getElementById('motionToggle');
+    const langBtn = document.getElementById('langSwitch');
+    let paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const ctx = canvas.getContext ? canvas.getContext('2d') : null;
+    let pts = [{x:80,y:80,vx:0.8,vy:0.5},{x:240,y:120,vx:-0.6,vy:0.7},{x:420,y:60,vx:0.5,vy:-0.5}];
+    let raf = 0;
+    function sync() {
+      const m = resolveMotionMode({ prefersReducedMotion: false, userPaused: paused, canvasSupported: Boolean(ctx) });
+      canvas.hidden = m.fallbackActive;
+      svg.hidden = !m.fallbackActive;
+      toggle.setAttribute('aria-pressed', String(paused));
+      toggle.textContent = document.documentElement.lang === 'ar' ? (paused ? 'تشغيل الحركة' : 'إيقاف الحركة') : (paused ? 'Resume motion' : 'Pause motion');
+      if (!m.animate && raf) { cancelAnimationFrame(raf); raf = 0; }
+      if (m.animate && !raf) tick();
+    }
+    function tick() {
+      if (!ctx) return;
+      canvas.width = canvas.clientWidth || 600;
+      canvas.height = 220;
+      pts = stepParticles(pts, canvas.width, canvas.height, { animate: !paused });
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.strokeStyle = 'rgba(56,189,248,0.45)';
+      ctx.beginPath(); pts.forEach((p, i) => i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y)); ctx.stroke();
+      ctx.fillStyle = '#38bdf8'; pts.forEach((p) => { ctx.beginPath(); ctx.arc(p.x, p.y, 5, 0, Math.PI * 2); ctx.fill(); });
+      raf = requestAnimationFrame(tick);
+    }
+    toggle.addEventListener('click', () => { paused = !paused; sync(); });
+    langBtn.addEventListener('click', () => {
+      const toAr = document.documentElement.lang !== 'ar';
+      document.documentElement.lang = toAr ? 'ar' : 'en';
+      document.documentElement.dir = toAr ? 'rtl' : 'ltr';
+      langBtn.textContent = toAr ? 'English' : 'العربية';
+      document.getElementById('headline').textContent = toAr ? 'حركة هادفة مع بديل ساكن وتقليل الحركة' : 'Purposeful Motion with Static & Reduced-Motion Fallback';
+      sync();
+    });
+    sync();
+  </script>
+</body>
+</html>

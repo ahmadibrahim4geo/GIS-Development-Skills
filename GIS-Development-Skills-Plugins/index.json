@@ -2,79 +2,127 @@
   "schema_version": "1.0",
   "plugin_id": "ahmadibrahim4geo.gis-development-skills",
   "version": "0.6.0",
-  "source_commit": "d924a0ba7264597961bfd5add0b260f071a8c60f",
-  "source_digest": "ebe820e348001da8ea88de76309bc2d84040db7c1a0e535c2d7a130b8c49b28b",
-  "bundle_digest": "7c62667abfac2c270faceafd0cfe47e4946fdbe1f1bb34264a2ebf5db56cd18e",
+  "source_commit": "a0af0bc95211c197c665bf59027db68b37f09d4e",
+  "source_digest": "de2d7d6fd83a816f71076231f750ba5a66c6ef26f77f5b7678f43fa8d542688f",
+  "bundle_digest": "8453d7d8285f93ba82056035844a00573b0938dc20027563bbef00afb39247f3",
   "platforms": {
     "portable": {
       "platform": "portable",
       "state": "BUILT",
       "phase_status": "ACTIVE_P02",
-      "bundle_sha256": "d81eedd834d1b0841d73b3395b9ff4978405729cc25727b692784e9792148238",
-      "archive_sha256": "0b0305510b791ad299c065aacc42eda8600a58f52865a04ba4127284adb7aef6",
+      "bundle_sha256": "67b40c0ac05af1e12a32273e47defd19c61cc781cb8ad0992d76385468dda3b4",
+      "archive_sha256": "2256212257299a7751a579b5d268695d9e54174a7f7bbaf35713181ce62cdd45",
       "archive_path": "GIS-Development-Skills-Plugins/portable-agent-plugin/artifacts/gis-development-suite.zip",
       "file_count": 926,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "notes": "Cleanly staged, validated, packaged, and atomically updated.",
+      "release": {
+        "platform": "portable",
+        "state": "PREPARED_FOR_SUBMISSION",
+        "archive_sha256": "2256212257299a7751a579b5d268695d9e54174a7f7bbaf35713181ce62cdd45",
+        "notes": "Portable ZIP + SHA-256 verified and staged locally; external upload remains manual/approval-gated."
+      }
     },
     "codex": {
       "platform": "codex",
       "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "372939f3da96dac581d79f60bb93212a78c28e3298c9fbea2aef3b4f9b469f00",
-      "archive_sha256": "f2ffae23c7682aed79689d94f77a0114cc9e516d8a56a36823fc624d2777ba45",
+      "bundle_sha256": "b5245256a97f41110a98111c6690464953c56eb566abc54889e1239c7ba6699c",
+      "archive_sha256": "e3f7a831917b88af40cd2b0d19fb664626185b21c1d36904d179ed85e6c9acd4",
       "archive_path": "GIS-Development-Skills-Plugins/codex/artifacts/gis-development-skills-codex.zip",
       "file_count": 926,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "notes": "Cleanly staged, validated, packaged, and atomically updated.",
+      "release": {
+        "platform": "codex",
+        "state": "PREPARED_FOR_SUBMISSION",
+        "archive_sha256": "e3f7a831917b88af40cd2b0d19fb664626185b21c1d36904d179ed85e6c9acd4",
+        "portal_only": false,
+        "notes": "OpenAI Codex (CLI / Desktop) ZIP + SHA-256 validated and staged for submission; no external upload executed."
+      }
     },
     "chatgpt": {
       "platform": "chatgpt",
       "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "d9d1a529f1f632598490390549a2e2a3fe724b0eb1ee766d1fe90ce67c85aa27",
-      "archive_sha256": "f0d651d9b32386234e0b9bf2a36cb0ac257c2ee09b23dc28da8f45c58ca9fa96",
+      "bundle_sha256": "f8c9b736941e2802418127e9b70b653637e3aa293db7824324dbcb362450fd6f",
+      "archive_sha256": "9dae6d9a17da2dc9df31302b5b5804e0a3a8afb56ca8914e206830add4f9cf1a",
       "archive_path": "GIS-Development-Skills-Plugins/chatgpt/artifacts/gis-development-skills-chatgpt.zip",
       "file_count": 926,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "notes": "Cleanly staged, validated, packaged, and atomically updated.",
+      "release": {
+        "platform": "chatgpt",
+        "state": "PREPARED_FOR_SUBMISSION",
+        "archive_sha256": "9dae6d9a17da2dc9df31302b5b5804e0a3a8afb56ca8914e206830add4f9cf1a",
+        "portal_only": true,
+        "notes": "ChatGPT ZIP + SHA-256 validated and staged for submission; no external upload executed."
+      }
     },
     "claude-code": {
       "platform": "claude-code",
       "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "cc72d2c94d0b80199bdee2726b4c0e6bf990a05642bde14e8b288935fce2e506",
-      "archive_sha256": "8cf3f0448857dcd9f2af83f2c9c0793ffe3d41db590b38518bc148559d4749d6",
+      "bundle_sha256": "f1c5ebff1237a10d77b691e047319a025a207e02157ae8bc23e7e78ed6c97259",
+      "archive_sha256": "56fe00d72d1a3906bc0702fdf398d909ff38bc2fdc283f9cce0c5ca001e06959",
       "archive_path": "GIS-Development-Skills-Plugins/claude-code/artifacts/gis-development-skills-claude-code.zip",
       "file_count": 928,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "notes": "Cleanly staged, validated, packaged, and atomically updated.",
+      "release": {
+        "platform": "claude-code",
+        "state": "PREPARED_FOR_SUBMISSION",
+        "archive_sha256": "56fe00d72d1a3906bc0702fdf398d909ff38bc2fdc283f9cce0c5ca001e06959",
+        "portal_only": false,
+        "notes": "Claude Code ZIP + SHA-256 validated and staged for submission; no external upload executed."
+      }
     },
     "claude-ai": {
       "platform": "claude-ai",
       "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "3a2786e36731eed0c816211c1eb890d0209735f559f036a669e8ffe05d5de591",
-      "archive_sha256": "c04d04ddd586044445cec70fdf79fd8dfa98bb9e298c3a9a1941a1748bc2ee6f",
+      "bundle_sha256": "c3f9764420358248931f9566e263deb4628022ccb89c81e34862d39a73ad5acb",
+      "archive_sha256": "3b8d7066771f354fca2d6bdb848aa3ed440dd78a798cb05d490af487dbb9e74a",
       "archive_path": "GIS-Development-Skills-Plugins/claude-ai/artifacts/gis-development-skills-claude-ai.zip",
       "file_count": 927,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "notes": "Cleanly staged, validated, packaged, and atomically updated.",
+      "release": {
+        "platform": "claude-ai",
+        "state": "PREPARED_FOR_SUBMISSION",
+        "archive_sha256": "3b8d7066771f354fca2d6bdb848aa3ed440dd78a798cb05d490af487dbb9e74a",
+        "portal_only": true,
+        "notes": "Claude AI / Cowork ZIP + SHA-256 validated and staged for submission; no external upload executed."
+      }
     },
     "antigravity": {
       "platform": "antigravity",
       "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "f7e29fe73173353374e2a6f0ee3e3dc1a1fc81cd41736167319048972cac1063",
-      "archive_sha256": "854f8639c4048d6523b6514882bfc73fc4e10e828c6a5cc1ae9e2e510c8824be",
+      "bundle_sha256": "7ed9920c4c0ae5f3b8dc5ba7c4d26df1cd76340fa8bf6bb2e4c521465fde56ce",
+      "archive_sha256": "553a0dc78a5e31e1d030f8c782b72e3fd0d1dd9b8e9a85b84dfc027cecf56a9c",
       "archive_path": "GIS-Development-Skills-Plugins/antigravity/artifacts/gis-development-skills-antigravity.zip",
       "file_count": 927,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "notes": "Cleanly staged, validated, packaged, and atomically updated.",
+      "release": {
+        "platform": "antigravity",
+        "state": "PREPARED_FOR_SUBMISSION",
+        "archive_sha256": "553a0dc78a5e31e1d030f8c782b72e3fd0d1dd9b8e9a85b84dfc027cecf56a9c",
+        "portal_only": false,
+        "notes": "Google Antigravity ZIP + SHA-256 validated and staged for submission; no external upload executed."
+      }
     },
     "cursor": {
       "platform": "cursor",
       "state": "BUILT",
       "phase_status": "ACTIVE_P09",
-      "bundle_sha256": "6764202a230dc656cd063d5e45ccb16482d7b7013034a3d66c5f860b00a562c6",
-      "archive_sha256": "24cb809fd88c6cd6a7bd7e82255c3115d7406b16b1b37ae854fd64a8fbcec996",
+      "bundle_sha256": "9070441efeac1689dfe486b059bc0bd9e5252a343e81ecf6c10a03e74ec5d346",
+      "archive_sha256": "d8b82a01d85b616933a9f51aea36063776c2eccbf4629b9754f7af227e23289c",
       "archive_path": "GIS-Development-Skills-Plugins/cursor/artifacts/gis-development-skills-cursor.zip",
       "file_count": 927,
-      "notes": "Cleanly staged, validated, packaged, and atomically updated."
+      "notes": "Cleanly staged, validated, packaged, and atomically updated.",
+      "release": {
+        "platform": "cursor",
+        "state": "PREPARED_FOR_SUBMISSION",
+        "archive_sha256": "d8b82a01d85b616933a9f51aea36063776c2eccbf4629b9754f7af227e23289c",
+        "portal_only": false,
+        "notes": "Cursor ZIP + SHA-256 validated and staged for submission; no external upload executed."
+      }
     }
   }
 }

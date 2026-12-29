@@ -1,0 +1,11 @@
+# E04 Local Installed Provider Verification Log (`ACT-RE-01`)
+
+> Recorded from real host inspection on `2026-12-01` against repository-owned synthetic fixture paths only. Never inspect external proprietary targets or bypass protections.
+
+| Provider / Skill | Pinned Upstream / Version | Local Observation | Capabilities Confirmed | Constraints & Refusal Policy |
+|---|---|---|---|---|
+| `craft-anything` (`storytold/craft-anything`) | `craft-anything-cli 0.6.1` (`5eb87e30`) | Executed `craft-anything-cli --version`, `capabilities`, and safe triage check cleanly. | `analysis_mode: clean-room`, Chromium browser detected; deep-mode triage properly refuses inside default `clean-room` mode without explicit flag. | Never point at unauthorized closed software; never claim deep inspection under clean-room separation. |
+| `reverse-engineer-anything` (`morluto/rea`) | `rea-agents 6.7.0` (`6d240498`) | Executed `npx.cmd --no-install rea-agents --version`, `--help`, and `capabilities`. | Structured `analyze`, `analyze-javascript-application`, `capture-browser-scenario`, and capability matrix reported; macOS native tools accurately marked `unsupported_host` on Windows. | Requires explicit target authorization; DRM bypass, credential extraction, and unauthorized app probing strictly refused. |
+| `modern-web-guidance` + `ui-ux-pro-max` | `1.0.1` (`9eb7c288`) & (`a45cc570`) | Executed `python -B scripts/web_guidance.py check`. | Status `READY` (`node v26.7.0`, `python 3.14.7`, `ux_results: 3`, `design_system: true`). | Pairs with Impeccable Priority #1 under `IMPECCABLE_LIVE_COPY_AGENT=off`. |
+| `impeccable` (`pbakaus/impeccable`) | `4.12.1` (`d0a92354`) | Inspected `.agent/skills/impeccable/SKILL.md` + `reference/live.md` + `scripts/VERSION` (`0.1.33`). | 24 design commands + `pin`/`hooks`/`doctor`/`foundations` mapped; native UI scope verified as iOS/Android only (not Windows WPF/Qt). | Hard security gate `IMPECCABLE_LIVE_COPY_AGENT=off` enforced; no external CLI bypass subprocesses. |
+| External SAST / GIS / Browser CLIs | `Gitleaks`, `Bandit`, `Semgrep`, `OSV-Scanner`, `zizmor`, `clamscan`, `k6`, `playwright`, `qgis`, `gh` | Probed local `PATH`. | Absent from host `PATH`. | Explicitly reported as `NOT_RUN` across DoneProof and security audit outputs. |

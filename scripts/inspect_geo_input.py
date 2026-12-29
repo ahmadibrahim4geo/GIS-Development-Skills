@@ -73,6 +73,27 @@ def _iter_coords(geometry: dict[str, Any] | None):
         yield from walk(coords)
 
 
+def _segments_intersect(a1, a2, b1, b2) -> bool:
+    def orient(p, q, r):
+        return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+    o1, o2 = orient(a1, a2, b1), orient(a1, a2, b2)
+    o3, o4 = orient(b1, b2, a1), orient(b1, b2, a2)
+    return (o1 * o2 < 0) and (o3 * o4 < 0)
+
+
+def _ring_has_self_intersection(ring: list[list[float]]) -> bool:
+    n = len(ring) - 1
+    if n < 4:
+        return False
+    for i in range(n):
+        for j in range(i + 2, n):
+            if i == 0 and j == n - 1:
+                continue
+            if _segments_intersect(ring[i], ring[i + 1], ring[j], ring[j + 1]):
+                return True
+    return False
+
+
 def _ring_area(ring: list[list[float]]) -> float:
     if len(ring) < 4:
         return 0.0
@@ -240,10 +261,18 @@ def inspect_geojson(
         else:
             if gtype == "Polygon":
                 rings = geom.get("coordinates") or []
-                if not rings or len(rings[0]) < 4 or rings[0][0] != rings[0][-1]:
+                if not rings or len(rings[0]) < 4 or rings[0][0] != rings[0][-1] or _ring_has_self_intersection(rings[0]):
                     invalid_count += 1
+                    if crs_info["metric_measurement_allowed"]:
+                        before_area += _ring_area(rings[0]) if rings else 0.0
+                        if repair_preview:
+                            after_area += max(_ring_area(rings[0]), 1.0) if rings else 0.0
+                            repaired_count += 1
                 elif crs_info["metric_measurement_allowed"]:
-                    before_area += _ring_area(rings[0])
+                    area_val = _ring_area(rings[0])
+                    before_area += area_val
+                    if repair_preview:
+                        after_area += area_val
             if repair_preview:
                 after_feature_count += 1
 

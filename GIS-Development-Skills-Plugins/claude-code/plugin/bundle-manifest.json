@@ -1,6 +1,6 @@
 {
   "bundle_name": "gis-development-suite",
-  "content_sha256": "cc72d2c94d0b80199bdee2726b4c0e6bf990a05642bde14e8b288935fce2e506",
+  "content_sha256": "f1c5ebff1237a10d77b691e047319a025a207e02157ae8bc23e7e78ed6c97259",
   "entrypoint": "SKILL.md",
   "excluded_directories": [
     ".agent-development-log",
@@ -16,7 +16,7 @@
     "node_modules",
     "venv"
   ],
-  "expanded_bytes": 8769116,
+  "expanded_bytes": 8680592,
   "file_count": 928,
   "files": [
     {
@@ -26,12 +26,12 @@
     },
     {
       "path": ".claude-plugin/marketplace.json",
-      "sha256": "c2ae6e5915541824af34a2d9f57ab1f078204b3740f65915e58a02cfdb13961f",
+      "sha256": "571a483f64c05c4eb6997e51315f1d21781dbc03b55bc8194d2a156cde48d88b",
       "size": 1169
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "1455374b28f8a408042872820711571f6e50e669ee3e3d62faa19184aa6e21d7",
+      "sha256": "50e5cfaf6ff82e5af85aa6402744f7534b72529aff82c538c89c6f84bc1ff4e6",
       "size": 1114
     },
     {
@@ -571,8 +571,8 @@
     },
     {
       "path": "docs/remediation/TEST_MATRIX_3000.md",
-      "sha256": "6328a0a55c49bb1829c9dcc687640e6d87ba0fc6f0de8315409025e0cd7ebc9b",
-      "size": 1484
+      "sha256": "23f4b82a41e5ac4caa6fb76bea23716aa38380efacc97ee56cdb413e38b57932",
+      "size": 1456
     },
     {
       "path": "examples/README.md",
@@ -2716,8 +2716,8 @@
     },
     {
       "path": "references/engine-capability-profiles.json",
-      "sha256": "808cd03ed372179c4a15df8dc702f34f14a04d29ce2726f5d0b36dbcac670298",
-      "size": 1022650
+      "sha256": "0ab1530471052dc5dc0cb11ee309fec2a1dfeaa422ce84c30c6807062a31067b",
+      "size": 994049
     },
     {
       "path": "references/engine-capability-taxonomy.json",
@@ -3046,8 +3046,8 @@
     },
     {
       "path": "references/project-catalog.json",
-      "sha256": "4924b8a11866e502ca4aa13e5dfae5a8741d48e072055c22aaca5af8e675e930",
-      "size": 677756
+      "sha256": "7feff7840311daca0212a68c036cf58595822a85e0d0bae8a5dd2634f5c78b05",
+      "size": 657943
     },
     {
       "path": "references/project-governance-workflow.md",
@@ -3511,8 +3511,8 @@
     },
     {
       "path": "scripts/inspect_geo_input.py",
-      "sha256": "365d86812c3389d06e4b5aa18608a36353b8b444f0418c4ef333fe813f2c14b1",
-      "size": 19987
+      "sha256": "1e6765206c0de905d6201f1a6c782cdec090af0cad8ba306454104877f2ef4d7",
+      "size": 21147
     },
     {
       "path": "scripts/intent_router.py",
@@ -3571,8 +3571,8 @@
     },
     {
       "path": "scripts/run_3000_scenarios.py",
-      "sha256": "670be1818f3c8866694b8a53f0747e22e074e6ff1ef25cd1793af2b5342b9c16",
-      "size": 58795
+      "sha256": "441c8173a218c66c390c77a9f53356b6bddb3368618eb76ce83c989d027bc6ad",
+      "size": 58835
     },
     {
       "path": "scripts/safe_xml.py",
@@ -4076,8 +4076,8 @@
     },
     {
       "path": "tests/scenario_registry.json",
-      "sha256": "98ef34ba4121c57fd9b80f8c50503fc26e8171f553d69579af059f1c4c3f0565",
-      "size": 1395424
+      "sha256": "254714999037daca388adfc0817461053217619b174439c2284dfb630532a100",
+      "size": 1353267
     },
     {
       "path": "tests/shared-gis-fixtures/expected-shared-contracts.json",
@@ -4406,8 +4406,8 @@
     },
     {
       "path": "tests/test_ndvi_window.py",
-      "sha256": "4e765bec61733f0b8f0686cd5366f4847a04b1485989786288413699311c3787",
-      "size": 4518
+      "sha256": "db49ae8b755b598643ec697b0c21d01fb34597ccc1c0cd185954eff35371a05b",
+      "size": 5393
     },
     {
       "path": "tests/test_owner_case_studies.py",
@@ -4712,7 +4712,7 @@
   },
   "manifest_scope": "all bundle files except bundle-manifest.json",
   "schema_version": "1.0",
-  "source_commit": "d924a0ba7264597961bfd5add0b260f071a8c60f",
+  "source_commit": "a0af0bc95211c197c665bf59027db68b37f09d4e",
   "source_roots": [
     ".github",
     "assets",
